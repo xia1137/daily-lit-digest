@@ -1,0 +1,5 @@
+.gh-token
+*.log
+.DS_Store
+Thumbs.db
+.cache/

@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{TITLE}}</title>
+<meta name="description" content="{{DESCRIPTION}}">
+<meta property="og:title" content="{{TITLE}}">
+<meta property="og:description" content="{{DESCRIPTION}}">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='15' fill='%231f5c4c'/%3E%3Ctext x='32' y='45' font-size='34' text-anchor='middle' fill='%23f7f5ef' font-family='sans-serif'%3E%E6%96%87%3C/text%3E%3C/svg%3E">
+<style>
+{{CSS}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">跳到正文</a>
+
+<header class="top">
+  <div class="bar">
+    <a class="brand" href="./index.html"><span class="mark">文</span><span>文献日报</span><small>wenxian</small></a>
+    <a class="doi" href="{{REPO}}" style="margin-left:auto" target="_blank" rel="noopener">GitHub ↗</a>
+  </div>
+</header>
+
+<main id="main" class="wrap">
+  <section class="hero">
+    <p class="eyebrow">材料 · 催化 · 有机合成</p>
+    <h1>文献日报<span class="thin"> · 每日归档</span></h1>
+    <p class="lede">每天 15 篇，三栏独立打分；按编号（A1–C5）点单精读。这里保存每一期的完整快照。</p>
+    <ul class="stats">
+      <li><span class="k">已归档</span><span class="v">{{DAYS}}<small>期</small></span></li>
+      <li><span class="k">累计收录</span><span class="v">{{PAPERS}}<small>篇</small></span></li>
+      <li><span class="k">最新一期</span><span class="v date">{{LATEST}}</span></li>
+      <li><span class="k">平均分</span><span class="v">{{AVG}}</span></li>
+    </ul>
+  </section>
+
+{{FEATURED}}
+
+  <section class="archive">
+    <div class="arc-head">
+      <h2>往期归档</h2>
+      <p>按日期倒序 · 每期一个独立页面</p>
+    </div>
+    <div class="rows">{{ROWS}}</div>
+  </section>
+
+  <section class="about">
+    <h2>关于这份日报</h2>
+    <p>流程：30 天检索窗口 → 45 篇候选 → 六维打分（主题 35 / 方法 20 / 期刊 15 / 网络 10 / 应用 10 / 存档 10）→ 三栏各取前 5。分数只在栏内排名，跨栏不比较。</p>
+    <p>页面是纯静态单文件，不依赖服务器；每期同时保留 <a href="./digests/{{LATEST}}.md">Markdown 原文</a> 与结构化 JSON（<code>data/</code>）。</p>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div class="foot-l"><b>wenxian</b> · 文献日报归档</div>
+    <div class="foot-r">OpenAlex / arXiv · 摘要级速览，未做全文核实 · <a href="{{REPO}}">GitHub</a></div>
+  </div>
+</footer>
+</body>
+</html>

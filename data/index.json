@@ -1,0 +1,31 @@
+[
+  {
+    "date": "2026-12-05",
+    "weekday": "星期六",
+    "count": 15,
+    "average": "83.7",
+    "sections": [
+      {
+        "letter": "A",
+        "name": "催化",
+        "count": 5
+      },
+      {
+        "letter": "B",
+        "name": "材料合成",
+        "count": 5
+      },
+      {
+        "letter": "C",
+        "name": "有机合成",
+        "count": 5
+      }
+    ],
+    "top": {
+      "id": "A1",
+      "title": "Electron–Hydrogen–Nitrogen Relay on CuCrOx/Carbon Nanofibers for Ampere-Level Ammonia Synthesis From Water and Air",
+      "journal": "Adv. Mater.",
+      "score": 90
+    }
+  }
+]
