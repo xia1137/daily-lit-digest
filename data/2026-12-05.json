@@ -1,18 +1,18 @@
 {
   "date": "2026-12-05",
   "weekday": "星期六",
-  "title": "文献日报 · 2026-12-05（分栏版）",
+  "title": "文献日报 · 2026-12-05",
   "stats": {
-    "candidates": 39,
-    "selected": 15,
-    "average": "83.7",
+    "candidates": 62,
+    "selected": 25,
+    "average": "83.8",
     "best": 90
   },
   "sections": [
     {
       "letter": "A",
-      "name": "催化",
-      "desc": "电催化 · 电合成 · 界面机理 · 综述",
+      "name": "电化学催化",
+      "desc": "",
       "papers": [
         {
           "id": "A1",
@@ -51,10 +51,10 @@
             9
           ],
           "notes": {
-            "一句话": "把\"界面水网络的柔性\"变成一个可测、可优化的描述符，用来调 *OH 的生成——PET 升级的瓶颈就在这一步。",
+            "一句话": "把\"界面水网络的柔性\"变成可测、可优化的描述符，用来调 *OH 生成——PET 升级的瓶颈就在这一步。",
             "方法": "Pd/S-Co₃O₄ 作可调界面；实验 + AIMD 解析溶剂化 OH⁻ 的传输→部分去溶剂化→重取向路径；用光谱导出的指数参数化\"水网络柔性\"。",
             "结果": "掺 S 保留氢键连通性同时提高柔性，前驱体重排能垒 **0.77 → 0.48 eV**；与 *OH 生成速率呈火山型相关；最优体系 0.80 V vs RHE 下 300 mA cm⁻²，FE 97.2%，乙醇酸选择性 94.8%。",
-            "点评": "真正的贡献是**给\"界面水\"配了个量化描述符**，而不是又一篇 PET 电催化。这套火山曲线可迁移到所有 *OH 介导的反应（醇氧化、水氧化、氮氧化）。"
+            "点评": "真正的贡献是**给\"界面水\"配了个量化描述符**，而不是又一篇 PET 电催化。这套火山曲线可迁移到所有 *OH 介导的反应。"
           },
           "source": "摘要"
         },
@@ -76,7 +76,7 @@
             "一句话": "碱性 HOR/HER 慢，不是吸附能不够，是**界面氢键网络断了**；掺痕量 Lewis 酸位把水重新排好就行。",
             "方法": "NiMo 核 + MoCrOx 壳，壳里掺痕量 Cr³⁺ 极化表面含氧物种；operando 光谱看界面水重组。",
             "结果": "HOR 质量活性 **137.1 A g⁻¹ @ 50 mV**（比多数镍基高 4–6 倍）；HER 过电位约 27 mV @ 10 mA cm⁻²（玻碳）。",
-            "点评": "\"稀 Lewis 酸位\"是个低成本、可加在任何镍基催化剂上的修饰层，工程迁移性强。注意是半电池数据，AEM 全电池下的稳定性和 Cr 流失没在摘要里。"
+            "点评": "\"稀 Lewis 酸位\"是低成本、可加在任何镍基催化剂上的修饰层；但这是半电池数据，AEM 全电池下 Cr 流失没在摘要里。"
           },
           "source": "摘要"
         },
@@ -95,10 +95,10 @@
             7
           ],
           "notes": {
-            "一句话": "提出\"重整化电荷密度\"——被离子团簇中和掉的电荷不算——用它一个参数预测离子液体里的 CO₂RR 活性。",
-            "方法": "EMImBF₄ 溶于乙腈/DMSO/碳酸丙烯酯，浓度从稀到纯离子液体；电化学实验 + 分子动力学，并与表面力仪测的界面屏蔽长度对上。",
+            "一句话": "提出\"重整化电荷密度\"——被离子团簇中和掉的电荷不算——用一个参数预测离子液体里的 CO₂RR 活性。",
+            "方法": "EMImBF₄ 溶于乙腈/DMSO/碳酸丙烯酯，浓度从稀到纯离子液体；电化学 + 分子动力学，并与表面力仪测的界面屏蔽长度对上。",
             "结果": "活性与**体相重整化电荷密度**对齐；离子聚集行为能预测界面屏蔽长度，实验与模拟互相印证。",
-            "点评": "把\"电解液设计\"从试溶剂变成算参数，对任何强关联离子体系（浓电解液、离子液体、深共晶）都通用。局限：只在 CO₂RR 上验证，别的反应类型还需要重标定。"
+            "点评": "把\"电解液设计\"从试溶剂变成算参数，对浓电解液、深共晶等强关联体系通用。局限：只在 CO₂RR 上验证。"
           },
           "source": "摘要（CC-BY）"
         },
@@ -117,10 +117,10 @@
             9
           ],
           "notes": {
-            "一句话": "综述：用\"氢溢流/逆溢流\"把 H* 的生成位点和加氢位点拆开，从而打破线性标度关系的束缚。",
-            "方法": "提出 **SPCS（Source-Pump-Channel-Sink）** 框架定量描述 H* 的通量传输，并给出可检验判据；把 operando 光谱、同位素、空间分辨、多尺度计算按证据等级排列。",
-            "结果": "覆盖硝酸盐增值、脱卤、金属-硝酸盐电池、有机物升级四类应用，重点评\"真实废水基质\"下的鲁棒性和下游分离/TEA。",
-            "点评": "如果做 H* 相关体系（NO₃⁻→NH₃、加氢脱卤），这是当前最系统的\"该测什么、怎么证明\"清单。属于**方法论综述**而非新数据，引用价值高于阅读惊喜。"
+            "一句话": "综述：用\"氢溢流/逆溢流\"把 H* 的生成位点和加氢位点拆开，从而打破线性标度关系。",
+            "方法": "提出 **SPCS（Source-Pump-Channel-Sink）** 框架定量描述 H* 通量传输并给可检验判据；把 operando、同位素、空间分辨、多尺度计算按证据等级排列。",
+            "结果": "覆盖硝酸盐增值、脱卤、金属-硝酸盐电池、有机物升级四类应用，重点评真实废水基质下的鲁棒性与下游分离/TEA。",
+            "点评": "做 H* 相关体系（NO₃⁻→NH₃、加氢脱卤）时的\"该测什么、怎么证明\"清单。属方法论综述，引用价值高于阅读惊喜。"
           },
           "source": "摘要"
         }
@@ -128,11 +128,245 @@
     },
     {
       "letter": "B",
-      "name": "材料合成",
-      "desc": "MOF/COF 拓扑 · 固态电解质 · 钙钛矿 · 多孔材料",
+      "name": "光催化",
+      "desc": "",
       "papers": [
         {
           "id": "B1",
+          "title": "Interlayer Confinement in Bimetallic COFs Enables Selective C–C Coupling for Photocatalytic Methane Oxidation",
+          "journal": "Angew. Chem.",
+          "date": "2026-12-03",
+          "score": 85,
+          "dims": [
+            34,
+            19,
+            14,
+            5,
+            7,
+            6
+          ],
+          "notes": {
+            "一句话": "把 Co、Ni 两个位点的距离在 COF 层间**卡到亚埃级**，同时激活甲烷 C–H 并控制 C–C 偶联，直接光催化 CH₄ → 乙醇。",
+            "方法": "共轭 COF（Ni₁Co₁COF）层间限域；Co 负责 O₂ 活化、Ni 负责甲烷中间体偶联；作者建了\"能力 × 邻接概率 × 距离项\"的半定量动力学模型。",
+            "结果": "乙醇产率 **568 µmol g⁻¹ h⁻¹**、选择性 70.7%（常温常压）；模型给出最优层间距窗口 ≈ **5.4 Å**，在偶联与过氧化之间取平衡。",
+            "点评": "亮点是**把位点间距当成连续变量来扫**，而不是换一个金属碰运气。可疑：5.4 Å 是拟合出来的\"上界\"，换成别的金属对是否还在同一窗口，摘要没给。"
+          },
+          "source": "摘要（Wiley，OpenAlex 还原）"
+        },
+        {
+          "id": "B2",
+          "title": "Asymmetric N4-Cu-Bi-N2 Dual-Atom Sites Enable Selective CO2-to-CH4 Photoreduction over Polymeric Carbon Nitride",
+          "journal": "ACS Catal.",
+          "date": "2026-12-03",
+          "score": 84,
+          "dims": [
+            35,
+            18,
+            12,
+            5,
+            6,
+            8
+          ],
+          "notes": {
+            "一句话": "不对称双原子位点：Bi 当\"电子仓库\"喂给 Cu，把 CO₂ 光还原一路推到 CH₄，选择性 99.4%。",
+            "方法": "两步自组装 + 煅烧把 N₄-Cu-Bi-N₂ 双原子位点锚在聚合氮化碳上；in situ 光谱 + DFT。",
+            "结果": "CH₄ 产率 34.3 µmol g⁻¹ h⁻¹、选择性 **99.4%**；Bi-N₂ 向 Cu-N₄ 跨 Cu–Bi 键供电子，抬升 Cu d 带中心、降低 *COOH 能垒，并把 *CO 从顶位吸附切换成桥位，利于后续质子化。",
+            "点评": "\"不对称双原子\"是这两年的热点，这篇的贡献是把**吸附构型切换**作为选择性来源讲清楚了。产率偏低（34 µmol/g/h 量级），离应用远。"
+          },
+          "source": "摘要（ACS 摘要被屏蔽，OpenAlex 还原）"
+        },
+        {
+          "id": "B3",
+          "title": "Ag Nanoparticle and Highly Dispersed Cu Species Dual Sites Enable C−C Coupling and Dynamic Carbon Evolution in Photocatalytic CO2 Reduction",
+          "journal": "ACS Catal.",
+          "date": "2026-11-30",
+          "score": 83,
+          "dims": [
+            33,
+            18,
+            12,
+            5,
+            7,
+            8
+          ],
+          "notes": {
+            "一句话": "发现光催化 CO₂ 制 C₂ 里被忽略的一半：生成的 C₂H₄ 会**再被氧化回去**，表观产率由\"生成 − 消耗\"共同决定。",
+            "方法": "SrTiO₃ 上 Ag 纳米颗粒 + 高分散 Cu 双位点；时间依赖产物分析 + 直接通 C₂H₄ 对照 + DFT。",
+            "结果": "只有双位点样品能生成 C₂H₄；延长时间 C₂H₄ 下降、CO 上升、CH₄ 滞后出现；C₂H₄ 单独进料（无 CO₂）也能转成 CO 和 CH₄，说明它是活性中间体而非终产物。",
+            "点评": "这类\"动态碳演化\"的观察比再报一个产率有用得多——它解释了为什么很多 C₂ 光催化剂数据不可复现。局限：O₂ 助的二次转化机理仍是间接证据。"
+          },
+          "source": "摘要"
+        },
+        {
+          "id": "B4",
+          "title": "Spin State Engineering of CoOh Sites in Spinel ZnCo2O4 toward Selective Photocatalytic CO2-to-CH4 Conversion",
+          "journal": "ACS Catal.",
+          "date": "2026-12-02",
+          "score": 82,
+          "dims": [
+            33,
+            17,
+            12,
+            5,
+            6,
+            9
+          ],
+          "notes": {
+            "一句话": "靠**煅烧温度**调八面体 Co 的高自旋比例，把 CO₂ 光还原的选择性从 CO 掰到 CH₄。",
+            "方法": "ZnCo₂O₄ 空心微球，400→500 °C 时晶格收缩、晶体场增强，CoOh 高自旋比例下降；DFT 解释自旋对电荷分离与 *CO 吸附的影响。",
+            "结果": "高自旋增强 Co 3d–O 2p 杂化、形成自旋极化 Co–O–Co 通道；*CO 脱附 ΔG 随 LS→IS→HS 升高（2.11→2.18→2.42 eV），*CO 质子化 ΔG 降低（0.52→0.47→0.18 eV）；CH₄ 选择性 **98.5%**。",
+            "点评": "\"一个煅烧温度换一个自旋态\"是很干净的调控手段，且给出了能量学闭环。注意：自旋比例是用磁学/谱学间接推断的，没有原位自旋分辨证据。"
+          },
+          "source": "摘要"
+        },
+        {
+          "id": "B5",
+          "title": "Beyond Hot Electron Generation: Chemical Interface Damping Reveals Plasmon-Driven Charge Transfer in AuNC@AgBr–Ag for Enhanced Methanol Activation",
+          "journal": "Angew. Chem.",
+          "date": "2026-12-02",
+          "score": 81,
+          "dims": [
+            32,
+            17,
+            14,
+            5,
+            6,
+            7
+          ],
+          "notes": {
+            "一句话": "等离激元光催化不只有热电子：**化学界面阻尼**也在直接转移电荷，本篇把它和 Ag⁰/Ag⁺、Br⁰/Br⁻ 双循环串起来。",
+            "方法": "Au 纳米立方上原位沉积 AgBr-Ag 纳米簇；单颗粒散射光谱 + 理论计算追踪电子从 AuNCs 到活性位点的方向性转移。",
+            "结果": "异质结构同时增强 LSPR 热电子生成、延长载流子寿命、开出额外电荷转移通道，甲醇活化与产氢显著提升。",
+            "点评": "\"化学界面阻尼\"过去多用于解释等离激元损耗，这篇把它当**增益机制**用，思路上有启发性。但摘要没给产氢速率等硬指标，判断幅度还需看正文。"
+          },
+          "source": "摘要（Wiley，OpenAlex 还原）"
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "name": "传统催化（热催化）",
+      "desc": "",
+      "papers": [
+        {
+          "id": "C1",
+          "title": "Turnovers Drive Supported Metal Nanoparticle Catalyst Surface Reconstruction to Kinetically Trapped Metastable Structures",
+          "journal": "JACS",
+          "date": "2026-11-23",
+          "score": 87,
+          "dims": [
+            34,
+            19,
+            15,
+            5,
+            5,
+            9
+          ],
+          "notes": {
+            "一句话": "直接挑战\"催化剂在反应条件下处于热力学平衡态\"这个默认假设：**转化太快时，结构被动力学困在亚稳态**。",
+            "方法": "Pt/γ-Al₂O₃ 上 CO 吸附-脱附准平衡，原位红外 + 化学吸附扫温度（300–650 K）、CO 分压（10⁻²–10⁻⁴ bar）、可见光通量（0–2 W cm⁻²，440 nm）。",
+            "结果": "吸附 CO 的红外峰面积随**温度和光通量升高而增大**——与平衡预测完全相反；估算 Pt 原子重排时间尺度 10⁻¹–10⁻³ s（500–600 K）；巨正则采样算不出实验趋势，说明结构/覆盖度确实偏离平衡。",
+            "点评": "如果这个结论成立，\"用平衡态 DFT 算出的结构-活性关系\"在快速 turnover 条件下都可能不成立。这是方法论级别的冲击，值得跟进后续争论。"
+          },
+          "source": "摘要（JACS，CC-BY 见 ChemRxiv 预印本）"
+        },
+        {
+          "id": "C2",
+          "title": "Revealing Bulk-Phase Reactivity of Fe-Based Catalyst in the Reverse Water–Gas Shift Reaction",
+          "journal": "JACS",
+          "date": "2026-11-17",
+          "score": 86,
+          "dims": [
+            33,
+            19,
+            15,
+            5,
+            6,
+            8
+          ],
+          "notes": {
+            "一句话": "逆水煤气变换的 Fe 催化剂不是\"表面反应\"：碳在表面、次表面、体相之间连续重分布，**体相碳也有催化活性**。",
+            "方法": "显微 + 同位素标记 + 机器学习势驱动的大尺度分子动力学（MLIP-MD）；反应条件下演化为动态 FeOx/Fe₃C 混合相。",
+            "结果": "同位素实验证明体相碳参与反应；模拟发现 C–O 缔合在整个深度范围内发生（含体相内部），生成随后脱除的 CO/CO₂。",
+            "点评": "与 C1 同一主题的两条证据链：都在说\"催化剂是个动态体相，不是静态表面\"。做铁基 RWGS/费托的人应该重读自己的动力学模型。"
+          },
+          "source": "摘要"
+        },
+        {
+          "id": "C3",
+          "title": "Decoupling Catalytic Sites in Space: Tailored Tandem Dehydrogenative Coupling of Ethanol into Aromatic Alcohols as Potential Jet-Fuel Precursors",
+          "journal": "JACS",
+          "date": "2026-12-03",
+          "score": 85,
+          "dims": [
+            33,
+            17,
+            15,
+            5,
+            9,
+            6
+          ],
+          "notes": {
+            "一句话": "乙醇升级制 C8 芳醇的两条副反应都卡在\"酸性位和金属位挨太近\"，解法是**把它们在空间上拆开**。",
+            "方法": "金属-酸-碱多功能催化剂；把金属位从酸-碱位空间隔离，解耦脱氢与缩合路径；Cu/SiO₂ 封装 + MgAlZr-LDO。",
+            "结果": "2-甲基苄醇选择性 **86%**、收率 **83%**，超过现有报道的同类催化剂；产物可作环烷烃/芳烃航油组分前体。",
+            "点评": "\"位点解耦\"是串联催化的经典难题，这篇用空间隔离解决得干净，且直接对准生物航油。注意 83% 收率的反应条件（空速、寿命）摘要没给。"
+          },
+          "source": "摘要"
+        },
+        {
+          "id": "C4",
+          "title": "Role of Interfacial Silica in the Local Structure, Strain, and Propane Dehydrogenation Activity of Dispersed Ga3+ Sites",
+          "journal": "ACS Catal.",
+          "date": "2026-11-24",
+          "score": 84,
+          "dims": [
+            32,
+            18,
+            12,
+            5,
+            9,
+            8
+          ],
+          "notes": {
+            "一句话": "丙烷脱氢的 Ga³⁺ 活性到底取决于 Al 还是 Si 做近邻？用 ALD 一层层长 SiOₓ 来定位这个问题。",
+            "方法": "原子层沉积在 Al₂O₃ 与 SiOₓ-Al₂O₃ 上分散 Ga³⁺，调控 SiOx 厚度与界面酸性；28.2 T 超高场 ⁷¹Ga 固体核磁分辨配位环境。",
+            "结果": "SiOx-Al₂O₃ 上随 Si 增多活性下降，对应弱 Lewis 酸的四配位 [4]Ga(Al)/[4]Ga(Al/Si) 减少；SiO₂ 载体反而更活泼，对应强 Lewis 酸 [4]Ga(Si) 更多。",
+            "点评": "对工业 PDH 的直接提示：**\"Ga 分散在 SiO₂ 上\"和\"分散在 Al₂O₃ 上\"是两种催化剂**，不能混为一谈。超高场 NMR 是这类问题的关键手段。"
+          },
+          "source": "摘要（ACS Catal，CC-BY）"
+        },
+        {
+          "id": "C5",
+          "title": "Lattice Carbon Cycling Directs Pathway Selection in CO2 Methanation over Oligo-Ni Supported on Hexagonal Lanthanum Oxycarbonate",
+          "journal": "ACS Catal.",
+          "date": "2026-11-18",
+          "score": 83,
+          "dims": [
+            33,
+            18,
+            12,
+            5,
+            8,
+            7
+          ],
+          "notes": {
+            "一句话": "CO₂ 甲烷化的路径选择由**晶格碳循环**决定：载体里的碳和气体 CO₂ 交换，反过来挑了中间体走哪条路。",
+            "方法": "寡聚 Ni 负载在六方 La₂O₂CO₃；同位素标记追踪晶格碳的移出与补充；operando 光谱分辨碳酸盐构型。",
+            "结果": "晶格碳可被气体 CO₂ 置换并最终进入 CH₄；动态晶格环境使单齿碳酸盐 *m-CO₃²⁻ 优先于其他构型；DFT 显示晶格 CO₂ 空位反转了竞争路径的能量排序。",
+            "点评": "又一个\"载体不是惰性\"的强证据。对镍基 CO₂ 甲烷化催化剂设计的意义：载体选对了，路径就定了。"
+          },
+          "source": "摘要"
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "name": "材料合成",
+      "desc": "",
+      "papers": [
+        {
+          "id": "D1",
           "title": "Cooperative Gate Opening in a Flexible Vanadium Phosphonate Framework for Catalytic Monooxygenase Activity",
           "journal": "JACS",
           "date": "2026-12-04",
@@ -148,13 +382,13 @@
           "notes": {
             "一句话": "柔性 MOF 的孔不是\"开/关\"两态：**O₂ 和底物单独都打不开门，两个一起来才协同开门**——这正好是酶的行为。",
             "方法": "MFM-406（V(IV) 膦酸盐）：脱溶剂后六配位 → 五配位闭孔相；干燥 O₂ 或脱水底物单独暴露都不诱导长程开孔，联合暴露才生成窄孔相。",
-            "结果": "在异丁醛存在下温和条件催化 C(sp³)–H 氧化和烯烃环氧化，选择性高、可循环；结构+光谱+计算共同支持协同机理。",
-            "点评": "这是把\"酶的门控\"做进晶态材料的少见实例，机理层面（底物与气体协同诱导相变）比性能数字更有价值。性能上仍是均相氧化剂的模板体系，TOF 与真实单加氧酶差得远。"
+            "结果": "异丁醛存在下温和条件催化 C(sp³)–H 氧化和烯烃环氧化，选择性高、可循环；结构+光谱+计算共同支持协同机理。",
+            "点评": "把\"酶的门控\"做进晶态材料的少见实例，机理层面比性能数字更有价值。性能上仍是均相氧化剂的模板体系，TOF 与真实单加氧酶差得远。"
           },
           "source": "摘要（ACS 摘要被屏蔽，OpenAlex 还原）"
         },
         {
-          "id": "B2",
+          "id": "D2",
           "title": "Realizing a long-missing uniform tiling in metal–organic frameworks via node–linker matching",
           "journal": "Nat. Commun.",
           "date": "2026-12-03",
@@ -169,14 +403,14 @@
           ],
           "notes": {
             "一句话": "把 tiling 理论里\"一直造不出来\"的 **tfs 拓扑**真的合成出来了：先算节点-配体几何匹配，再去选配体。",
-            "方法": "八面体 Zn₄O 次级构筑单元 + 有角度的双齿咔唑二羧酸；SCXRD 定结构；系统合成筛选验证是\"几何特异性匹配\"而非任意 O-二羧酸都能成。",
+            "方法": "八面体 Zn₄O 次级构筑单元 + 有角度的双齿咔唑二羧酸；SCXRD 定结构；系统合成筛选验证是\"几何特异性匹配\"。",
             "结果": "tfs-MOF-1 单晶结构确认；筛选显示只有几何匹配的配体才成相。",
-            "点评": "贡献不是又一个大孔 MOF，而是**\"先算拓扑→反推配体几何\"的逆向流程**。如果可批量产出，MOF 拓扑空间里那批\"数学上存在、化学上没实现\"的网就有了系统入口。"
+            "点评": "贡献不是又一个大孔 MOF，而是**\"先算拓扑→反推配体几何\"的逆向流程**，给拓扑空间里那批\"数学上存在、化学上没实现\"的网开了系统入口。"
           },
           "source": "摘要（Nature 站被登录墙挡，OpenAlex 还原）"
         },
         {
-          "id": "B3",
+          "id": "D3",
           "title": "Anharmonic effect enables ultrafast ion transport in 2D niobate perovskites",
           "journal": "Nat. Commun.",
           "date": "2026-12-04",
@@ -191,14 +425,14 @@
           ],
           "notes": {
             "一句话": "用层间 Nb–O 键的\"摆动\"制造非谐离子通道，二维铌酸盐钙钛矿的室温离子电导比现有固态电解质高 1–2 个数量级。",
-            "方法": "构筑 2D 铌酸盐离子导管；层数、应变调控层间振动，进而调控离子传输；给出扩散势垒 < 0.2 eV。",
+            "方法": "构筑 2D 铌酸盐离子导管；层数、应变调控层间振动进而调控传输；扩散势垒 < 0.2 eV。",
             "结果": "Li⁺ / Na⁺ / K⁺ 室温电导分别达 **4.1 / 2.3 / 8.3**（摘要未标全单位），比 state-of-art 高 1–2 个数量级。",
-            "点评": "\"非谐性\"作为设计变量很有意思——传统思路追求刚性框架降低势垒，这里反过来用柔性振动开通道。可用于固态电解质、混合导体、离子筛。"
+            "点评": "\"非谐性\"作为设计变量很有意思——传统思路追求刚性框架降势垒，这里反过来用柔性振动开通道。"
           },
           "source": "摘要"
         },
         {
-          "id": "B4",
+          "id": "D4",
           "title": "A layered crystalline lithium–organic-framework electrolyte for all-solid-state batteries",
           "journal": "Science",
           "date": "2026-12-03",
@@ -215,12 +449,12 @@
             "一句话": "MOF 做固态电解质，靠**工程化局部无序**把离子电导从\"不行\"推到\"能用\"：4.6 V 下 5900 圈还剩 80%。",
             "方法": "锂键介导的晶态 MOF 电解质，跳出超浓电解液范式；ab initio 计算指导局部无序调控。",
             "结果": "窗口 0–5.1 V；Li 沉积/剥离 > 3000 h；Li‖LiCoO₂ 在 4.6 V、0.8 MPa 下 5900 圈保持 ~80%；保留熔融浸润能力。",
-            "点评": "跨簇（材料 × 储能），但方法学对催化口同样有用：**\"晶态材料里注入可控无序\"**这个手段在固态电解质和氧化物催化里反复出现，本质是用无序换传输通道。注意 0.8 MPa 堆压离软包还远。"
+            "点评": "跨簇（材料 × 储能），方法学对催化同样有用：**\"晶态材料里注入可控无序\"**在固态电解质与氧化物催化里反复出现。0.8 MPa 堆压离软包还远。"
           },
           "source": "摘要"
         },
         {
-          "id": "B5",
+          "id": "D5",
           "title": "Tuning interlayer and intralayer interactions between zero-dimensional building units to construct high-porosity metal–organic frameworks",
           "journal": "Nat. Commun.",
           "date": "2026-12-04",
@@ -235,21 +469,21 @@
           ],
           "notes": {
             "一句话": "0D 构筑单元天生爱团聚成致密相，这篇用**一个甲基**打破层内 C–H···O/C–H···π、保留层间 C–H···H，把堆积从致密掰成开放。",
-            "方法": "系统改变 0D 单元取代基（H / 苯基 / 甲基），对比堆积方式；晶体学 + 理论确认机理。",
-            "结果": "甲基化产物 TUTJ-DMSA 的 BET 比表面 **591.77 m² g⁻¹**，超过所有同类材料；气体分离性能显著提升。",
-            "点评": "\"用取代基调控分子间作用力的平衡\"是可迁移的通用原则（作者称可用于同构系列）。但 591 m²/g 在 MOF 里不算高，真正的看点是**机理可预测**，不是纪录。"
+            "方法": "系统改变 0D 单元取代基（H / 苯基 / 甲基）对比堆积；晶体学 + 理论确认机理。",
+            "结果": "甲基化产物 TUTJ-DMSA 的 BET **591.77 m² g⁻¹**，超过所有同类；气体分离性能显著提升。",
+            "点评": "\"用取代基调分子间作用力平衡\"是可迁移原则。但 591 m²/g 在 MOF 里不算高，看点是机理可预测，不是纪录。"
           },
           "source": "摘要"
         }
       ]
     },
     {
-      "letter": "C",
+      "letter": "E",
       "name": "有机合成",
-      "desc": "全合成 · 光/电催化方法学 · 生物催化",
+      "desc": "",
       "papers": [
         {
-          "id": "C1",
+          "id": "E1",
           "title": "Desymmetrization-Enabled Total Synthesis of Massadine",
           "journal": "JACS",
           "date": "2026-11-13",
@@ -264,14 +498,14 @@
           ],
           "notes": {
             "一句话": "吡咯-咪唑生物碱 Massadine 的 **15 步**全合成，核心是一个去对称化串联 aldol/[3+2] 一锅建环。",
-            "方法": "去对称化串联反应一次造出全取代环戊烷核心 + 两个氨基咪唑所需的氮官能团；不对称版本靠 Sharpless 动力学拆分。",
+            "方法": "去对称化串联一次造出全取代环戊烷核心 + 两个氨基咪唑所需的氮官能团；不对称版本靠 Sharpless 动力学拆分。",
             "结果": "**15（或 17）步**完成外消旋 massadine；8 个连续手性中心的 5/6(5)/5 四环骨架一次成型。",
-            "点评": "Massadine 是 PI 生物碱里的硬骨头，从早期 30+ 步压到 15 步是量级改进。可借鉴的是**\"去对称化换步骤数\"**：用一个对称前体一次拆成两边不同官能团。局限：Sharpless 拆分理论收率上限 50%，放大意义有限。"
+            "点评": "从早期 30+ 步压到 15 步是量级改进。可借鉴**\"去对称化换步骤数\"**：用一个对称前体一次拆成两边不同官能团。局限：Sharpless 拆分理论收率上限 50%。"
           },
           "source": "摘要（CC-BY，全文可从 PMC 取）"
         },
         {
-          "id": "C2",
+          "id": "E2",
           "title": "Redox-Active Ligands Enable Fast Electrocatalytic Reductive Proton-Coupled Electron Transfer",
           "journal": "JACS",
           "date": "2026-12-02",
@@ -288,12 +522,12 @@
             "一句话": "给 Cr(III) 配一个能自己变自由基阴离子的三联吡啶——金属只管当支架，电子走配体，ePCET 快一个量级。",
             "方法": "Cr-terpyridine 分子介体，配体氧化还原、金属氧化还原惰性；对比芳基酮、富马酸酯、芳基亚胺的还原动力学。",
             "结果": "是**第二类**能做 < 50 kcal/mol 弱 X–H 键的 ePCET 介体（此前全世界只有一类）；芳基亚胺 PCET 过电位显著下降。",
-            "点评": "\"配体非无辜\"的教科书式应用，且模块化：换配体调电位、换金属调惰性。意义在于——以前要贵金属 + 大过电位才能还原的底物，现在分子介体低过电位可做。"
+            "点评": "\"配体非无辜\"的教科书式应用，且模块化。意义：以前要贵金属 + 大过电位才能还原的底物，现在分子介体低过电位可做。"
           },
           "source": "摘要（closed access）"
         },
         {
-          "id": "C3",
+          "id": "E3",
           "title": "Brønsted/Lewis acid-catalyzed divergent cascade cyclization of alkoxyallene for the total synthesis of eburnane and aspidofractinine alkaloids",
           "journal": "Nat. Commun.",
           "date": "2026-11-16",
@@ -309,13 +543,13 @@
           "notes": {
             "一句话": "同一个烷氧基丙二烯前体，换酸就换骨架：Brønsted 酸走 eburnane，Lewis 酸走 aspidofractinine——**分歧合成**。",
             "方法": "Prins 型螺环化后，中间体在两种酸催化下走不同串联路径：Mannich 型环化/迁移 → eburnane；吲哚对亚胺离子的亲核加成 → aspidofractinine。",
-            "结果": "一锅完成 4 个天然产物的全合成：(−)-eburnamonine、(−)-eburnamenine、(+)-eburnamine、(±)-aspidofractinine。",
-            "点评": "分歧合成的价值是**一套中间体覆盖两类骨架**，直接反映两者的生物合成亲缘关系。对做吲哚生物碱的人，这个烷氧基丙二烯入口值得直接抄。"
+            "结果": "一锅完成 4 个天然产物全合成：(−)-eburnamonine、(−)-eburnamenine、(+)-eburnamine、(±)-aspidofractinine。",
+            "点评": "分歧合成的价值是**一套中间体覆盖两类骨架**，直接反映两者生物合成亲缘性。做吲哚生物碱的值得直接抄这个烷氧基丙二烯入口。"
           },
           "source": "摘要"
         },
         {
-          "id": "C4",
+          "id": "E4",
           "title": "Photocatalytic 1,2-Boron Migrative Alkene Homologation to Access 1,3-Difunctionalized Alkenes",
           "journal": "Angew. Chem.",
           "date": "2026-11-16",
@@ -331,13 +565,13 @@
           "notes": {
             "一句话": "烯烃的**远程（1,3）双官能化**一直很难；这里用\"硼迁移\"把 1,2-加成变成 1,3-双官能化。",
             "方法": "可见光光催化、硼导向的烯烃同系化；烷基卤用**无痕叔丁基亚磺酰基（Bus）**活化。",
-            "结果": "Bus 的 β-消除既驱动反热力学的 1,2-硼迁移、又再生 C=C，把砜基卤化物变成\"乙烯基\"前体；克级放大可行；完成 24-氟-25-羟基维生素 D3 类似物的形式全合成。",
-            "点评": "把\"无痕离去基\"当驱动力的设计很聪明——反热力学迁移靠消除的熵/能量差拉动。对做远程官能化和维生素 D 类似物的组直接有用。"
+            "结果": "Bus 的 β-消除既驱动反热力学的 1,2-硼迁移、又再生 C=C；克级放大可行；完成 24-氟-25-羟基维生素 D3 类似物的形式全合成。",
+            "点评": "把\"无痕离去基\"当驱动力的设计很聪明——反热力学迁移靠消除的能量差拉动。对做远程官能化的组直接有用。"
           },
           "source": "摘要（Wiley，OpenAlex 还原）"
         },
         {
-          "id": "C5",
+          "id": "E5",
           "title": "Site-selective electrochemical radical cyclization: a general platform for the synthesis of diaryl-fused oxepine and azepine derivatives",
           "journal": "Chem. Sci.",
           "date": "2026-11-26",
@@ -354,7 +588,7 @@
             "一句话": "无金属、位点选择性的电化学自由基级联，通用合成二芳基稠合的氧杂䓬/氮杂䓬——这两类骨架一直缺简洁路线。",
             "方法": "动力学控制的电化学自由基级联，单电子转移精确可控；**不分隔电解池**，耐空气和水分。",
             "结果": "官能团容忍度好（含敏感基团）、效率与选择性均高；下游可转化，已导向 caesalpiniaphenol C 的首次全合成。",
-            "点评": "亮点是\"操作极简\"（undivided cell + 敞开空气），这类条件最容易在别人实验室复现。天然产物应用出现说明方法已从模型底物走向真实目标。"
+            "点评": "亮点是\"操作极简\"（undivided cell + 敞开空气），最容易在别人实验室复现。天然产物应用说明方法已走向真实目标。"
           },
           "source": "摘要（CC-BY，全文 PMC 可下载）"
         }
@@ -362,21 +596,21 @@
     }
   ],
   "trends": [
-    "**电合成跨到\"安培级 + 真实进料 + TEA\"**：A1、A3 都在工业级电流密度下用真实底物（空气等离子体吸收液、PET 水解液）验证，TEA 已成标配段落。",
-    "**\"界面水网络\"成为新描述符层**：A2、A3 两篇（Angew、ACS Catal）都从活性位电子结构下沉到氢键网络动态连通性，并给出火山型定量描述符。",
-    "**逆向设计替代试错**：B2 先算 tiling 再选配体；A4 用重整化电荷密度预测活性；同期候选池还有 ML 描述符筛选单原子催化剂、LLM 辅助工作流。",
-    "**\"注入可控无序/柔性\"作为通用手段**：B4（Li-MOF 局部无序）、B3（非谐振动）、B1（协同门控）三篇同一逻辑——用无序/柔性换传输与响应。",
-    "**分歧合成与生物合成亲缘性挂钩**：C3 用同一前体分叉到两类吲哚生物碱骨架，方法学开始借用生源路径做设计图。"
+    "**\"催化剂不是平衡态\"成为热催化主线**：C1（Pt/γ-Al₂O₃ 亚稳态捕获）与 C2（Fe 基体相参与 RWGS）两篇独立证据都指向同一件事——快速 turnover 下，体相与结构都在动。",
+    "**催化剂的\"氢键/水环境\"从背景变成描述符**：A2（水网络柔性）、A3（稀 Lewis 酸位重构氢键网络）都给出可量化的界面水参数，并各自画出火山曲线。",
+    "**电合成跨到\"安培级 + 真实进料 + TEA\"**：A1、A2 都在工业级电流密度下用真实底物验证。",
+    "**光催化从\"产率竞赛\"转向\"路径与动态\"**：B3 揭示 C₂H₄ 会被二次转化（C1→C2→C1 碳演化），B2 用亚埃间距窗口控制选择性。",
+    "**位点解耦与逆向设计成为通用手法**：C3（金属位与酸碱位空间隔离）、D2（先算拓扑再选配体）、B1（间距当连续变量扫）。"
   ],
   "watch": [
     {
-      "title": "Biocatalytic asymmetric Drago–Mukaiyama hydration",
+      "title": "Opportunities in heterogeneous catalysis enabled by non-equilibrium states",
       "journal": "Nat. Catal.",
-      "note": "酶工程吃掉传统金属催化反应"
+      "note": "与 C1/C2 同一主题的展望，摘要未公开"
     },
     {
-      "title": "Electrocatalytic Upcycling of Waste Polylactic Acid Plastics to Value-Added Pyruvic Acid",
-      "journal": "JACS",
+      "title": "Biocatalytic asymmetric Drago–Mukaiyama hydration",
+      "journal": "Nat. Catal.",
       "note": ""
     },
     {
@@ -385,14 +619,14 @@
       "note": ""
     },
     {
-      "title": "Ultrahigh Active-Site-Density L10-Pt-Based High-Entropy Intermetallics for Durable High-Power Heavy-Duty Fuel Cells",
-      "journal": "JACS",
+      "title": "Unraveling the Location-Dependent Roles of C60 on Cu/SiO2 for Low-Pressure Hydrogenation",
+      "journal": "ACS Catal.",
       "note": ""
     },
     {
-      "title": "Intranodal Proton Hopping in Nearly Defect-Free UiO-66",
-      "journal": "JACS",
-      "note": "operando NMR + ML 增强采样"
+      "title": "Mechanochemical Synthesis of Ethylamines From Nitrogen and Ethanol",
+      "journal": "Angew.",
+      "note": ""
     }
   ],
   "health": {
@@ -403,21 +637,21 @@
       ],
       [
         "OpenAlex（期刊池）",
-        "正常，30 天命中 242 篇（21 个 ISSN 白名单）"
+        "正常，本轮五簇合计命中 ~340 篇/30 天"
       ],
       [
         "Semantic Scholar",
-        "部分 404 / 出版商屏蔽（Wiley、AAAS）→ 回退 OpenAlex 倒排索引"
+        "ACS 偶有 404，Wiley/AAAS 屏蔽 → 回退 OpenAlex 倒排索引"
       ],
       [
         "Europe PMC",
-        "本篇 2 次超时、1 篇未收录 → 已放弃该路径，统一走 OpenAlex"
+        "连续超时，已不再优先使用"
       ],
       [
         "arXiv",
         "正常"
       ]
     ],
-    "note": "本轮 15 篇全部为**摘要级**，未做全文精读。要哪一篇的精读卡，报编号（如 B1、C3）即可。"
+    "note": "25 篇全部为**摘要级**，未做全文精读。要哪一篇的精读卡，报编号（A1–E5）即可。"
   }
 }

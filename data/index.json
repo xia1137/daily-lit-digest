@@ -2,21 +2,31 @@
   {
     "date": "2026-12-05",
     "weekday": "星期六",
-    "count": 15,
-    "average": "83.7",
+    "count": 25,
+    "average": "83.8",
     "sections": [
       {
         "letter": "A",
-        "name": "催化",
+        "name": "电化学催化",
         "count": 5
       },
       {
         "letter": "B",
-        "name": "材料合成",
+        "name": "光催化",
         "count": 5
       },
       {
         "letter": "C",
+        "name": "传统催化（热催化）",
+        "count": 5
+      },
+      {
+        "letter": "D",
+        "name": "材料合成",
+        "count": 5
+      },
+      {
+        "letter": "E",
         "name": "有机合成",
         "count": 5
       }

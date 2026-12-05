@@ -494,7 +494,7 @@ def build_day(doc: dict, day: str, text: str, templates: Path, css: str, args, d
         "{{SOURCE_LINE}}": source_line,
         "{{SCORING}}": md_inline(scoring) if scoring else "六维合计 100：主题 35 / 方法 20 / 期刊 15 / 网络 10 / 应用 10 / 存档 10，各维封顶、总分重算。",
         "{{NAV}}": nav,
-        "{{SECTIONS}}": f'<div class="cols">{sections_html}</div>',
+        "{{SECTIONS}}": sections_html,
         "{{TRENDS}}": trends_html,
         "{{WATCH}}": watch_html,
         "{{HEALTH}}": health_html,
