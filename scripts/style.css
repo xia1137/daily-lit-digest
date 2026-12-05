@@ -190,6 +190,58 @@ h1 .thin { color: var(--faint); font-weight: 300; }
 
 .papers { display: grid; gap: 14px; }
 
+/* ---------- 三栏并排（宽屏）：A / B / C 同屏可见 ---------- */
+body.day .wrap,
+body.day .bar { max-width: 1400px; }
+
+.cols {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 30px 28px;
+  align-items: start;
+}
+.cols .col { padding-top: 34px; }
+
+/* 栏头随滚动粘在顶栏下沿，始终知道自己在哪一栏 */
+.cols .col-head {
+  position: sticky;
+  top: 63px;
+  z-index: 6;
+  margin: 0 -8px 16px;
+  padding: 10px 8px 12px;
+  background: rgba(247, 245, 239, .94);
+  -webkit-backdrop-filter: blur(10px) saturate(1.08);
+  backdrop-filter: blur(10px) saturate(1.08);
+}
+
+/* 列宽变窄，卡片内边距与标题略收，正文仍保持 13.5px 可读 */
+.cols .paper { padding: 16px 16px 14px; grid-template-columns: 54px minmax(0, 1fr); }
+.cols .paper h3 { font-size: 15.5px; }
+.cols .rank .sc { font-size: 21px; }
+.cols .notes dd { font-size: 13px; }
+
+@media (max-width: 1180px) {
+  .cols { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+/* 三栏同屏时栏目标签已无跳转意义，且高亮只能落在其中一栏会误导，直接隐藏 */
+@media (min-width: 1181px) {
+  body.day .jump { display: none; }
+}
+
+@media (max-width: 820px) {
+  .cols { grid-template-columns: 1fr; gap: 6px; }
+  .cols .col { padding-top: 26px; }
+  .cols .col-head {
+    position: static; margin: 0 0 14px; padding: 0 0 12px;
+    background: none; -webkit-backdrop-filter: none; backdrop-filter: none;
+  }
+  .cols .paper { padding: 18px; grid-template-columns: 1fr; }
+  .cols .paper h3 { font-size: 17px; }
+  .cols .rank .sc { font-size: 15px; }
+  .cols .notes dd { font-size: 13.5px; }
+}
+
 .paper {
   position: relative; display: grid; grid-template-columns: 64px minmax(0, 1fr);
   gap: 6px; padding: 20px 22px 18px;
