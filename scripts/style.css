@@ -501,3 +501,64 @@ code {
   .paper, .notes > div, .row { grid-template-columns: minmax(0, 1fr); }
   .paper h3, .fmain, .notes dd, .meta { overflow-wrap: anywhere; }
 }
+
+/* ---------- 左侧竖排导航（桌面）：栏目全称 + 各区块，一屏看全 ---------- */
+.page {
+  display: grid;
+  grid-template-columns: 184px minmax(0, 1fr);
+  gap: 30px;
+  align-items: start;
+}
+
+.rail {
+  position: sticky;
+  top: 84px;
+  padding-top: 34px;
+  font-size: 13px;
+}
+.rail-h {
+  margin: 0 0 8px; padding-left: 12px;
+  font-size: 10.5px; letter-spacing: .14em; text-transform: uppercase; color: var(--faint);
+}
+.rail a {
+  display: flex; align-items: baseline; gap: 8px;
+  padding: 6px 8px 6px 11px; margin-bottom: 1px;
+  border-radius: 9px; border-left: 2px solid transparent;
+  color: var(--muted); text-decoration: none; line-height: 1.4;
+  transition: background .15s, color .15s;
+}
+.rail a b {
+  flex: none; min-width: 13px; font-size: 10.5px; font-weight: 700;
+  letter-spacing: .04em; color: var(--faint);
+}
+.rail a:hover { background: rgba(27, 27, 24, .045); color: var(--ink); }
+.rail a.active {
+  background: rgba(31, 92, 76, .085);
+  color: var(--accent-ink); border-left-color: var(--accent);
+}
+.rail a.active b { color: var(--accent); }
+.rail .rail-top { margin-top: 14px; color: var(--faint); }
+
+@media (max-width: 1023px) {
+  .page { grid-template-columns: 1fr; gap: 0; }
+  .rail { display: none; }
+  .jump { overflow-x: auto; scrollbar-width: none; }
+  .jump::-webkit-scrollbar { display: none; }
+}
+@media (min-width: 1024px) {
+  .jump { display: none; }
+}
+/* 日报页容器略宽，给左侧导航让位，正文阅读宽度保持 ~950px */
+body.day .wrap,
+body.day .bar { max-width: 1180px; }
+/* 平板宽度（761–1023px）：顶栏导航换行铺满，避免横向滚动把后几项藏起来 */
+@media (min-width: 761px) and (max-width: 1023px) {
+  .bar {
+    height: auto; flex-wrap: wrap; row-gap: 4px;
+    padding-top: 10px; padding-bottom: 10px;
+  }
+  .jump {
+    order: 3; width: 100%; margin-left: 0; overflow: visible;
+    flex-wrap: wrap; gap: 2px;
+  }
+}

@@ -460,6 +460,21 @@ def build_day(doc: dict, day: str, text: str, templates: Path, css: str, args, d
     if doc["health_rows"]:
         nav += '<a href="#health">健康度</a>'
 
+    # 左侧竖排导航：栏目全称 + 各区块，比顶栏横排能多放且能显示全称
+    rail_items = [
+        f'<a href="#col-{s["letter"].lower()}"><b>{s["letter"]}</b><span>{html.escape(s["name"])}</span></a>'
+        for s in sections
+        if s["letter"]
+    ]
+    if doc["trends"]:
+        rail_items.append('<a href="#trends"><b>◆</b><span>跨栏趋势</span></a>')
+    if doc["watch"]:
+        rail_items.append('<a href="#watch"><b>◆</b><span>未入栏但值得看</span></a>')
+    if doc["health_rows"]:
+        rail_items.append('<a href="#health"><b>◆</b><span>数据健康度</span></a>')
+    rail_items.append('<a class="rail-top" href="#main"><b>↑</b><span>回到顶部</span></a>')
+    rail = "".join(rail_items)
+
     window = header_value(doc["header"], "检索窗口")
     source = header_value(doc["header"], "数据源")
     scoring = header_value(doc["header"], "打分")
@@ -494,6 +509,7 @@ def build_day(doc: dict, day: str, text: str, templates: Path, css: str, args, d
         "{{SOURCE_LINE}}": source_line,
         "{{SCORING}}": md_inline(scoring) if scoring else "六维合计 100：主题 35 / 方法 20 / 期刊 15 / 网络 10 / 应用 10 / 存档 10，各维封顶、总分重算。",
         "{{NAV}}": nav,
+        "{{RAIL}}": rail,
         "{{SECTIONS}}": sections_html,
         "{{TRENDS}}": trends_html,
         "{{WATCH}}": watch_html,

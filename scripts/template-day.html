@@ -13,7 +13,7 @@
 {{CSS}}
 </style>
 </head>
-<body>
+<body class="day">
 <a class="skip" href="#main">跳到正文</a>
 
 <header class="top">
@@ -30,29 +30,38 @@
 </header>
 
 <main id="main" class="wrap">
-  <section class="hero">
-    <div class="dateline">
-      <span class="d">{{DATE}}</span>
-      <span class="wk">{{WEEKDAY}}</span>
-      <span class="sep"></span>
-      <span>文献日报{{EDITION}}</span>
-    </div>
-    <h1>{{HEADLINE}}</h1>
-    <p class="lede">{{LEDE}}</p>
-    <ul class="stats">{{STATS}}</ul>
-    <p class="source-line">{{SOURCE_LINE}}</p>
-    <details class="method">
-      <summary>打分口径</summary>
-      <p>{{SCORING}}</p>
-    </details>
-  </section>
+
+  <div class="page">
+    <aside class="rail" aria-label="本页导航">
+      <p class="rail-h">本页栏目</p>
+      {{RAIL}}
+    </aside>
+    <div class="content">
+      <section class="hero">
+        <div class="dateline">
+          <span class="d">{{DATE}}</span>
+          <span class="wk">{{WEEKDAY}}</span>
+          <span class="sep"></span>
+          <span>文献日报{{EDITION}}</span>
+        </div>
+        <h1>{{HEADLINE}}</h1>
+        <p class="lede">{{LEDE}}</p>
+        <ul class="stats">{{STATS}}</ul>
+        <p class="source-line">{{SOURCE_LINE}}</p>
+        <details class="method">
+          <summary>打分口径</summary>
+          <p>{{SCORING}}</p>
+        </details>
+      </section>
 
 {{SECTIONS}}
 {{TRENDS}}
 {{WATCH}}
 {{HEALTH}}
 
-  <p class="empty" id="empty" hidden>没有匹配的条目 —— 按 <kbd>Esc</kbd> 清空筛选。</p>
+      <p class="empty" id="empty" hidden>没有匹配的条目 —— 按 <kbd>Esc</kbd> 清空筛选。</p>
+    </div>
+  </div>
 </main>
 
 <footer class="foot">
@@ -101,7 +110,8 @@
     });
   }
 
-  var links = Array.prototype.slice.call(document.querySelectorAll('.jump a[href^="#"]'));
+  var links = Array.prototype.slice.call(document.querySelectorAll('.jump a[href^="#"], .rail a[href^="#"]'))
+    .filter(function (a) { return a.getAttribute('href') !== '#main'; });
   var targets = links.map(function (a) { return document.querySelector(a.getAttribute('href')); });
   function mark(id) {
     links.forEach(function (a) { a.classList.toggle('active', a.getAttribute('href') === '#' + id); });

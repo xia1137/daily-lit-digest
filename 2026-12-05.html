@@ -514,9 +514,69 @@ code {
   .paper h3, .fmain, .notes dd, .meta { overflow-wrap: anywhere; }
 }
 
+/* ---------- 左侧竖排导航（桌面）：栏目全称 + 各区块，一屏看全 ---------- */
+.page {
+  display: grid;
+  grid-template-columns: 184px minmax(0, 1fr);
+  gap: 30px;
+  align-items: start;
+}
+
+.rail {
+  position: sticky;
+  top: 84px;
+  padding-top: 34px;
+  font-size: 13px;
+}
+.rail-h {
+  margin: 0 0 8px; padding-left: 12px;
+  font-size: 10.5px; letter-spacing: .14em; text-transform: uppercase; color: var(--faint);
+}
+.rail a {
+  display: flex; align-items: baseline; gap: 8px;
+  padding: 6px 8px 6px 11px; margin-bottom: 1px;
+  border-radius: 9px; border-left: 2px solid transparent;
+  color: var(--muted); text-decoration: none; line-height: 1.4;
+  transition: background .15s, color .15s;
+}
+.rail a b {
+  flex: none; min-width: 13px; font-size: 10.5px; font-weight: 700;
+  letter-spacing: .04em; color: var(--faint);
+}
+.rail a:hover { background: rgba(27, 27, 24, .045); color: var(--ink); }
+.rail a.active {
+  background: rgba(31, 92, 76, .085);
+  color: var(--accent-ink); border-left-color: var(--accent);
+}
+.rail a.active b { color: var(--accent); }
+.rail .rail-top { margin-top: 14px; color: var(--faint); }
+
+@media (max-width: 1023px) {
+  .page { grid-template-columns: 1fr; gap: 0; }
+  .rail { display: none; }
+  .jump { overflow-x: auto; scrollbar-width: none; }
+  .jump::-webkit-scrollbar { display: none; }
+}
+@media (min-width: 1024px) {
+  .jump { display: none; }
+}
+/* 日报页容器略宽，给左侧导航让位，正文阅读宽度保持 ~950px */
+body.day .wrap,
+body.day .bar { max-width: 1180px; }
+/* 平板宽度（761–1023px）：顶栏导航换行铺满，避免横向滚动把后几项藏起来 */
+@media (min-width: 761px) and (max-width: 1023px) {
+  .bar {
+    height: auto; flex-wrap: wrap; row-gap: 4px;
+    padding-top: 10px; padding-bottom: 10px;
+  }
+  .jump {
+    order: 3; width: 100%; margin-left: 0; overflow: visible;
+    flex-wrap: wrap; gap: 2px;
+  }
+}
 </style>
 </head>
-<body>
+<body class="day">
 <a class="skip" href="#main">跳到正文</a>
 
 <header class="top">
@@ -533,22 +593,29 @@ code {
 </header>
 
 <main id="main" class="wrap">
-  <section class="hero">
-    <div class="dateline">
-      <span class="d">2026-12-05</span>
-      <span class="wk">星期六</span>
-      <span class="sep"></span>
-      <span>文献日报</span>
-    </div>
-    <h1>2026 年 12 月 5 日</h1>
-    <p class="lede">5 栏 25 篇 · 摘要级速览 · 六维打分，栏内排名。</p>
-    <ul class="stats"><li><span class="k">候选池</span><span class="v">62<small>篇</small></span></li><li><span class="k">入选</span><span class="v">25<small>篇</small></span></li><li><span class="k">平均分</span><span class="v">83.8</span></li><li><span class="k">最高分</span><span class="v">90</span></li></ul>
-    <p class="source-line">检索窗口 2026-11-05 → 2026-12-05（30 天） · 数据源 OpenAlex（21 个 T1/T2 期刊 ISSN 白名单）+ arXiv 预印本</p>
-    <details class="method">
-      <summary>打分口径</summary>
-      <p>六维合计 100（主题35/方法20/期刊15/网络10/应用10/存档10），各维封顶、总分重算</p>
-    </details>
-  </section>
+
+  <div class="page">
+    <aside class="rail" aria-label="本页导航">
+      <p class="rail-h">本页栏目</p>
+      <a href="#col-a"><b>A</b><span>电化学催化</span></a><a href="#col-b"><b>B</b><span>光催化</span></a><a href="#col-c"><b>C</b><span>传统催化（热催化）</span></a><a href="#col-d"><b>D</b><span>材料合成</span></a><a href="#col-e"><b>E</b><span>有机合成</span></a><a href="#trends"><b>◆</b><span>跨栏趋势</span></a><a href="#watch"><b>◆</b><span>未入栏但值得看</span></a><a href="#health"><b>◆</b><span>数据健康度</span></a><a class="rail-top" href="#main"><b>↑</b><span>回到顶部</span></a>
+    </aside>
+    <div class="content">
+      <section class="hero">
+        <div class="dateline">
+          <span class="d">2026-12-05</span>
+          <span class="wk">星期六</span>
+          <span class="sep"></span>
+          <span>文献日报</span>
+        </div>
+        <h1>2026 年 12 月 5 日</h1>
+        <p class="lede">5 栏 25 篇 · 摘要级速览 · 六维打分，栏内排名。</p>
+        <ul class="stats"><li><span class="k">候选池</span><span class="v">62<small>篇</small></span></li><li><span class="k">入选</span><span class="v">25<small>篇</small></span></li><li><span class="k">平均分</span><span class="v">83.8</span></li><li><span class="k">最高分</span><span class="v">90</span></li></ul>
+        <p class="source-line">检索窗口 2026-11-05 → 2026-12-05（30 天） · 数据源 OpenAlex（21 个 T1/T2 期刊 ISSN 白名单）+ arXiv 预印本</p>
+        <details class="method">
+          <summary>打分口径</summary>
+          <p>六维合计 100（主题35/方法20/期刊15/网络10/应用10/存档10），各维封顶、总分重算</p>
+        </details>
+      </section>
 
 
     <section class="col" id="col-a" style="--col:#0f766e">
@@ -958,7 +1025,9 @@ code {
       <p class="note">25 篇全部为<strong>摘要级</strong>，未做全文精读。要哪一篇的精读卡，报编号（A1–E5）即可。</p>
     </section>
 
-  <p class="empty" id="empty" hidden>没有匹配的条目 —— 按 <kbd>Esc</kbd> 清空筛选。</p>
+      <p class="empty" id="empty" hidden>没有匹配的条目 —— 按 <kbd>Esc</kbd> 清空筛选。</p>
+    </div>
+  </div>
 </main>
 
 <footer class="foot">
@@ -1007,7 +1076,8 @@ code {
     });
   }
 
-  var links = Array.prototype.slice.call(document.querySelectorAll('.jump a[href^="#"]'));
+  var links = Array.prototype.slice.call(document.querySelectorAll('.jump a[href^="#"], .rail a[href^="#"]'))
+    .filter(function (a) { return a.getAttribute('href') !== '#main'; });
   var targets = links.map(function (a) { return document.querySelector(a.getAttribute('href')); });
   function mark(id) {
     links.forEach(function (a) { a.classList.toggle('active', a.getAttribute('href') === '#' + id); });
