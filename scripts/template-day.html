@@ -29,6 +29,11 @@
   <div class="bar-line"><i id="bar"></i></div>
 </header>
 
+<details class="mnav" id="mnav">
+  <summary aria-label="打开本页目录"><span class="mn-ic" aria-hidden="true">☰</span><span>目录</span></summary>
+  <nav class="mnav-list" aria-label="本页导航">{{RAIL}}</nav>
+</details>
+
 <main id="main" class="wrap">
 
   <div class="page">
@@ -110,8 +115,9 @@
     });
   }
 
-  var links = Array.prototype.slice.call(document.querySelectorAll('.jump a[href^="#"], .rail a[href^="#"]'))
-    .filter(function (a) { return a.getAttribute('href') !== '#main'; });
+  var links = Array.prototype.slice.call(
+    document.querySelectorAll('.jump a[href^="#"], .rail a[href^="#"], .mnav-list a[href^="#"]')
+  ).filter(function (a) { return a.getAttribute('href') !== '#main'; });
   var targets = links.map(function (a) { return document.querySelector(a.getAttribute('href')); });
   function mark(id) {
     links.forEach(function (a) { a.classList.toggle('active', a.getAttribute('href') === '#' + id); });
@@ -121,6 +127,20 @@
       entries.forEach(function (en) { if (en.isIntersecting) mark(en.target.id); });
     }, { rootMargin: '-15% 0px -70% 0px' });
     targets.forEach(function (t) { if (t) obs.observe(t); });
+  }
+
+  // 手机版「目录」浮层：点条目后自动收起，点空白处也收起
+  var mnav = document.getElementById('mnav');
+  if (mnav) {
+    mnav.querySelectorAll('a').forEach(function (a) {
+      a.addEventListener('click', function () { mnav.removeAttribute('open'); });
+    });
+    document.addEventListener('click', function (e) {
+      if (mnav.open && !mnav.contains(e.target)) mnav.removeAttribute('open');
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && mnav.open) mnav.removeAttribute('open');
+    });
   }
 
   var ticking = false;
