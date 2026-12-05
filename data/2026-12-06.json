@@ -1,0 +1,433 @@
+{
+  "date": "2026-12-06",
+  "weekday": "星期日",
+  "title": "文献日报 · 2026-12-06",
+  "stats": {
+    "candidates": 80,
+    "selected": 15,
+    "average": "80.1",
+    "best": 91
+  },
+  "sections": [
+    {
+      "letter": "A",
+      "name": "电化学催化",
+      "desc": "",
+      "papers": [
+        {
+          "id": "A1",
+          "title": "Ni–Cu Dilute Alloy Facilitated Water Activation Enables Ampere-Level NO Electroreduction to Ammonia",
+          "journal": "Adv. Mater.",
+          "date": "2026-12-03",
+          "score": 89,
+          "dims": [
+            35,
+            17,
+            14,
+            6,
+            9,
+            8
+          ],
+          "notes": {
+            "一句话": "稀合金里加一点点 Ni，把 Cu 的\"水解离\"短板补上，NO 电还原制氨直接推到**安培级**。",
+            "方法": "Ni₁Cu 稀合金；in situ 红外 + 理论计算；MEA 电解槽验证。",
+            "结果": "部分电流密度 **1427.7 mA cm⁻²** @ −0.25 V vs RHE，产率 10.7 mmol h⁻¹ cm⁻²，FE 93.6%，单程转化 60.9%；MEA 下 12.9 A、FE 86.1%、全电池能效 22.9%；附 TEA。",
+            "点评": "亮点是把\"水活化\"和\"NO 加氢\"两个瓶颈用一个稀合金同时解决，且给了 MEA 与成本测算。可疑：NO 来源（工业尾气 vs 配气）没在摘要里区分，真实烟气里的 SO₂/O₂ 干扰未验证。"
+          },
+          "source": "仅摘要（Wiley，OpenAlex 倒排索引还原）"
+        },
+        {
+          "id": "A2",
+          "title": "Oxidation state of sulfur modification controls the CO2 electroreduction activity of Fe(III) porphyrin catalysts",
+          "journal": "Chem. Commun.",
+          "date": "2026-11-09",
+          "score": 76,
+          "dims": [
+            33,
+            18,
+            7,
+            5,
+            5,
+            8
+          ],
+          "notes": {
+            "一句话": "分子模型验证了\"硫掺杂 Fe 单原子催化剂\"里一个常被忽略的变量：**硫的氧化态**，而不是硫的有无。",
+            "方法": "合成硫醚型与亚砜型两种 Fe(III) 卟啉，模拟第二配位层的 S 掺杂 Fe SAC；对比 CO₂RR 活性与 Fe–CO 键强。",
+            "结果": "硫氧化态显著改变关键中间体的 Fe–CO 结合强度，直接对应活性差异。",
+            "点评": "用可精确表征的分子体系去拆解 SAC 里说不清的\"杂原子效应\"，思路干净。局限：只解释了键强，没给 TOF/过电位等可比的器件级数据。"
+          },
+          "source": "摘要"
+        },
+        {
+          "id": "A3",
+          "title": "Direct solvothermal growth of morphology-controlled TaS2 on substrates enables stable self-supported hydrogen evolution electrocatalysts",
+          "journal": "J. Mater. Chem. A",
+          "date": "2026-10-26",
+          "score": 74,
+          "dims": [
+            32,
+            16,
+            8,
+            5,
+            6,
+            7
+          ],
+          "notes": {
+            "一句话": "TMD 电催化剂一直靠气相/固相法，这篇给出**溶液相直接长在基底上**的通用路线。",
+            "方法": "TaCl₅ + 1-十二硫醇/甲苯溶剂热；加辛胺把形貌从纳米盘调到纳米片，保持单相 1T；直接长在 Ta 片与碳布上做自支撑电极。",
+            "结果": "酸性 HER 下 TaS₂ 纳米片/Ta 片活性最高；所有自支撑电极长期稳定性都好。",
+            "点评": "价值在\"合成方法\"而非纪录性能：溶液法可放大、可涂布，是 TMD 从实验室走向器件的必要一步。注意 1T 相的热稳定性没交代，工况下会不会转 2H 是关键问题。"
+          },
+          "source": "摘要（CC-BY）"
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "name": "光催化",
+      "desc": "",
+      "papers": [
+        {
+          "id": "B1",
+          "title": "Double Donor-π-Acceptor Structured Covalent Organic Frameworks Enable Sacrificial-Agent-Free H2O2 Photosynthesis and Continuous Water Treatment",
+          "journal": "JACS",
+          "date": "2026-12-01",
+          "score": 90,
+          "dims": [
+            35,
+            19,
+            15,
+            5,
+            7,
+            9
+          ],
+          "notes": {
+            "一句话": "一次多组分反应同时完成\"骨架组装 + 亚胺部分转喹啉 + 氨基官能化\"，得到的 COF 在 **pH 0、无牺牲剂**下光合成 H₂O₂。",
+            "方法": "TTB-NH₂：氨基喹啉型双 D-π-A 结构，促进激子解离与载流子迁移；流动反应器连续产 H₂O₂。",
+            "结果": "产率 **10718 µmol g⁻¹ h⁻¹**（COF 体系最高档）；用天然河水连续运行 10 h；同时降解工业/药物污染物并实现可见光灭菌。",
+            "点评": "\"稳定性 + 激子解离 + 载流子传输\"三个老问题被一个合成策略同时解决，且直接上真实水体。可疑：pH 0 的强酸条件对实际水处理意味着必须预酸化，工程代价没讨论。"
+          },
+          "source": "摘要（CC-BY）"
+        },
+        {
+          "id": "B2",
+          "title": "Multicomponent One-Pot Construction of Fully π-Conjugated Imidazo[1,2-a]pyridine-Linked Covalent Organic Frameworks for Efficient Photocatalysis",
+          "journal": "Angew. Chem.",
+          "date": "2026-12-03",
+          "score": 86,
+          "dims": [
+            34,
+            18,
+            14,
+            5,
+            7,
+            8
+          ],
+          "notes": {
+            "一句话": "用 Groebke–Blackburn–Bienaymé 三组分反应换掉 COF 常见的亚胺键，得到**全共轭稠环连接**，稳定性和光吸收一起上去。",
+            "方法": "醛 + 2-氨基吡啶 + 苄基异腈一锅缩合，做出 14 个 ImPy-COF；纯水中直接还原 O₂ 产 H₂O₂。",
+            "结果": "ImPy-COF-14 在 pH 11 下 **4.56 mmol g⁻¹ h⁻¹**，比对应亚胺 COF 高 10 倍以上；420 nm 表观量子效率 **17.9%**，太阳能→化学能 1.16%。",
+            "点评": "换\"连接键\"是 COF 领域最有效的性能杠杆之一，GBB 反应给了个廉价入口。与 B1 同一赛道（H₂O₂），一个攻稳定性、一个攻共轭度，可以对照读。"
+          },
+          "source": "摘要（Wiley，OpenAlex 还原）"
+        },
+        {
+          "id": "B3",
+          "title": "The intermediate role of alkanes in the photocatalysed destruction of stearic acid on TiO2 'self-cleaning' films",
+          "journal": "Chem. Commun.",
+          "date": "2026-12-02",
+          "score": 70,
+          "dims": [
+            30,
+            17,
+            7,
+            5,
+            4,
+            7
+          ],
+          "notes": {
+            "一句话": "自清洁玻璃上\"硬脂酸膜被光催化分解\"的教科书图像可能是错的：中间先出现一层**液态烷烃**，把硬脂酸溶解后才送进表面。",
+            "方法": "TiO₂ 自清洁膜上硬脂酸膜的分解过程追踪，提出\"烷烃中间层—溶解—矿化\"通道。",
+            "结果": "初始快速生成薄液态烷烃层，随后完成氧化矿化。",
+            "点评": "一个具体但有趣的反例：说明涂层降解测试里\"面积消失\"不等于\"直接矿化\"。影响面窄，主要对自清洁涂层/标准测试方法有意义。"
+          },
+          "source": "摘要（CC-BY）"
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "name": "传统催化（热催化）",
+      "desc": "",
+      "papers": [
+        {
+          "id": "C1",
+          "title": "Heterogeneous–Homogeneous Dehydrogenation–Cyclization Cascades Mediated by Lewis Acid–Base Site Pairs on ZrO2-Based Catalysts",
+          "journal": "JACS",
+          "date": "2026-12-03",
+          "score": 91,
+          "dims": [
+            35,
+            19,
+            15,
+            5,
+            8,
+            9
+          ],
+          "notes": {
+            "一句话": "C6–C10 烷烃直接变芳烃：**多相脱氢 + 均相 Diels–Alder 环化**接力，绕开金属表面的 C–C 断裂。",
+            "方法": "低配位 Lewis 酸碱对（LAB）ZrO₂ 表面；三烯中间体走均相 Diels–Alder；系统动力学与位点滴定。",
+            "结果": "高转化率与高芳烃收率并存，避免氢解与骨架异构；按重量计收率与 Pt-分子筛相当甚至更高；催化剂可水洗/有机洗再生。",
+            "点评": "把\"多相 + 均相\"两步拆在不同相里，是对付\"脱氢要金属、环化要酸\"这对矛盾的巧解。可疑：均相 Diels–Alder 在气相/固定床里的停留时间匹配、以及三烯中间体的聚合副反应，摘要没给数据。"
+          },
+          "source": "摘要（ACS 摘要被屏蔽，OpenAlex 还原）"
+        },
+        {
+          "id": "C2",
+          "title": "Mechanochemical Synthesis of Ethylamines From Nitrogen and Ethanol",
+          "journal": "Angew. Chem.",
+          "date": "2026-12-03",
+          "score": 85,
+          "dims": [
+            32,
+            18,
+            14,
+            5,
+            8,
+            8
+          ],
+          "notes": {
+            "一句话": "球磨机里用 **N₂ + 乙醇**直接做出乙胺，完全绕开 Haber-Bosch 的 NH₃ 路线。",
+            "方法": "Fe–Cu 双金属，一锅顺序机械化学球磨；Fe 活化 N₂ 生成 Fe(N*) 氮化物中间体，Cu 促乙醇脱氢。",
+            "结果": "非贵金属体系下乙胺选择性/收率高；机械剪切是反应得以进行的关键条件。",
+            "点评": "意义在于\"去 NH₃ 化\"：把 C–N 成键从\"先造氨再反应\"改成\"氮直接进产物\"，对分布式小规模生产有想象力。局限：球磨的产能放大约束、以及 N* 中间体的定量证据链还需要补。"
+          },
+          "source": "摘要（Wiley，OpenAlex 还原）"
+        },
+        {
+          "id": "C3",
+          "title": "Dynamic Lattice Oxygen Exchange into CO and CO2 during Formic Acid Decomposition on Fe3O4(001)",
+          "journal": "ACS Catal.",
+          "date": "2026-12-03",
+          "score": 84,
+          "dims": [
+            33,
+            19,
+            12,
+            5,
+            6,
+            9
+          ],
+          "notes": {
+            "一句话": "甲酸在 Fe₃O₄(001) 上分解，产物里的**氧大多来自晶格**，而不是气相——Mars–van Krevelen 机理被量化到分子级。",
+            "方法": "¹⁸O 标记的程序升温谱 + STM + DFT。",
+            "结果": "含晶格氧的 CO 占比从 540–550 K 的 ~38% 升到 600 K 附近的 ~90%，CO₂ 同样以晶格氧为主；表面出现点蚀与氧空位累积；**超过 ~625 K 后选择性从脱水转向脱氢**。",
+            "点评": "给\"氧化物催化剂在反应中自我消耗/重构\"提供了可测的定量标尺（38%→90%）。对甲酸制氢的催化剂寿命判断很重要：晶格氧被抽干就是失活的前兆。"
+          },
+          "source": "摘要"
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "name": "材料合成",
+      "desc": "",
+      "papers": [
+        {
+          "id": "D1",
+          "title": "Pathway-Engineered Cooperative Assembly of Cage-Node Covalent Organic Frameworks by Coupling Cage Closure and Framework Propagation",
+          "journal": "JACS",
+          "date": "2026-12-02",
+          "score": 88,
+          "dims": [
+            34,
+            19,
+            15,
+            5,
+            6,
+            9
+          ],
+          "notes": {
+            "一句话": "分子笼不是预先做好再塞进骨架，而是**在 COF 结晶过程中原位长成节点**——骨架生长反过来把笼\"压扁\"成六边形。",
+            "方法": "亚胺分子笼在可逆共价键下动态演化；晶格传播诱导亚胺键向内重取向；金属配位可编程调控。",
+            "结果": "得到的框架兼具笼本征超微孔与骨架通道（分级孔），热/化学稳定性高，CO₂ 吸附分离性能与结构相关。",
+            "点评": "突破了 reticular 合成\"节点必须固定\"的前提，等于给 COF 节点开了一个连续可调的自由度。值得追的问题是：这种\"自适应节点\"的孔径分布能否真正单分散。"
+          },
+          "source": "摘要"
+        },
+        {
+          "id": "D2",
+          "title": "Selective Synthesis of α-Amino-Phosphonates as Agrochemical Ingredients by Pore Space Self-Partitioned MOF via Solvent-Free Tandem Kabachnik-Fields Reaction",
+          "journal": "Small",
+          "date": "2026-12-02",
+          "score": 74,
+          "dims": [
+            31,
+            17,
+            8,
+            5,
+            6,
+            7
+          ],
+          "notes": {
+            "一句话": "一个\"孔道自分隔\"的 MOF，把两种催化微环境装在同一框架里，无溶剂室温合成草甘膦类中间体。",
+            "方法": "新 MOF IITKGP-41：单一羧酸配体组装出 PSP（pore-space partition）+ 开放金属位点；单晶结构确认；Kabachnik–Fields 串联反应。",
+            "结果": "相比现有催化剂，亚磷酸三乙酯用量更少、α-氨基膦酸酯选择性与收率更高、可循环；甲醛可直接转化为草甘膦衍生物。",
+            "点评": "\"孔道分区\"是把两个不相容反应位点隔开的实用手段，且直接对准农药中间体。商业意义大于机理性突破。"
+          },
+          "source": "摘要（Wiley，OpenAlex 还原）"
+        },
+        {
+          "id": "D3",
+          "title": "Rigidness–softness combined MOF/HOF composite membranes for helium separation",
+          "journal": "Chem. Commun.",
+          "date": "2026-12-01",
+          "score": 69,
+          "dims": [
+            29,
+            15,
+            7,
+            5,
+            7,
+            6
+          ],
+          "notes": {
+            "一句话": "MOF 玻璃膜太脆、孔隙率又低；把 MOF 与 HOF 做成**互穿网络**，刚柔并济。",
+            "方法": "双重玻璃化策略，构建 MOF/HOF 互穿复合膜。",
+            "结果": "He 渗透率 **338 GPU**，He/CH₄ 选择性 **9.6**。",
+            "点评": "思路（用 HOF 的柔性补偿 MOF 玻璃的脆性）比数据更有价值；He/CH₄=9.6 在工业氦回收里属于可用但不惊艳的区间。"
+          },
+          "source": "摘要"
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "name": "有机合成",
+      "desc": "",
+      "papers": [
+        {
+          "id": "E1",
+          "title": "Total Synthesis of Belzutifan Induced by (S)-tert-Butanesulfinamide",
+          "journal": "Org. Lett.",
+          "date": "2026-12-02",
+          "score": 77,
+          "dims": [
+            32,
+            18,
+            8,
+            5,
+            7,
+            7
+          ],
+          "notes": {
+            "一句话": "用最便宜的叔丁亚磺酰胺做手性诱导，绕开贵金属催化和酶法拆分，一次建成 belzutifan 的三个手性中心。",
+            "方法": "(S)-亚磺酰胺促进的羟基化 + 底物控制的酮还原；还用上了不常见的 SN2 脱氧氟化、以及五元环顺式邻二醇的构建与位阻醇的构型翻转。",
+            "结果": "完成 belzutifan 全合成；全部试剂均为市售品，成本可控。",
+            "点评": "这是一条\"给工艺化学家看\"的路线：不追求新颖反应，追求可放大的廉价试剂与步骤。对做 API 路线设计的人参考价值高。"
+          },
+          "source": "摘要（ACS 摘要被屏蔽，OpenAlex 还原）"
+        },
+        {
+          "id": "E2",
+          "title": "Asymmetric Total Synthesis of (−)-Rossinone B via a Bioinspired One-Pot Five-Step Reaction Cascade Mediated by p-Benzoquinone",
+          "journal": "Org. Lett.",
+          "date": "2026-12-04",
+          "score": 76,
+          "dims": [
+            33,
+            18,
+            8,
+            5,
+            4,
+            8
+          ],
+          "notes": {
+            "一句话": "从生源假说出发，用对苯醌一锅引发**五步级联**，7 步、21% 总收率拿到 (−)-rossinone B。",
+            "方法": "光活性环氧溴化物为起点；醌前体在 Et₃N/H₂O/对苯醌/N₂ 下走一锅五步级联；空气气氛则改走环氧化，得 5,6-epoxy-rossinone B（42%）。",
+            "结果": "7 步、总收率 **21%**；换气氛即可切换产物。",
+            "点评": "\"气氛开关产物\"是这类仿生级联最迷人的地方，说明中间体分支由氧化态决定。实用上 21% 总收率对复杂天然产物已属不错。"
+          },
+          "source": "摘要（ACS 摘要被屏蔽，OpenAlex 还原）"
+        },
+        {
+          "id": "E3",
+          "title": "A metallacycle-couple-close approach to fused polycyclic frameworks: synthesis of the proposed structure of a stilbene–phenylpropanoid natural product",
+          "journal": "Chem. Commun.",
+          "date": "2026-12-03",
+          "score": 72,
+          "dims": [
+            31,
+            18,
+            7,
+            5,
+            4,
+            7
+          ],
+          "notes": {
+            "一句话": "金属杂环通常靠\"插入\"关环，这里提出**偶联-闭环**的新模式，快速搭稠合多环。",
+            "方法": "metallacycle-couple-close 策略；合成所提出的结构 10，并与 NMR 数据比对。",
+            "结果": "NMR 比对提示真实结构应为**反式稠合的 24**，而非原先提议的结构，尚待直接合成验证。",
+            "点评": "两个价值：一是关环模式本身，二是**顺手纠正了一个文献结构**。后者在天然产物领域很常见但很少被正面报道。"
+          },
+          "source": "摘要"
+        }
+      ]
+    }
+  ],
+  "trends": [
+    "**光催化 H₂O₂ 进入\"无牺牲剂 + 真实水体\"阶段**：B1 在 pH 0 纯水、B2 在 pH 11 纯水，都甩掉了醇类牺牲剂，并各自用流动/连续装置验证。",
+    "**晶格/载体不再是被动背景**：C3 量化了 Fe₃O₄ 里晶格氧对产物的贡献（38%→90%）；C1 则把反应分到\"多相脱氢 + 均相环化\"两个相里。",
+    "**脱氨化路线（去 Haber-Bosch）开始出现**：C3 用 N₂ + 乙醇机械化学直接成 C–N 键，绕开 NH₃。",
+    "**COF 的竞争焦点从\"做出来\"转向\"连接键与节点\"**：B2 换连接键（GBB 稠环）、B1 加氨基喹啉双 D-π-A、D1 让笼节点原位生长。",
+    "**电合成仍是\"安培级 + MEA + TEA\"三件套**：A1 一条线全部给齐。"
+  ],
+  "watch": [
+    {
+      "title": "Mn single-atom anchored Cu2O/Cu nanowires for nitrate-to-ammonia across broad concentration",
+      "journal": "Appl. Catal. B",
+      "note": "摘要未开放，仅元数据"
+    },
+    {
+      "title": "Ambient synthesis of 6.2 nm large-pore 3D covalent organic frameworks",
+      "journal": "Nat. Commun.",
+      "note": ""
+    },
+    {
+      "title": "Hybridization-Divergence-Enabled Spectroscopic Signatures for Probing Multivariate COFs",
+      "journal": "Angew",
+      "note": ""
+    },
+    {
+      "title": "Direct Visualization Reveals Structure-Discriminative Anisotropic Transport of Macromolecules Within MOF Single Crystals",
+      "journal": "Small",
+      "note": ""
+    },
+    {
+      "title": "Heterogeneous Photocatalyzed Fluorosulfonamidation and Pyridylation of Alkenes",
+      "journal": "Org. Lett.",
+      "note": ""
+    }
+  ],
+  "health": {
+    "rows": [
+      [
+        "源",
+        "状态"
+      ],
+      [
+        "OpenAlex（40 刊白名单）",
+        "正常。本期五簇两路共命中 ~700 篇/30 天"
+      ],
+      [
+        "Semantic Scholar",
+        "**首次明显拖后腿**：12-03 之后新发的 ACS/Elsevier 论文大量 404 或摘要被 elide"
+      ],
+      [
+        "arXiv",
+        "正常，但本期无入选（预印本质量不足）"
+      ]
+    ],
+    "note": ""
+  }
+}

@@ -1,5 +1,44 @@
 [
   {
+    "date": "2026-12-06",
+    "weekday": "星期日",
+    "count": 15,
+    "average": "80.1",
+    "sections": [
+      {
+        "letter": "A",
+        "name": "电化学催化",
+        "count": 3
+      },
+      {
+        "letter": "B",
+        "name": "光催化",
+        "count": 3
+      },
+      {
+        "letter": "C",
+        "name": "传统催化（热催化）",
+        "count": 3
+      },
+      {
+        "letter": "D",
+        "name": "材料合成",
+        "count": 3
+      },
+      {
+        "letter": "E",
+        "name": "有机合成",
+        "count": 3
+      }
+    ],
+    "top": {
+      "id": "C1",
+      "title": "Heterogeneous–Homogeneous Dehydrogenation–Cyclization Cascades Mediated by Lewis Acid–Base Site Pairs on ZrO2-Based Catalysts",
+      "journal": "JACS",
+      "score": 91
+    }
+  },
+  {
     "date": "2026-12-05",
     "weekday": "星期六",
     "count": 25,
