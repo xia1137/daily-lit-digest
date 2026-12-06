@@ -1,0 +1,455 @@
+{
+  "date": "2026-12-07",
+  "weekday": "星期一",
+  "title": "文献日报 · 2026-12-07",
+  "stats": {
+    "candidates": 56,
+    "selected": 16,
+    "average": "81.1",
+    "best": 90
+  },
+  "sections": [
+    {
+      "letter": "A",
+      "name": "电化学催化",
+      "desc": "",
+      "papers": [
+        {
+          "id": "A1",
+          "title": "Orchestrating Temporary Ligand-Mediated Framework Reconstruction and Interfacial Charge Redistribution for Efficient Water Oxidation",
+          "journal": "Adv. Mater.",
+          "date": "2026-12-04",
+          "score": 88,
+          "dims": [
+            35,
+            18,
+            14,
+            5,
+            7,
+            9
+          ],
+          "notes": {
+            "一句话": "分子配合物做 OER 预催化剂时，\"临时配体\"通常被当成要甩掉的包袱；这篇反过来**让配体留在重构界面里参与催化**。",
+            "方法": "一系列钴超分子有机框架（CotPBA-anions），换不同临时配体（TL）做对照；理论计算解析配体–CoOOH 耦合对界面电荷的重分布。",
+            "结果": "Cl⁻ 因位阻小最易解离，驱动框架在阳极电位下重构出 CoOOH 域并与 tPBA 耦合；TOF **0.216 s⁻¹ @ 350 mV** 过电位，是同条件氧氢氧化物参比的 **36 倍**。",
+            "点评": "把\"重构\"从失活过程改写成设计变量，是这类工作的关键转向。可疑：TL 残留在界面里的长期稳定性、以及 Cl⁻ 解离依赖是否意味着体系对电解液阴离子敏感，摘要没展开。"
+          },
+          "source": "摘要（Wiley，OpenAlex 倒排索引还原）"
+        },
+        {
+          "id": "A2",
+          "title": "Oxygen-Functionalized Biomass-Derived Carbon Enables Co d-Band Center Downshift for High-Current-Density H2O2 Electrosynthesis",
+          "journal": "ACS Sustain. Chem. Eng.",
+          "date": "2026-12-03",
+          "score": 79,
+          "dims": [
+            33,
+            17,
+            8,
+            5,
+            8,
+            8
+          ],
+          "notes": {
+            "一句话": "Co–N₄ 单原子做 2e⁻ ORR 的通病是 OOH* 吸得太牢、O–O 被打断走向 4e⁻；用生物质碳上的**羧基**把 Co d 带压下去就解决了。",
+            "方法": "CoPc@OBPC：碳化–氧化–吸附三步法；operando 拉曼 + DFT。",
+            "结果": "H 池中 H₂O₂ 选择性 **98.88%**、FE **94.84%**；流动池 200 mA cm⁻² 下产率 **13.68 mol g⁻¹ h⁻¹**；产物可直接用于电芬顿降解染料/抗生素并具抗菌活性。",
+            "点评": "用\"载体官能团\"调单原子电子结构是老思路，但把产业链从生物质一直打通到水处理应用，工程完整度高。注意 −COOH 在高电位下的脱附/消耗未交代。"
+          },
+          "source": "摘要"
+        },
+        {
+          "id": "A3",
+          "title": "Ultraviolet Light-Induced Carbon Defects on Metal−Organic Framework-Derived Bimetallic NiCu@C with Greatly Improved Electrocatalytic Activity for Hydrogen Evolution",
+          "journal": "ACS Sustain. Chem. Eng.",
+          "date": "2026-12-03",
+          "score": 75,
+          "dims": [
+            32,
+            16,
+            8,
+            5,
+            7,
+            7
+          ],
+          "notes": {
+            "一句话": "碱性 HER 里 Ni 的软肋是 OH* 堵住 H* 位点；这篇用 **Cu 偏析**把 OH* 挪走，再用紫外光造 sp³ 碳缺陷加速传质。",
+            "方法": "NiM-MOF 衍生物（M 扫了 Sc→Zn 十种第四周期金属）筛出 NiCu；Joule 快速加热 + UV 辐照造缺陷。",
+            "结果": "UV-NiCu@C/NF 在 1000 mA cm⁻² 下过电位 **276 mV**；DFT 显示 Cu 偏析降低 d 带中心、缓解位点阻塞。",
+            "点评": "十种金属的筛选矩阵是有价值的数据（可直接当设计表用），但 1000 mA cm⁻² 下的稳定性时长没给，这是工业相关指标里最容易被跳过的一项。"
+          },
+          "source": "摘要"
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "name": "光催化",
+      "desc": "",
+      "papers": [
+        {
+          "id": "B1",
+          "title": "Resorcinol-Based A1–π–D–π–A2 Covalent Organic Polymers for Efficient H2O2 Photosynthesis From Air and Water",
+          "journal": "Adv. Funct. Mater.",
+          "date": "2026-12-05",
+          "score": 89,
+          "dims": [
+            35,
+            19,
+            14,
+            5,
+            8,
+            8
+          ],
+          "notes": {
+            "一句话": "不对称 A₁–π–D–π–A₂ 结构在聚合物里造出**内建电场**，直接从空气和水光合成 H₂O₂，不要牺牲剂。",
+            "方法": "间苯二酚基共聚物（CNDaPd），通过接头工程拉长 π 共轭；系统表征极化与激子结合能。",
+            "结果": "产率 **4175 µmol g⁻¹ h⁻¹**，是 RF 参比的 **15.6 倍**；420 nm 表观量子效率 **20.1%**。",
+            "点评": "\"不对称给体-受体\"在 COF/COP 里已是被验证的套路，这篇的增量在于把 A₁/A₂ 做成不同强度并给出定量关联。可疑：空气直接进料意味着 O₂ 分压波动，长期运行的产率稳定性未报。"
+          },
+          "source": "摘要（Wiley，OpenAlex 还原）"
+        },
+        {
+          "id": "B2",
+          "title": "Titanium Vacancies Boost Oxygen-Centered Hole Utilization Over Au/TiO2 for Photocatalytic Oxidative Coupling of Methane to C2+ Hydrocarbons",
+          "journal": "Adv. Funct. Mater.",
+          "date": "2026-12-05",
+          "score": 87,
+          "dims": [
+            34,
+            18,
+            14,
+            5,
+            8,
+            8
+          ],
+          "notes": {
+            "一句话": "甲烷光催化偶联的瓶颈是\"空穴用不上\"；Ti 空位重构 O 2p 电子态，把**氧中心空穴**攒到能活化 C–H 的程度。",
+            "方法": "Ti 空位工程化 TiO₂ 负载 Au 纳米颗粒；in situ 表征 + 理论计算。",
+            "结果": "C₂₊ 产率 **41.6 mmol g⁻¹ h⁻¹**、选择性 **90.3%**，优于同条件已报道的 POCM 体系。",
+            "点评": "Au 在这里同时收电子、Ti 空位攒空穴，分工清楚。但\"优于已报道体系\"的比较基准（光照强度、反应器）摘要没给，跨文献比数字要谨慎。"
+          },
+          "source": "摘要（Wiley，OpenAlex 还原）"
+        },
+        {
+          "id": "B3",
+          "title": "Asymmetric Polarization-Induced Spatial Cooperation of Redox Sites Enables Near-Unity CO Selectivity in Plastic Photoreforming",
+          "journal": "Adv. Mater.",
+          "date": "2026-12-04",
+          "score": 88,
+          "dims": [
+            34,
+            18,
+            14,
+            5,
+            9,
+            8
+          ],
+          "notes": {
+            "一句话": "塑料光重整制 CO 的老问题是\"过度氧化\"和\"CO₂ 回吸\"打架；用**定向电子漏斗**把氧化位和还原位在空间上分开。",
+            "方法": "Pt/ZnIn₂S₄ 上引入 Zn 空位与 Bi 修饰，静电势差驱动电子向 Pt 富集，形成空间协同的氧化/还原中心。",
+            "结果": "CO 选择性 **99.0%**，产率相对 Pt/ZnIn₂S₄ 提升 **19.6 倍**；放大反应器在**真实太阳光**下日产 **284.4 mmol g⁻¹**。",
+            "点评": "把\"位点空间分离\"从热催化搬到光催化，且做到了近单位选择性 + 户外验证，是本期应用完成度最高的一篇。可疑：Pt 用量与成本没报，塑料预处理（清洗/粉碎）能耗未计入。"
+          },
+          "source": "摘要（Wiley，OpenAlex 还原）"
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "name": "传统催化（热催化）",
+      "desc": "",
+      "papers": [
+        {
+          "id": "C1",
+          "title": "Structural chemistry of the second metal in Pt–M–zeolite catalysts for propane dehydrogenation: from static configurations to dynamic architectures",
+          "journal": "Chem. Commun.",
+          "date": "2026-12-01",
+          "score": 76,
+          "dims": [
+            32,
+            16,
+            7,
+            5,
+            7,
+            9
+          ],
+          "notes": {
+            "一句话": "综述：把 Pt–M–分子筛丙烷脱氢里\"第二金属到底在哪、怎么存在\"整理成 **9 种构型**的分类体系。",
+            "方法": "按位置/与 Pt 的相互作用/动态行为分类：骨架取代、离子交换、合金、金属间化合物、原子簇复合、氧桥 Pt–O–M、核壳、装饰、岛状修饰、动态演化物种、邻近双功能位。",
+            "结果": "对每种构型给出结构-功能关系；以 PtSn 为特例说明单一第二金属能有多少种形态；最后与非分子筛体系做半定量比较（活性/产率/稳定性）。",
+            "点评": "做 PDH 的人可以拿这张分类表直接对照自己的催化剂到底属于哪一类——这类\"结构地图\"比再报一个配方有用。局限：半定量比较依赖各家数据口径，不能当性能排行榜用。"
+          },
+          "source": "摘要（RSC）"
+        },
+        {
+          "id": "C2",
+          "title": "Experimental and Numerical Study of Perhydro-Benzyltoluene Dehydrogenation Kinetics over a Bimetallic Mo−Pt Catalyst",
+          "journal": "ACS Sustain. Chem. Eng.",
+          "date": "2026-12-01",
+          "score": 75,
+          "dims": [
+            31,
+            16,
+            8,
+            5,
+            8,
+            7
+          ],
+          "notes": {
+            "一句话": "液态有机储氢（LOHC）里 H12-BT 的放氢动力学被完整测了一遍，并指出\"转化率上不去\"的真凶是**中间体 H6-BT 太稳**。",
+            "方法": "1Mo–0.3Pt/Al₂O₃，3 bar、265–285 °C、W/FA₀ 11.07–92.3 g·h/mL；实验 + 动力学建模。",
+            "结果": "表观转化率最高 ~80%，而真实脱氢度只有 **60%**，因为 H6-BT 等部分脱氢中间体稳定累积；副产物甲基芴可由\"H0BT 氧化环化\"假设准确拟合；逐步放氢 vs 直接生成 H0BT 两条路径中后者可忽略。",
+            "点评": "对 LOHC 系统设计是硬数据：**别只看转化率，要看脱氢度**。模型里\"逐步加氢机理\"未被验证（作者自己也说明了），这是后续该补的实验。"
+          },
+          "source": "摘要"
+        },
+        {
+          "id": "C3",
+          "title": "Recent advances in the direct dehydrogenation of ethanol to acetaldehyde",
+          "journal": "Chem. Commun.",
+          "date": "2026-12-03",
+          "score": 72,
+          "dims": [
+            30,
+            15,
+            7,
+            5,
+            6,
+            9
+          ],
+          "notes": {
+            "一句话": "综述：乙醇直接脱氢制乙醛（副产清洁 H₂）对比传统 Wacker 工艺的进展盘点。",
+            "方法": "覆盖贵金属（Au、Ag、Pd 及其合金）、Cu 基催化剂，以及活性位识别、反应机理、构效关系、稳定化策略。",
+            "结果": "强调该路线原子经济性高、气液产物易分离、副产 H₂；并简要讨论新兴催化体系。",
+            "点评": "对做生物乙醇增值的人是一份现成的地图。真正的痛点（Cu 的烧结、乙醛深度脱羰）作者放在\"挑战\"里，说明这条线还没解决稳定性问题。"
+          },
+          "source": "摘要（RSC）"
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "name": "材料合成",
+      "desc": "",
+      "papers": [
+        {
+          "id": "D1",
+          "title": "sp3-Rich Ultramicroporous Zirconium Metal–Organic Framework Enables Humidity-Robust Molecular Sieving of Propylene/Propane",
+          "journal": "JACS",
+          "date": "2026-12-05",
+          "score": 88,
+          "dims": [
+            34,
+            18,
+            15,
+            5,
+            8,
+            8
+          ],
+          "notes": {
+            "一句话": "用两个\"紧凑且 sp³ 富\"的配体把 Zr-MOF 的孔压到超微孔，实现**高湿条件下**仍能筛丙烯/丙烷。",
+            "方法": "NNM-73：(+)-樟脑酸（d-cam）+ 双环[1.1.1]戊烷-1,3-二羧酸（bcp）双配体，hcp 拓扑（Zr-MOF 里罕见）。",
+            "结果": "C₃H₆/C₃H₈ 吸附比 **50.2**；穿透实验得聚合物级丙烯（≥99.96%），产率 1.07 mmol g⁻¹，分离因子 65.8；**~100% RH 下五个循环性能保持**。",
+            "点评": "第一个实现 C₃H₆/C₃H₈ 吸附分子筛的 Zr-MOF，且直击工业痛点（水汽）。sp³ 配体是这里的关键——比芳香配体更容易把孔道\"压窄而不塌\"。"
+          },
+          "source": "摘要（ACS 摘要被屏蔽，OpenAlex 还原）"
+        },
+        {
+          "id": "D2",
+          "title": "Sub-Ångström Linker Engineering Dictates Stepwise Conformational Locking in Tetraphenylethylene-Based MOFs for Predictable Luminescence and Boosted Two-Photon Bioimaging",
+          "journal": "Angew. Chem.",
+          "date": "2026-12-03",
+          "score": 84,
+          "dims": [
+            33,
+            18,
+            14,
+            5,
+            6,
+            8
+          ],
+          "notes": {
+            "一句话": "TPE 基 MOF 的苯环乱转导致发光不可控；用**亚埃级长度差**的接头把构象一步步\"锁死\"。",
+            "方法": "柔性 PCN-128 上后合成接枝一系列长度仅差零点几埃的线性二羧酸；SCXRD 逐级验证锁定。",
+            "结果": "得到连续可调的光致发光；最优 aPCN-128-DTDC 双光子吸收截面 **23949 GM**，是原始材料的 ~5 倍；纳米 MOF 用于 4T1 肿瘤细胞单/双光子成像。",
+            "点评": "\"亚埃尺度\"作为调节参数量化构象-光物理关联，思路很干净。局限：后合成接枝的可放大性与批次一致性是这类材料的通病，摘要未涉及。"
+          },
+          "source": "摘要（Wiley，OpenAlex 还原）"
+        },
+        {
+          "id": "D3",
+          "title": "CO2 Hydrogenation to Methanol Using Copper Catalysts Supported on UiO-66 and UiO-66-Derived ZrO2",
+          "journal": "ACS Catal.",
+          "date": "2026-12-03",
+          "score": 82,
+          "dims": [
+            32,
+            17,
+            12,
+            5,
+            9,
+            7
+          ],
+          "notes": {
+            "一句话": "铜锌锆体系要 60 wt% 铜才够用；把 Cu 分散进缺陷 UiO-66 或其焙烧衍生的 ZrO₂，**10 wt% 铜**就打平工业催化剂。",
+            "方法": "Cu-ZnO/UiO-66 与 Cu-ZnO/ZrO₂ 两条载体路线；流动反应器 250 °C、20 bar。",
+            "结果": "Cu-ZnO/ZrO₂（~10% Cu）甲醇时空产率 **3.14 mol h⁻¹ molCu⁻¹**，商用 Cu/ZnO/Al₂O₃ 为 **0.72**（前 9%）。",
+            "点评": "低压（≤20 bar）甲醇合成对分布式/可再生 H₂ 场景很关键，这篇把\"低铜载量\"做成了优势。可疑：只给了初始活性，Cu 在 250 °C 下的烧结与长周期数据缺失。"
+          },
+          "source": "摘要"
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "name": "有机合成",
+      "desc": "",
+      "papers": [
+        {
+          "id": "E1",
+          "title": "Biocatalytic asymmetric Drago–Mukaiyama hydration",
+          "journal": "Nat. Catal.",
+          "date": "2026-12-03",
+          "score": 90,
+          "dims": [
+            35,
+            19,
+            15,
+            5,
+            7,
+            9
+          ],
+          "notes": {
+            "一句话": "Drago–Mukaiyama 水合一直是\"能反应但难控立体\"的经典难题；把细胞色素 P450<sub>BM3</sub> 改造成**水合酶**，直接给出 99% ee。",
+            "方法": "P450<sub>BM3</sub> 重新利用为 Drago–Mukaiyama 水合酶，有氧条件下催化端烯与内烯；机理研究追踪金属氢负 HAT 与 O₂ 的不对称自由基加成。",
+            "结果": "多种手性醇 **up to 99% ee**；后续过氧化氢中间体的**平行动力学拆分**进一步抬高醇的 ee。",
+            "点评": "这可能是本期最重要的一篇：把一条长期\"只能靠底物控制\"的反应，变成可由酶口袋控制的对映选择性反应。可预期它会迅速被用于天然产物后期官能化。"
+          },
+          "source": "摘要（CC-BY）"
+        },
+        {
+          "id": "E2",
+          "title": "Gram-Scale Total Synthesis of Dactyllactone A",
+          "journal": "Org. Lett.",
+          "date": "2026-11-30",
+          "score": 79,
+          "dims": [
+            33,
+            18,
+            8,
+            5,
+            7,
+            8
+          ],
+          "notes": {
+            "一句话": "阿朴啡类生物碱 dactyllactone A 的**克级**全合成，7 步、33% 总收率。",
+            "方法": "汇聚式三组分 Catellani 反应、Au(I)/Ag(I) 分子内氢胺化、光致 6π 电环化构建苯并呋喃-内酯稠合的 6/6/6/5 四环核心。",
+            "结果": "7 步线性合成、总收率 33%、克级规模；解决天然来源不足，供后续抗炎活性评价。",
+            "点评": "\"克级 + 33%\" 在天然产物全合成里是很实用的指标，Catellani 三组分的汇聚式用法值得借鉴。"
+          },
+          "source": "摘要"
+        },
+        {
+          "id": "E3",
+          "title": "Total Synthesis of (±)-Gnetin C and Congeners by a Biomimetic Diastereoselective Mn(III)-Based Formal [3 + 2] Radical Addition",
+          "journal": "Org. Lett.",
+          "date": "2026-11-25",
+          "score": 75,
+          "dims": [
+            32,
+            17,
+            8,
+            5,
+            5,
+            8
+          ],
+          "notes": {
+            "一句话": "仿生策略：用 Mn(III) 介导的形式自由基 [3+2] 加成 + 芳构化，一步建二氢苯并呋喃核心。",
+            "方法": "关键步为 Mn(III) 自由基环化/芳构化，随后烯烃化组装芪骨架；同一路线扩展到两个全甲基化同系物。",
+            "结果": "(±)-gnetin C **10 步**完成；gnetin D 与 longusol A 各 8 步，总收率 12% 与 13%。",
+            "点评": "典型的\"一条路线打三个相似物\"，对芪类二聚体的 SAR 研究有用。收率一般，但路线短、可平行。"
+          },
+          "source": "摘要（CC-BY）"
+        },
+        {
+          "id": "E4",
+          "title": "Formal and total synthesis of (+)-cycloclavine",
+          "journal": "Chem. Commun.",
+          "date": "2026-11-23",
+          "score": 71,
+          "dims": [
+            31,
+            16,
+            7,
+            5,
+            5,
+            7
+          ],
+          "notes": {
+            "一句话": "两条互补路线做 (+)-cycloclavine，关键分别是**微波辅助仿生 Wolff 重排**和改良的晚期 Simmons–Smith 环丙烷化。",
+            "方法": "仿生 Wolff 重排构建核心；晚期环丙烷化安装环丙烷。",
+            "结果": "完成形式全合成与全合成两条路线。",
+            "点评": "短通讯，信息量有限；价值主要在\"Wolff 重排可被微波高效驱动\"这一点上，做麦角碱类的人可以取用。"
+          },
+          "source": "摘要"
+        }
+      ]
+    }
+  ],
+  "trends": [
+    "**\"把失活过程变成设计变量\"**：A1 让本该解离的临时配体留在重构界面里参与 OER，与上期的\"亚稳态捕获\"一脉相承。",
+    "**位点空间分离成为通用手法**：B3（氧化位/还原位分置）与上期 C1（金属位/酸碱位解耦）用的是同一套语言。",
+    "**酶催化继续吃经典反应的硬骨头**：E1 把 Drago–Mukaiyama 水合做到 99% ee，反应类型从\"化学家控制\"转向\"酶口袋控制\"。",
+    "**低压/低载量路线抬头**：D3 用 10% Cu 在 20 bar 下打平工业催化剂，指向分布式可再生 H₂ 场景。",
+    "**超微孔 + sp³ 配体成为气体分离新配方**：D1 用樟脑酸/BCP 把 Zr-MOF 压进超微孔并抗湿，是\"几何而非化学\"取胜的典型。"
+  ],
+  "watch": [
+    {
+      "title": "Hydrogen-Mediated Renewal of Accessible Pt Ensembles Enables Cooperative Dehydrogenation over Mixed-Size Pt Clusters",
+      "journal": "J. Catal.",
+      "note": "摘要未开放"
+    },
+    {
+      "title": "Enhanced stabilization of Pt clusters by framework Fe in Fe-based zeolites for propane dehydrogenation",
+      "journal": "Chem. Eng. J.",
+      "note": "摘要未开放"
+    },
+    {
+      "title": "Single-ion conductor functionalized MOF enables gel polymer electrolytes",
+      "journal": "Chem. Eng. J.",
+      "note": "摘要未开放"
+    },
+    {
+      "title": "One-pot conversion of long-chain dicarboxylic acid dimethyl esters to diamines over Cu⁰/Cu⁺",
+      "journal": "Appl. Catal. B",
+      "note": "摘要未开放"
+    },
+    {
+      "title": "Ambient synthesis of 6.2 nm large-pore 3D covalent organic frameworks",
+      "journal": "Nat. Commun.",
+      "note": ""
+    }
+  ],
+  "health": {
+    "rows": [
+      [
+        "源",
+        "状态"
+      ],
+      [
+        "OpenAlex",
+        "正常。五簇合计命中 653 篇/30 天，去重后新增约 56 篇"
+      ],
+      [
+        "Semantic Scholar",
+        "对 Elsevier 新品索引仍滞后（jcat/cej/apcatb 三篇均无摘要）"
+      ],
+      [
+        "期刊侧",
+        "**Elsevier 摘要未开放是本轮主要损失**：4 篇有分量的热催化/材料工作因此只能列「未入栏」"
+      ]
+    ],
+    "note": ""
+  }
+}
