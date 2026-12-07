@@ -1,0 +1,322 @@
+{
+  "date": "2026-12-08",
+  "weekday": "星期二",
+  "title": "文献日报 · 2026-12-08",
+  "stats": {
+    "candidates": 28,
+    "selected": 10,
+    "average": "81.3",
+    "best": 89
+  },
+  "sections": [
+    {
+      "letter": "A",
+      "name": "电化学催化",
+      "desc": "",
+      "papers": [
+        {
+          "id": "A1",
+          "title": "Chlorine-Induced Built-In Spatial Electrostatic Field in Single-Atom Fe–N–C Catalysts for Proton Exchange Membrane Fuel Cells",
+          "journal": "ACS Nano",
+          "date": "2026-12-06",
+          "score": 85,
+          "dims": [
+            33,
+            18,
+            12,
+            5,
+            9,
+            8
+          ],
+          "notes": {
+            "一句话": "传统做法靠调轨道杂化改 Fe–N₄；这篇在 Fe 旁边**锚一个 Cl**，用静电场而不是化学键去调中间体吸附。",
+            "方法": "Cl 诱导内建空间静电场（SEF）工程；理论计算 + 原位分析。",
+            "结果": "H₂–O₂ 下峰值功率密度 **1339 mW cm⁻²**，H₂–空气下 **869 mW cm⁻²**；3 万次 AST 后 0.8 A cm⁻² 处电压仅损失 **29 mV**，同时满足 DOE 2025 活性与耐久双指标，优于多数已报道无铂族催化剂。",
+            "点评": "\"用静电场解耦化学键调控\"是可迁移的新维度——不改变配位环境就能改吸附能。可疑：Cl 在酸性 PEMFC 环境下的长期流失/迁移没在摘要里量化，这是这类阴离子修饰的通病。"
+          },
+          "source": "摘要（ACS 摘要被屏蔽，OpenAlex 还原）"
+        },
+        {
+          "id": "A2",
+          "title": "Rooted-type Eu2O3/Cu single-atom catalyst for highly selective and stable CO2 electroreduction to CH4",
+          "journal": "Chem. Sci.",
+          "date": "2026-12-04",
+          "score": 83,
+          "dims": [
+            34,
+            17,
+            11,
+            5,
+            8,
+            8
+          ],
+          "notes": {
+            "一句话": "Cu 单原子爱团聚、又好走 CO 路线；用 **Eu₂O₃ \"扎根\"**住 Cu 单原子并持续供 *H，把选择性推到 CH₄。",
+            "方法": "Eu₂O₃ 纳米颗粒锚在含 Cu 单原子的碳载体上（Eu₂O₃/Cu SAs）；机理研究追踪 *H 覆盖度与加氢路径。",
+            "结果": "400 mA cm⁻² 下 CH₄ FE **68.5%**、CH₄ 分电流 **274.1 mA cm⁻²**；200–600 mA cm⁻² 宽区间 FE > 64%；400 mA cm⁻² 稳定 **22 h**。",
+            "点评": "\"电子缓冲效应防止单原子还原团聚\"值得注意——Eu₂O₃ 在这里既是水解离位点又是结构稳定剂。局限：FE 68.5% 尚不足以战胜竞争体系，且 Eu 成本对规模化不友好。"
+          },
+          "source": "摘要（CC-BY）"
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "name": "光催化",
+      "desc": "",
+      "papers": [
+        {
+          "id": "B1",
+          "title": "Introduction of redox asymmetry in a MOF-808 SBU for C–C coupling towards CO2 photoreduction to ethanol",
+          "journal": "Chem. Sci.",
+          "date": "2026-12-04",
+          "score": 83,
+          "dims": [
+            34,
+            18,
+            11,
+            5,
+            7,
+            8
+          ],
+          "notes": {
+            "一句话": "在 Zr₆ 簇里换掉**一个** Zr 成 Fe，制造\"氧化还原不对称\"节点，C–C 偶联就有了两个不同分工的金属位。",
+            "方法": "预合成 SBU 工程得到双金属 Zr-Fe-MOF；后合成接枝 [Ru(bpy)₂]²⁺ 做光敏剂；in situ DRIFTS + DFT。",
+            "结果": "可见光、纯水中乙醇产率 **1221.8 µmol g⁻¹**、选择性 **97.1%**，同时抑制气态产物。",
+            "点评": "\"不对称节点\"是从单原子催化剂借来的思路，这里用在 MOF 节点上效果直接。可疑：Ru 光敏剂的经济性与光稳定性是这类体系的通病，摘要未涉及。"
+          },
+          "source": "摘要（CC-BY-NC）"
+        },
+        {
+          "id": "B2",
+          "title": "Oxidative-Component Pre-Engineering Enables Dual-Field-Regulated S-Scheme Charge Transfer for Stoichiometric Overall Water Splitting",
+          "journal": "Small",
+          "date": "2026-12-06",
+          "score": 75,
+          "dims": [
+            33,
+            16,
+            8,
+            5,
+            6,
+            7
+          ],
+          "notes": {
+            "一句话": "S 型异质结的痛点是非选择性复合；先\"预工程化\"氧化组分（Al 掺杂 SrTiO₃ 曝露特定晶面），再去配 COF，界面复合被压住。",
+            "方法": "Al-STO 与 TpPaCl-COF 复合；晶面共曝露 {100}/{111} 产生最大功函数差；EPR 定量氧空位/Ti³⁺ 中心。",
+            "结果": "纯水、非冷却 UV-vis 下**化学计量比**全解水：H₂ **9401**、O₂ **4597 µmol g⁻¹ h⁻¹**。",
+            "点评": "\"化学计量比全解水\"是硬指标（很多报道的 H₂/O₂ 比偏离 2:1 说明有牺牲剂或副反应），这篇给了 2.04 的比例。局限：UV-vis 非冷却条件离实际太阳能制氢仍有距离。"
+          },
+          "source": "摘要（Wiley，OpenAlex 还原）"
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "name": "传统催化（热催化）",
+      "desc": "",
+      "papers": [
+        {
+          "id": "C1",
+          "title": "Cu Segregation in ZrO2 With Engineered Metal-Oxygen Vacancy Ensembles for Efficient CO2 Hydrogenation",
+          "journal": "Angew. Chem.",
+          "date": "2026-12-06",
+          "score": 88,
+          "dims": [
+            34,
+            18,
+            14,
+            5,
+            9,
+            8
+          ],
+          "notes": {
+            "一句话": "Cu–氧化物界面要么\"锚太弱会跑\"，要么\"锚太强没活性\"；用 **Cd 辅助取代**把 Cd 换成 Cu，让 Cu 团簇嵌在 ZrO₂ 基体里。",
+            "方法": "CdO-ZrO₂ 异质结共沉淀 → 微波辅助阳离子交换选择性取代 Cd 位 → CuCdZrOx（CCZ）；机理研究分辨 *H₂ 活化与双齿甲酸根吸附。",
+            "结果": "甲醇时空产率 **748.1 g kg_cat⁻¹ h⁻¹**，水热稳定性与长周期稳定性优于多数已报道 Cu 基体系；界面高密度耦合的金属-氧空位对（V_M–V_O）是活性来源。",
+            "点评": "\"先造异质结、再同位素置换\"这条合成路线很巧，避开了传统浸渍法中 Cu 锚定强度不可控的问题。可疑：Cd 残留（哪怕痕量）在甲醇催化剂里是环保红线，摘要没给残留量。"
+          },
+          "source": "摘要（Wiley，OpenAlex 还原）"
+        },
+        {
+          "id": "C2",
+          "title": "Aromatics Synthesis from Methanol and Syngas: A Review of Mechanisms, Product Regulation, and Coking Deactivation via Atmosphere Control and Tandem Catalysis",
+          "journal": "ACS Catal.",
+          "date": "2026-12-05",
+          "score": 79,
+          "dims": [
+            31,
+            16,
+            12,
+            5,
+            6,
+            9
+          ],
+          "notes": {
+            "一句话": "综述：甲醇制芳烃（MTA）的碳池机理与积碳失活，被\"反应气氛调控 + 串联催化\"两条线索串起来。",
+            "方法": "系统梳理 HCP 中间体的甲基化/氢转移/缩合与积碳路径对 Brønsted 酸覆盖度和有效酸性的敏感性；提出引入 H₂、H₂O、CO、CO₂ 作为化学抓手；再讨论合成气直接制芳烃（STA）中 CO/H₂ 原位生成含氧化物的串联路线。",
+            "结果": "归纳出\"气氛调控\"这一被低估的操作变量；给出 MTA 与 STA 的统一框架。",
+            "点评": "对做分子筛芳构化的人，\"气氛是变量\"这件事值得单独设计实验。局限：综述的定量比较依赖各家不同装置，不能当性能表看。"
+          },
+          "source": "摘要（ACS 摘要被屏蔽，OpenAlex 还原）"
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "name": "材料合成",
+      "desc": "",
+      "papers": [
+        {
+          "id": "D1",
+          "title": "Centimeter-scale, flexible, conductive metal-organic framework thin films for wireless gas-sensing system",
+          "journal": "Nat. Commun.",
+          "date": "2026-12-06",
+          "score": 84,
+          "dims": [
+            33,
+            18,
+            13,
+            5,
+            8,
+            7
+          ],
+          "notes": {
+            "一句话": "导电 MOF 薄膜一直停在\"毫米级、实验室手工\"，这篇用**无有机溶剂**路线做出 2 英寸柔性膜，并直接做成无线气体传感贴片。",
+            "方法": "双金属 2D 共轭 MOF；调控金属配位点控制电子结构；集成近场通信电路。",
+            "结果": "电导率 **5.2×10⁻⁶ S cm⁻¹**；120° 反复弯折基线漂移可忽略，循环弯折后性能衰减 <5%（已报道薄膜中最高）；对 NH₃ 检出 **140 ppb**、灵敏度 86.2%，对干扰气体选择性 45。",
+            "点评": "从\"合成\"走到\"器件\"的完整链条，是 MOF 电子学少见的工程化样本。可疑：5.2×10⁻⁶ S cm⁻¹ 对真正的电子器件仍偏低，传感靠的是电阻变化而非高迁移率。"
+          },
+          "source": "摘要"
+        },
+        {
+          "id": "D2",
+          "title": "MOF-on-MOF Heterointerface Engineering for Enhanced Oxygen Evolution via Interfacial Charge Redistribution",
+          "journal": "Small",
+          "date": "2026-12-06",
+          "score": 73,
+          "dims": [
+            31,
+            16,
+            8,
+            5,
+            6,
+            7
+          ],
+          "notes": {
+            "一句话": "在泡沫镍上直接长双金属 Ni/Fe MOF 异质结，靠界面电荷重分布提 OER。",
+            "方法": "定制溶剂热法原位构筑 MOF-on-MOF@NF；1.0 M KOH 测试。",
+            "结果": "10 mA cm⁻² 过电位 **215 mV**、Tafel 斜率 **53 dec⁻¹**。",
+            "点评": "数据属于\"合格但不突出\"的 MOF 基 OER 催化剂。真正的价值在**原位生长在泡沫镍上**（免粘结剂），适合做放大验证的起点。"
+          },
+          "source": "摘要（Wiley，OpenAlex 还原）"
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "name": "有机合成",
+      "desc": "",
+      "papers": [
+        {
+          "id": "E1",
+          "title": "Concise Chemoenzymatic Total Synthesis of 14-Membered Cyclophane-Type Peptides",
+          "journal": "JACS",
+          "date": "2026-12-06",
+          "score": 89,
+          "dims": [
+            35,
+            19,
+            15,
+            5,
+            6,
+            9
+          ],
+          "notes": {
+            "一句话": "四个 14 元环芳环肽生物碱（burpitide 类）一次打通：**祖先序列重构**定向进化脯氨酸羟化酶 + 罕见光氧化还原大环化 + RiPP 修饰酶。",
+            "方法": "从 L-脯氨酸出发，10–11 步；祖先序列重构得高可溶、热稳定的脯氨酸羟化酶，改造后克级产 trans-3-羟基脯氨酸；Fe(II)/α-KG 依赖脱羧酶 ZjuDC 展示底物宽泛性。",
+            "结果": "完成 burpitide、lotusine A、spinachristene、nummularine F、mauritine C 的全合成；单条路线可后期多样化。",
+            "点评": "本期方法学最强的一篇：酶工程解决\"手性砌块供不上\"，光催化解决\"大环化选择性\"，两者互补。这类\"化学+酶+光\"三合一路线正在成为复杂肽生物碱的标准打法。"
+          },
+          "source": "摘要（ACS 摘要被屏蔽，OpenAlex 还原）"
+        },
+        {
+          "id": "E2",
+          "title": "Formal Total Synthesis of (±)-Gracilamine",
+          "journal": "Org. Lett.",
+          "date": "2026-12-06",
+          "score": 74,
+          "dims": [
+            32,
+            17,
+            8,
+            5,
+            4,
+            8
+          ],
+          "notes": {
+            "一句话": "六环石蒜科生物碱 gracilamine 的**最短路线之一**：一锅六步级联把两个环、三根 C–C 键和一个全碳季碳中心一次做完。",
+            "方法": "从简单氨基甲酸酯底物出发，13 步；关键是一锅内化学选择性级联；由单个立体中心控制其余六个手性中心的形成。",
+            "结果": "13 步完成形式全合成，7 个连续手性中心、高非对映选择性。",
+            "点评": "\"一个手性中心定全局\"是这类级联最漂亮的地方。注意是形式全合成（最后一步借用文献），实际步骤数还要加。"
+          },
+          "source": "摘要（ACS 摘要被屏蔽，OpenAlex 还原）"
+        }
+      ]
+    }
+  ],
+  "trends": [
+    "**\"不靠化学键的调控\"开始出现**：A1 用 Cl 诱导的静电场调吸附、C1 用金属-氧空位对协同——都在配位环境之外找自由度。",
+    "**不对称性被当作设计原则**：B1 在 Zr₆ 簇里换一个金属造\"氧化还原不对称\"节点，与前几天\"位点空间分离\"是同一条思路的延伸。",
+    "**MOF 从\"合成\"走向\"器件\"**：D1 的 2 英寸柔性膜 + 无线传感贴片是本周最完整的工程链条。",
+    "**化学–酶–光三联路线成熟**：E1 把祖先序列重构、光催化大环化和 RiPP 酶装进同一条路线，10–11 步搞定五个人 14 元环肽。"
+  ],
+  "watch": [
+    {
+      "title": "Construction of the Electron Donor/Acceptor Heterojunction for Exploring the Fundamentals of Ammonia Production",
+      "journal": "Small",
+      "note": ""
+    },
+    {
+      "title": "Centimeter-scale…* 已在 D1；*Hierarchical ZIF-8 Integrating Oxygen Transport and Carbonic Anhydrase-Like Activity",
+      "journal": "Small",
+      "note": ""
+    },
+    {
+      "title": "Synergistic Co-N/O Sites and Co Nanoclusters in Co-MOF-Derived Carbon Confined in Mesoporous SiO2",
+      "journal": "Adv. Funct. Mater.",
+      "note": ""
+    },
+    {
+      "title": "*Aromatics Synthesis from Methanol and Syngas*（已在 C2）",
+      "journal": "",
+      "note": ""
+    },
+    {
+      "title": "Biocatalytic asymmetric Drago–Mukaiyama hydration",
+      "journal": "Nat. Catal.",
+      "note": "昨日已推，此处仅提示可关注其后续引用"
+    }
+  ],
+  "health": {
+    "rows": [
+      [
+        "源",
+        "状态"
+      ],
+      [
+        "OpenAlex",
+        "正常。但「关键词 + 24 小时窗口」在 40 刊内只有个位数命中"
+      ],
+      [
+        "Semantic Scholar",
+        "新品索引仍滞后（acscatal/acsnano 均 404，靠 OpenAlex 还原）"
+      ],
+      [
+        "周末效应",
+        "12-06/12-07 是周末，顶刊基本不发稿，这是本期只有 10 篇的直接原因"
+      ]
+    ],
+    "note": ""
+  }
+}

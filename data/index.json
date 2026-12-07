@@ -1,5 +1,44 @@
 [
   {
+    "date": "2026-12-08",
+    "weekday": "星期二",
+    "count": 10,
+    "average": "81.3",
+    "sections": [
+      {
+        "letter": "A",
+        "name": "电化学催化",
+        "count": 2
+      },
+      {
+        "letter": "B",
+        "name": "光催化",
+        "count": 2
+      },
+      {
+        "letter": "C",
+        "name": "传统催化（热催化）",
+        "count": 2
+      },
+      {
+        "letter": "D",
+        "name": "材料合成",
+        "count": 2
+      },
+      {
+        "letter": "E",
+        "name": "有机合成",
+        "count": 2
+      }
+    ],
+    "top": {
+      "id": "E1",
+      "title": "Concise Chemoenzymatic Total Synthesis of 14-Membered Cyclophane-Type Peptides",
+      "journal": "JACS",
+      "score": 89
+    }
+  },
+  {
     "date": "2026-12-07",
     "weekday": "星期一",
     "count": 16,
