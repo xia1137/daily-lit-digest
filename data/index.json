@@ -1,5 +1,44 @@
 [
   {
+    "date": "2026-12-09",
+    "weekday": "星期三",
+    "count": 11,
+    "average": "82.9",
+    "sections": [
+      {
+        "letter": "A",
+        "name": "电化学催化",
+        "count": 3
+      },
+      {
+        "letter": "B",
+        "name": "光催化",
+        "count": 2
+      },
+      {
+        "letter": "C",
+        "name": "传统催化（热催化）",
+        "count": 0
+      },
+      {
+        "letter": "D",
+        "name": "材料合成",
+        "count": 3
+      },
+      {
+        "letter": "E",
+        "name": "有机合成",
+        "count": 3
+      }
+    ],
+    "top": {
+      "id": "A1",
+      "title": "Orbital-Anisotropic Copper Sites Enable Efficient Electrocatalytic CO2 Upgrading",
+      "journal": "Angew. Chem.",
+      "score": 89
+    }
+  },
+  {
     "date": "2026-12-08",
     "weekday": "星期二",
     "count": 10,
