@@ -1,5 +1,44 @@
 [
   {
+    "date": "2026-12-10",
+    "weekday": "星期四",
+    "count": 11,
+    "average": "80.2",
+    "sections": [
+      {
+        "letter": "A",
+        "name": "电化学催化",
+        "count": 3
+      },
+      {
+        "letter": "B",
+        "name": "光催化",
+        "count": 3
+      },
+      {
+        "letter": "C",
+        "name": "传统催化（热催化）",
+        "count": 2
+      },
+      {
+        "letter": "D",
+        "name": "材料合成",
+        "count": 1
+      },
+      {
+        "letter": "E",
+        "name": "有机合成",
+        "count": 2
+      }
+    ],
+    "top": {
+      "id": "E1",
+      "title": "Enantioselective Total Synthesis of Azadiraindin A",
+      "journal": "JACS",
+      "score": 88
+    }
+  },
+  {
     "date": "2026-12-09",
     "weekday": "星期三",
     "count": 11,
