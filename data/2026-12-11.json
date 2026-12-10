@@ -1,0 +1,299 @@
+{
+  "date": "2026-12-11",
+  "weekday": "星期五",
+  "title": "文献日报 · 2026-12-11",
+  "stats": {
+    "candidates": 14,
+    "selected": 9,
+    "average": "83.2",
+    "best": 88
+  },
+  "sections": [
+    {
+      "letter": "A",
+      "name": "电化学催化",
+      "desc": "",
+      "papers": [
+        {
+          "id": "A1",
+          "title": "High-Selectivity and Durable Ammonia Electrosynthesis via Organometallic Functionalized Copper Catalysts",
+          "journal": "JACS",
+          "date": "2026-12-09",
+          "score": 88,
+          "dims": [
+            34,
+            18,
+            15,
+            5,
+            8,
+            8
+          ],
+          "notes": {
+            "一句话": "硝酸盐电还原制氨的两大敌人是 HER 和 NO₂⁻ 累积；用**有机金属分子修饰 CuP 界面**，让 *H 够用但不过量。",
+            "方法": "CuP 上接枝二茂钌-双噻吩二羧酸（RcTc₂）调控局部界面；再掺 Co 得到 RcTc₂–CoCuP；DFT 定位决速步 *HNO。",
+            "结果": "−0.2 至 −0.8 V 宽窗口内 NH₃ FE **>95%**；**1 A 电流下 >94% FE 维持 1000 h**。",
+            "点评": "1000 小时、1 A 是这个领域少见的长周期数据，且\"分子修饰层\"比改晶面更容易迁移到其他 Cu 基体系。可疑：分子层在 1 A 下的机械/化学稳定性如何保证，摘要只给了电化学证据。"
+          },
+          "source": "摘要（ACS 摘要被屏蔽，OpenAlex 还原）"
+        },
+        {
+          "id": "A2",
+          "title": "Covalent Organic Framework Integration Regulates Active Hydrogen for Selective Urea Electrosynthesis",
+          "journal": "Angew. Chem.",
+          "date": "2026-12-09",
+          "score": 85,
+          "dims": [
+            33,
+            18,
+            14,
+            5,
+            7,
+            8
+          ],
+          "notes": {
+            "一句话": "电合成尿素卡在 *H 的\"量\"上：太少无法加氢、太多就跑 HER；用**联吡啶 COF 整合 CuPdRu** 把 *H 调到刚好。",
+            "方法": "COF 整合的 CuPdRu₀.₅ 催化剂，联吡啶配位调节界面微环境；DFT 显示水活化能垒 0.47→0.03 eV、C–N 偶联 2.45→1.11 eV。",
+            "结果": "尿素产率 **215.9 mmol g_cat⁻¹ h⁻¹**、FE **75.2%**；EPR + operando 光谱证实 *H 供给与中间体消耗匹配。",
+            "点评": "\"把 *H 当可调储量而非越多越好\"是这篇的核心洞察，对 NO₃⁻+CO₂ 共还原体系普遍适用。可疑：75.2% FE 下副产的 NH₃ 与 H₂ 比例没细报。"
+          },
+          "source": "摘要（Wiley，OpenAlex 还原）"
+        },
+        {
+          "id": "A3",
+          "title": "Vectorial Proton Delivery via CO2–H2O Preorganization on Ni–K Single-Atom Pairs for Diluted CO2 Electroreduction",
+          "journal": "Angew. Chem.",
+          "date": "2026-12-09",
+          "score": 82,
+          "dims": [
+            32,
+            18,
+            14,
+            5,
+            6,
+            7
+          ],
+          "notes": {
+            "一句话": "稀 CO₂（15%）下还原，难点是\"质子送不到位\"；把 Ni 与 K 做成相邻单原子对，让水在 K 上活化、质子定向递给 Ni 上的 CO₂。",
+            "方法": "阴离子 MOF 热解（Ni²⁺ + K⁺ 抗衡离子在孔道内）得到 Ni₁-K₁-N-C 单原子对；对比单原子 Ni₁ 与单原子 K₁。",
+            "结果": "纯 CO₂ 下 CO FE **97%**；**15% 稀 CO₂、50 mA cm⁻² 流动池中仍达 92%**。",
+            "点评": "碱性金属（K）在这里不是助剂而是\"水活化位\"，把\"质子源\"和\"吸附位\"解耦，思路上与近期界面水调控一脉。局限：K 在长周期电解中的流失未量化。"
+          },
+          "source": "摘要（Wiley，OpenAlex 还原）"
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "name": "光催化",
+      "desc": "",
+      "papers": [
+        {
+          "id": "B1",
+          "title": "Reticular-Engineering-Guided Electron Relay Within Hydrogen-Bonded Organic Frameworks for Photoenzymatic Catalysis With Cofactor Recycling",
+          "journal": "Angew. Chem.",
+          "date": "2026-12-09",
+          "score": 86,
+          "dims": [
+            33,
+            19,
+            14,
+            5,
+            6,
+            9
+          ],
+          "notes": {
+            "一句话": "在 HOF 里按拓扑排一条\"电子接力\"：捕光—电子耦合—单原子氧化还原三个模块装进同一个晶格，模仿光系统 I。",
+            "方法": "三个构筑单元分别承担光捕获、电子耦合、单原子氧化还原；PM3-HOF-Rh 原位封装 NADH/NADPH 依赖酶。",
+            "结果": "辅因子再生 TOF **464.7 h⁻¹**、表观量子效率 **25%**；CO₂→甲酸 2.71 mmol g⁻¹ h⁻¹、4-硝基苯酚→4-氨基苯酚 43.3 mmol g⁻¹ h⁻¹；**40 h 循环后保留 >80%**。",
+            "点评": "把\"人工光合成\"从单一光敏剂推进到**拓扑编程的电子级联**，且真的接到了酶催化上。可疑：Rh 单原子成本高，HOF 在水相长期稳定性也只测了 40 h。"
+          },
+          "source": "摘要（Wiley，OpenAlex 还原）"
+        },
+        {
+          "id": "B2",
+          "title": "Asymmetric Charge-Polarized Organic Photocatalysts With Enhanced Exciton Dissociation and Photovoltage for Efficient Overall Water Splitting",
+          "journal": "Angew. Chem.",
+          "date": "2026-12-09",
+          "score": 83,
+          "dims": [
+            33,
+            17,
+            14,
+            5,
+            6,
+            8
+          ],
+          "notes": {
+            "一句话": "g-C₃N₄ 全解水一直受激子束缚限制；用**不对称电荷极化**（原子级氧填充的 OCN）把激子解离效率提了 1.7 倍，光电压也随之上升。",
+            "方法": "调节半导体-金属界面结合能，实现单步光激发的全解水；激子解离效率与光电压双增强。",
+            "结果": "负载 Pt（产氢）与 CoP（产氧）助催化剂后，常压无牺牲剂条件下实现全解水。",
+            "点评": "把\"激子解离\"与\"光电压\"作为一对联动指标来优化，比单看产氢速率更有物理意义。可疑：摘要没给具体的 H₂/O₂ 速率与表观量子效率，只有定性描述——这类文章常见数据藏在正文，本期只能给到方法学价值。"
+          },
+          "source": "摘要（Wiley，OpenAlex 还原）"
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "name": "传统催化（热催化）",
+      "desc": "",
+      "papers": [
+        {
+          "id": "C1",
+          "title": "Decoupling Thermal Signatures of Catalyst Evolution in a Fiber Microreactor",
+          "journal": "Adv. Mater.",
+          "date": "2026-12-09",
+          "score": 86,
+          "dims": [
+            33,
+            19,
+            14,
+            5,
+            6,
+            9
+          ],
+          "notes": {
+            "一句话": "催化反应放的热，一直分不清是\"废热\"还是\"反应热\"，更没法与结构演化对上；把**光纤布拉格光栅温度传感器**直接写进单根催化纤维里。",
+            "方法": "自感应单纤维光催化微反应器（SFPR-µFBG）：稀土掺杂 TiO₂ 催化剂 + 在线 µFBG 测温，近红外激发与实时测温同时进行。",
+            "结果": "高功率泵浦（>350 mW）使高掺杂催化剂发生**不可逆活化**；µFBG 捕捉到 350 mW 处的阈值，而红外信号显示无催化变化——说明是光致表面缺陷生成，而非热效应。",
+            "点评": "这是一个**测量方法**层面的进展：把\"热\"与\"结构\"在同一个原位窗口里解耦。对做光热催化、强光照条件下失活研究的人很有用。局限：单纤维体系，放大到固定床仍需改造。"
+          },
+          "source": "摘要（Wiley，OpenAlex 还原）"
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "name": "材料合成",
+      "desc": "",
+      "papers": [
+        {
+          "id": "D1",
+          "title": "Stability-Aware Structural Cleaning of Metal–Organic Frameworks for Reliable Molecular Simulation and High-Throughput Screening",
+          "journal": "Adv. Funct. Mater.",
+          "date": "2026-12-09",
+          "score": 79,
+          "dims": [
+            32,
+            18,
+            9,
+            5,
+            7,
+            8
+          ],
+          "notes": {
+            "一句话": "MOF 数据库里的结构大多残留溶剂、甚至带错价态；直接删溶剂会造出**不稳定结构**，这篇用 GNN + 随机森林两步走。",
+            "方法": "GTsR：图神经网络识别并移除游离与配位溶剂（ROC–AUC 0.9993 / 0.9970）；再用随机森林评估脱溶剂后的稳定性（AUC 0.8911）。",
+            "结果": "大规模分析显示残留溶剂显著影响孔几何、水亲和性、CO₂/N₂ 选择性与开放金属位暴露。",
+            "点评": "对做 MOF 高通量筛选的人是**基础设施级**工作——很多文献里\"计算与实验不符\"可能就源于结构清洗。属于工具价值大于发现价值。"
+          },
+          "source": "摘要（Wiley，OpenAlex 还原）"
+        },
+        {
+          "id": "D2",
+          "title": "Acid–Base Hydrogen-Bonded Organic Frameworks for Orbital Interaction-Driven Metal Ion Capture",
+          "journal": "Angew. Chem.",
+          "date": "2026-12-09",
+          "score": 78,
+          "dims": [
+            30,
+            16,
+            14,
+            5,
+            6,
+            7
+          ],
+          "notes": {
+            "一句话": "HOF 常见于气体分离，这里用来**选择性抓铟**：靠 —NH₂/—PO₃H₂ 氢键诱导的电子转移，把 N 孤对\"压向\"O，形成富电子中心与 In(III) 的 5s/5p 空轨道重叠。",
+            "方法": "酸碱氢键自组装的一系列 HOF；通过 —COOH / —SO₃H / —PO₃H₂ 调节给电子微环境。",
+            "结果": "In(III) 容量 **286.7 mg g⁻¹**；分离因子 β_In/Zn = 476.3、β_In/Cu = 423.3、β_In/Fe = 381.7；三级纯化后纯度 **98.6%**。",
+            "点评": "\"用轨道对称性解释选择性\"比单纯报容量更有解释力。可疑：实际浸出液（含大量 Fe/Al）中的表现与再生循环未在摘要中体现。"
+          },
+          "source": "摘要（Wiley，OpenAlex 还原）"
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "name": "有机合成",
+      "desc": "",
+      "papers": [
+        {
+          "id": "E1",
+          "title": "Photocatalytic Flavin-Mediated C−H Cyanation Alpha to Nitrogen in Amides",
+          "journal": "ACS Catal.",
+          "date": "2026-12-09",
+          "score": 82,
+          "dims": [
+            32,
+            18,
+            12,
+            5,
+            7,
+            8
+          ],
+          "notes": {
+            "一句话": "酰胺的 C–H 因\"稳定\"而难活化；用廉价**黄素光催化剂** + 原位生成的黄素-吡啶鎓复合物，在氮的 α 位直接上氰基。",
+            "方法": "黄素光催化；机理倾向单电子氧化生成的黄素-吡啶鎓复合物（HAT 路径未完全排除）；碳自由基被快速捕获，避免过氧化成碳正离子。",
+            "结果": "得到高价值 α-氨基腈；已迁移到实验室级光流动装置，并用 DoE 评估多参数交互。",
+            "点评": "\"廉价有机光催化剂 + 流动放大 + DoE\"是一套完整的工艺化动作，比多数方法学论文更接近可用。局限：底物范围与 ee（若涉及手性）摘要未给。"
+          },
+          "source": "摘要（ACS 摘要被屏蔽，OpenAlex 还原）"
+        }
+      ]
+    }
+  ],
+  "trends": [
+    "**\"把不可控的中间体变成可调储量\"**：A1 的 *H 供给、A2 的 *H 匹配、A3 的定向质子传递——三篇都在同一件事上做精细调控，而不是换金属。",
+    "**原位测量开始与催化本体同尺度**：C1 把温度传感器写进催化纤维，把\"反应热/废热\"分开，是本周方法学上最实的一步。",
+    "**计算侧的\"数据卫生\"被认真对待**：D1 指出 MOF 结构库里的残余溶剂会系统性扭曲吸附预测——很多\"计算-实验不符\"可能是清洗问题。"
+  ],
+  "watch": [
+    {
+      "title": "Ligand Topology-Directed Single Atom Coordination in COFs for Selective H₂O₂ Electrosynthesis",
+      "journal": "Angew",
+      "note": ""
+    },
+    {
+      "title": "Bismuth-based photocatalysts for nitrogen fixation: advances and perspectives",
+      "journal": "Chem. Commun.",
+      "note": "综述"
+    },
+    {
+      "title": "*In Situ Metal–Acid Pairs*（昨日 C2，持续被引）",
+      "journal": "",
+      "note": ""
+    },
+    {
+      "title": "Photochemical B–Cl Bond Homolysis Within Pyridine–BCl₃ Complexes",
+      "journal": "Angew",
+      "note": ""
+    },
+    {
+      "title": "Aqueous Microenvironments Redistribute Furanic Brown Carbon Triplet States",
+      "journal": "JACS",
+      "note": ""
+    }
+  ],
+  "health": {
+    "rows": [
+      [
+        "源",
+        "状态"
+      ],
+      [
+        "OpenAlex",
+        "正常；12-09～12-10 两天 40 刊内相关新文仅 14 篇"
+      ],
+      [
+        "Semantic Scholar",
+        "ACS 新品仍多数 404，全靠 OpenAlex 兜底"
+      ],
+      [
+        "全合成",
+        "连续第二天 0 篇新文（该关键词在 40 刊里两天内无命中）"
+      ]
+    ],
+    "note": ""
+  }
+}

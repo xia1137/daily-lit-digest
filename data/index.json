@@ -1,5 +1,44 @@
 [
   {
+    "date": "2026-12-11",
+    "weekday": "星期五",
+    "count": 9,
+    "average": "83.2",
+    "sections": [
+      {
+        "letter": "A",
+        "name": "电化学催化",
+        "count": 3
+      },
+      {
+        "letter": "B",
+        "name": "光催化",
+        "count": 2
+      },
+      {
+        "letter": "C",
+        "name": "传统催化（热催化）",
+        "count": 1
+      },
+      {
+        "letter": "D",
+        "name": "材料合成",
+        "count": 2
+      },
+      {
+        "letter": "E",
+        "name": "有机合成",
+        "count": 1
+      }
+    ],
+    "top": {
+      "id": "A1",
+      "title": "High-Selectivity and Durable Ammonia Electrosynthesis via Organometallic Functionalized Copper Catalysts",
+      "journal": "JACS",
+      "score": 88
+    }
+  },
+  {
     "date": "2026-12-10",
     "weekday": "星期四",
     "count": 11,
