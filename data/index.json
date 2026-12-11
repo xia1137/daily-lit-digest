@@ -1,5 +1,44 @@
 [
   {
+    "date": "2026-12-12",
+    "weekday": "星期六",
+    "count": 9,
+    "average": "81.9",
+    "sections": [
+      {
+        "letter": "A",
+        "name": "电化学催化",
+        "count": 2
+      },
+      {
+        "letter": "B",
+        "name": "光催化",
+        "count": 2
+      },
+      {
+        "letter": "C",
+        "name": "传统催化（热催化）",
+        "count": 2
+      },
+      {
+        "letter": "D",
+        "name": "材料合成",
+        "count": 2
+      },
+      {
+        "letter": "E",
+        "name": "有机合成",
+        "count": 1
+      }
+    ],
+    "top": {
+      "id": "D1",
+      "title": "Atomic Precision in a Homologous Nanocluster-Embedded Framework",
+      "journal": "JACS",
+      "score": 88
+    }
+  },
+  {
     "date": "2026-12-11",
     "weekday": "星期五",
     "count": 9,

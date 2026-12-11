@@ -1,0 +1,299 @@
+{
+  "date": "2026-12-12",
+  "weekday": "星期六",
+  "title": "文献日报 · 2026-12-12",
+  "stats": {
+    "candidates": 18,
+    "selected": 9,
+    "average": "81.9",
+    "best": 88
+  },
+  "sections": [
+    {
+      "letter": "A",
+      "name": "电化学催化",
+      "desc": "",
+      "papers": [
+        {
+          "id": "A1",
+          "title": "Curvature-Driven Interfacial Water Reorganization Boosts Electrocatalytic Semi-Deuteration of Alkynes",
+          "journal": "ACS Catal.",
+          "date": "2026-12-10",
+          "score": 81,
+          "dims": [
+            32,
+            18,
+            12,
+            5,
+            7,
+            7
+          ],
+          "notes": {
+            "一句话": "电化学半氘化炔烃的瓶颈是界面 D₂O 排布不对；用**高曲率 Pd 纳米尖端**把界面水重组成\"双氢键 D₂O\"，D* 就送得动了。",
+            "方法": "Pd 纳米尖端阵列（Pd NTs/NM）；原位 ATR-SEIRAS + 拉曼追踪界面水构型。",
+            "结果": "4-乙烯基苯胺 **96% 转化、95% 选择性**；流动电解克级放大性能相当；端炔与内炔都适用。",
+            "点评": "\"用曲率改界面水\"比改电子结构更省事，且这条路径能迁移到其他同位素转移反应（氘代、氚代标记）。可疑：纳米尖端的机械稳定性与长期电解下的形貌保持，摘要没给。"
+          },
+          "source": "摘要（ACS 摘要被屏蔽，OpenAlex 还原）"
+        },
+        {
+          "id": "A2",
+          "title": "Palladium-Directed Hydrogen-Atom Transfer in Copper-Catalyzed Electroreduction of Biomass-Derived Aldehydes",
+          "journal": "ACS Sustain. Chem. Eng.",
+          "date": "2026-12-11",
+          "score": 78,
+          "dims": [
+            32,
+            17,
+            9,
+            5,
+            8,
+            7
+          ],
+          "notes": {
+            "一句话": "糠醛电还原制糠醇，传统 Cu 走 CPET 慢；掺**少量 Pd（0.27 wt%）把路径换成 HAT**，动力学直接改写。",
+            "方法": "波纹状 Cu 表面经伽伐尼置换负载 <5 nm Pd 物种（PdₓCu_cv）；组分筛选出 Pd₀.₂₇Cu_cv。",
+            "结果": "糠醛转化 **94.2%**、糠醇选择性近 **100%**；MEA 中 100 mA cm⁻²、**24 h** 保持约 90% 选择性；附筛选级 TEA。",
+            "点评": "\"低载量贵金属改变反应机理而非只提供位点\"是个值得记住的结论。可疑：0.27% Pd 的长期流失与再生成本没算进 TEA。"
+          },
+          "source": "摘要"
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "name": "光催化",
+      "desc": "",
+      "papers": [
+        {
+          "id": "B1",
+          "title": "Coordination-Asymmetric Mo Dimers Enabling Directional Charge Flow and Differentiated Catalytic Sites for Boosted Photocatalytic Upcycling of Plastics",
+          "journal": "ACS Nano",
+          "date": "2026-12-10",
+          "score": 85,
+          "dims": [
+            34,
+            18,
+            12,
+            5,
+            8,
+            8
+          ],
+          "notes": {
+            "一句话": "PET 光重整为乙酸：把 **Mo–Mo 二聚体做成配位不对称**（S₃-Mo-Mo-S₄），一个原子收电子产氢、另一个原子攒空穴活化 C–H。",
+            "方法": "不对称 Mo 二聚体锚在 CdZnS 上；机理研究显示对称性破缺诱导表面极化与空间电荷分离。",
+            "结果": "乙酸选择性近 **100%**、产率 **4.23 mmol g⁻¹ h⁻¹**，同条件下 H₂ 产率 **4.91 mmol g⁻¹ h⁻¹**（无氧条件、可见光）。",
+            "点评": "把\"双原子位点\"从\"两个一样的原子\"升级为\"两个分工不同的原子\"，是双原子催化的一次思路升级。可疑：无氧条件在实际塑料处理中难维持，成本与气氛要求没讨论。"
+          },
+          "source": "摘要（ACS 摘要被屏蔽，OpenAlex 还原）"
+        },
+        {
+          "id": "B2",
+          "title": "Acceleration Mechanism of PET–RAFT Polymerization: Fluorination Regulation Strategy for Photogenerated Electrons Behavior of Porphyrin COF",
+          "journal": "Angew. Chem.",
+          "date": "2026-12-10",
+          "score": 79,
+          "dims": [
+            31,
+            16,
+            14,
+            5,
+            6,
+            7
+          ],
+          "notes": {
+            "一句话": "氧气通常是 RAFT 聚合的杀手（截获自由基）；这篇反过来**让 O₂ 变活性组分**——卟啉 COF 的接头逐步氟化，产生的 •OH 参与 RAFT。",
+            "方法": "三个结构可比的卟啉 COF，接头氟化程度递增；接头氟化增强局部极化与给受体作用，促进电荷分离与定向电子迁移。",
+            "结果": "por-8F-COF 的 Kp_app 最高，**80 min 达 89.5% 单体转化**（有氧条件）；利用框架本征红光吸收，红光照射下转化 **66%**。",
+            "点评": "\"用氟化程度调电子行为\"是 COF 里少见的系统化调控，且红光驱动对深层固化/生物应用有想象力。可疑：•OH 参与的证据主要是捕获实验与计算，缺直接原位谱学。"
+          },
+          "source": "摘要（Wiley，OpenAlex 还原）"
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "name": "传统催化（热催化）",
+      "desc": "",
+      "papers": [
+        {
+          "id": "C1",
+          "title": "Earth-Abundant Co/Fe Dual Catalysis Enables Stereodivergent Asymmetric One-Pot Sequential Hydrogenation of Conjugated Enones",
+          "journal": "JACS",
+          "date": "2026-12-10",
+          "score": 83,
+          "dims": [
+            32,
+            18,
+            15,
+            5,
+            7,
+            6
+          ],
+          "notes": {
+            "一句话": "双金属不对称催化几乎被贵金属垄断；用 **Co/Fe 两个丰产金属**一锅顺序加氢，一次拿到 1,3-非相邻双手性中心，且**四个立体异构体都能按需切换**。",
+            "方法": "Co/Fe 双催化体系，一锅顺序氢化 β-取代共轭烯酮；通过调换配对催化剂实现立体发散。",
+            "结果": "最高 **96% 收率**、>20:1 dr、>99% ee；四种立体异构体全部可得；克级验证与后期官能化均通过。",
+            "点评": "\"立体发散\"（stereodivergence）是合成方法学的高阶指标——不只是拿到一个异构体，而是四个都能定向拿。用 Co/Fe 做到这点，成本优势明显。"
+          },
+          "source": "摘要（ACS 摘要被屏蔽，OpenAlex 还原）"
+        },
+        {
+          "id": "C2",
+          "title": "Linking Interfacial Structure and Catalytic Reaction Pathways in Rationally Designed CO2 Methanation Catalysts via Operando Characterization",
+          "journal": "ACS Catal.",
+          "date": "2026-12-10",
+          "score": 82,
+          "dims": [
+            33,
+            18,
+            12,
+            5,
+            6,
+            8
+          ],
+          "notes": {
+            "一句话": "CO₂ 甲烷化的\"界面结构-反应路径\"关系一直被含糊处理；用 **Pr 掺杂**定量调氧空位与金属-载体相互作用，再用 operando 表征把链条补全。",
+            "方法": "Pr₀.₅Ce₀.₅-Ni 催化剂；operando XPS（Ce³⁺ 比例、表面氧物种）+ 软 X 射线吸收（确认 Pr³⁺ 为主）+ DRIFTS。",
+            "结果": "Pr 增加 CeO₂ 氧空位浓度、调近表面 Ni 电子结构、增强分散 Ni 纳米颗粒与载体的相互作用；促进甲酸根中间体生成与加氢，走**甲酸根介导路径**提高 CH₄ 选择性。",
+            "点评": "把\"掺杂—空位—界面—路径\"四层证据串成一条链，是这类机理文章的标准范式，做 Ni/CeO₂ 体系的人可以直接对照。"
+          },
+          "source": "摘要（ACS 摘要被屏蔽，OpenAlex 还原）"
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "name": "材料合成",
+      "desc": "",
+      "papers": [
+        {
+          "id": "D1",
+          "title": "Atomic Precision in a Homologous Nanocluster-Embedded Framework",
+          "journal": "JACS",
+          "date": "2026-12-10",
+          "score": 88,
+          "dims": [
+            34,
+            19,
+            15,
+            5,
+            6,
+            9
+          ],
+          "notes": {
+            "一句话": "把 62 核铜纳米簇**完整装进 MOF 笼子**并解出单晶结构——此前 NC@MOF 多为多晶或无定形，原子级结构无从谈起。",
+            "方法": "仿生矿化的金属-硫醇盐共结晶策略，以四氟对苯二甲腈（TFTPN）辅助；[Cu₆₂S₁₃(tBuS)₃₂]⁴⁺ 封装在 Cu₁₄-簇基框架的三个笼之一中。",
+            "结果": "SCXRD 解出完整结构：满占据、自适应几何、界面 C–H···F 作用稳定客体；对照实验显示非氟化接头给出无客体、三重互穿结构，无接头则只得游离 Cu₆₂；pH 1–14 保持结晶度；808 nm 激光下 0.2 W cm⁻² 升温至 **120 °C** 且多次循环无衰减。",
+            "点评": "\"单晶 + 原子级 + 主客体\"三件套齐全，是这个方向少见的确凿结构证据。潜在应用明确（光热治疗），但铜簇在体内的稳定性是后续难题。"
+          },
+          "source": "摘要（ACS 摘要被屏蔽，OpenAlex 还原）"
+        },
+        {
+          "id": "D2",
+          "title": "Linker Geometry Redirects Anion-Pillared Metal–Organic Framework Topology for Trace SO2 Capture",
+          "journal": "JACS",
+          "date": "2026-12-10",
+          "score": 87,
+          "dims": [
+            33,
+            18,
+            15,
+            5,
+            8,
+            8
+          ],
+          "notes": {
+            "一句话": "三齿接头的几何形状（金字塔形、非共面给体矢量）直接**改写阴离子柱撑 MOF 的拓扑**，做出一个未报道的六节点网，用于痕量 SO₂ 捕获。",
+            "方法": "三个同构框架 ZJU-Bao-293/294/295（M = Ti、Ge、Sn）；通道-笼状孔道暴露出含氟 Lewis 碱 P=O 基团。",
+            "结果": "298 K、0.2 kPa 下 SO₂ 吸附 **2.67 / 2.68 / 2.39 mmol g⁻¹**；10/90 SO₂/CO₂ 的 IAST 选择性 163 / 114 / 142；2000 ppm SO₂ 动态穿透容量 2.15 / 1.75 / 1.82 mmol g⁻¹。",
+            "点评": "\"配体几何 → 拓扑 → 孔道化学\"这条因果链讲得很完整，SO₂/CO₂ 选择性 163 在痕量 SO₂ 场景有实用价值。可疑：SO₂ 吸附后的再生能耗（SO₂ 强吸附往往难脱附）摘要未涉及。"
+          },
+          "source": "摘要（ACS 摘要被屏蔽，OpenAlex 还原）"
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "name": "有机合成",
+      "desc": "",
+      "papers": [
+        {
+          "id": "E1",
+          "title": "Photocatalytic Dearomative Hydroamination of Thiophenes via a β-Scission Strategy",
+          "journal": "Org. Lett.",
+          "date": "2026-12-10",
+          "score": 74,
+          "dims": [
+            32,
+            17,
+            8,
+            5,
+            5,
+            7
+          ],
+          "notes": {
+            "一句话": "噻吩的芳香稳定化能高，去芳构化加氢胺化几乎做不了；用 **β-断裂开环/再环化**绕过\"再芳构化\"这条退路。",
+            "方法": "光化学方法，光氧化还原触发的自由基路径；实验 + 计算支持 β-断裂序列。",
+            "结果": "兼容多种烷基胺（含多个生物相关基团）；底物回收实验与放大反应验证可持续性；改用钴盐作催化剂则得到**未去芳构化**的胺化产物。",
+            "点评": "\"换催化剂就换产物\"（去芳构化 vs 保留芳香性）是这类方法最实用的地方。局限：短通讯，底物范围与放大数据都较简略。"
+          },
+          "source": "摘要（ACS 摘要被屏蔽，OpenAlex 还原）"
+        }
+      ]
+    }
+  ],
+  "trends": [
+    "**对称性破缺成为调控手段**：B1 的配位不对称 Mo 二聚体、D1 的\"一个笼装一个簇\"都靠打破对称来分行电荷/分配客体。",
+    "**\"改机理\"而非\"改组成\"**：A2 用 0.27% Pd 把 CPET 换成 HAT，A1 用曲率改界面水——都在不改变主体材料的前提下换反应路径。",
+    "**丰产金属挑战贵金属的立体控制**：C1 的 Co/Fe 体系做到四立体异构体全通，是不对称催化去贵金属化的重要一步。"
+  ],
+  "watch": [
+    {
+      "title": "An Iridium Photoredox Cycle Fueled by a Rhodium H₂-Splitting Cycle",
+      "journal": "JACS",
+      "note": ""
+    },
+    {
+      "title": "An Iron Porphyrin with a Biguanide Group in the 2nd Sphere Orchestrates C–C Bond Formation",
+      "journal": "JACS",
+      "note": ""
+    },
+    {
+      "title": "Supramolecular \"Locks\" in Action: Controlling Pore Geometry and Stacking of COFs",
+      "journal": "Angew",
+      "note": ""
+    },
+    {
+      "title": "Capture of Carbon Dioxide from Air with Tetraamine-Appended MOFs",
+      "journal": "Chem. Mater.",
+      "note": ""
+    },
+    {
+      "title": "Photocatalytic Energy Transfer-Enabled Hydrooxygenation of Glycals",
+      "journal": "Org. Lett.",
+      "note": ""
+    }
+  ],
+  "health": {
+    "rows": [
+      [
+        "源",
+        "状态"
+      ],
+      [
+        "OpenAlex",
+        "本轮出现 **HTTP 429 限流**（匿名搜索共享额度），3 次查询失败后重试成功"
+      ],
+      [
+        "Semantic Scholar",
+        "今日未使用（新品索引滞后，直接走 OpenAlex）"
+      ],
+      [
+        "全合成",
+        "连续三天 0 命中（12-10～12-11 在 40 刊内无新文）"
+      ]
+    ],
+    "note": ""
+  }
+}
