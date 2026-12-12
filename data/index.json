@@ -1,5 +1,44 @@
 [
   {
+    "date": "2026-12-13",
+    "weekday": "星期日",
+    "count": 8,
+    "average": "85.0",
+    "sections": [
+      {
+        "letter": "A",
+        "name": "电化学催化",
+        "count": 3
+      },
+      {
+        "letter": "B",
+        "name": "光催化",
+        "count": 2
+      },
+      {
+        "letter": "C",
+        "name": "传统催化（热催化）",
+        "count": 1
+      },
+      {
+        "letter": "D",
+        "name": "材料合成",
+        "count": 1
+      },
+      {
+        "letter": "E",
+        "name": "有机合成",
+        "count": 1
+      }
+    ],
+    "top": {
+      "id": "A1",
+      "title": "Cooperative Electronic Programming by Phenanthroline Pockets, Ethynyl Bridges, and Pyrene Cores in a One-Dimensional Covalent Organic Framework for Chemoselective Nitrate-to-Ammonia Electrosynthesis",
+      "journal": "JACS",
+      "score": 90
+    }
+  },
+  {
     "date": "2026-12-12",
     "weekday": "星期六",
     "count": 9,

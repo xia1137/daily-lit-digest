@@ -1,0 +1,277 @@
+{
+  "date": "2026-12-13",
+  "weekday": "星期日",
+  "title": "文献日报 · 2026-12-13",
+  "stats": {
+    "candidates": 89,
+    "selected": 12,
+    "average": "85.0",
+    "best": 90
+  },
+  "sections": [
+    {
+      "letter": "A",
+      "name": "电化学催化",
+      "desc": "",
+      "papers": [
+        {
+          "id": "A1",
+          "title": "Cooperative Electronic Programming by Phenanthroline Pockets, Ethynyl Bridges, and Pyrene Cores in a One-Dimensional Covalent Organic Framework for Chemoselective Nitrate-to-Ammonia Electrosynthesis",
+          "journal": "JACS",
+          "date": "2026-12-11",
+          "score": 90,
+          "dims": [
+            35,
+            19,
+            15,
+            5,
+            7,
+            9
+          ],
+          "notes": {
+            "一句话": "COF 催化里金属中心通常被当成\"独立活性位\"，骨架只当支架；这篇反过来——用**菲咯啉口袋 + 炔桥 + 芘核**三件套共同编程 Cu 位点的电子结构。",
+            "方法": "一维 COF（TU-24）；后合成引入 ~四配位 Cu–N/O 位点；同位素分辨原位 ATR-SEIRAS + DFT。",
+            "结果": "NH₃ FE **92.0%** @ −0.7 V vs RHE，面积产率 **1.71 mg h⁻¹ cm⁻²** @ −0.8 V；亚硝酸盐累积被有效抑制；与结构类似物（Cu–菲咯啉对照）比较验证了\"骨架依赖\"的增强。",
+            "点评": "把\"骨架电子编程\"当作独立设计维度，是这篇最值得带走的概念；而且它用一组结构类似物把因果做实了。可疑：一维 COF 的导电性与长周期稳定性（>24 h）摘要未给。"
+          },
+          "source": "摘要（ACS 摘要被屏蔽，OpenAlex 还原）"
+        },
+        {
+          "id": "A2",
+          "title": "Membrane Electrode Assembly for High-Current-Density 1,4-Butanediol Electrosynthesis from Ethylene and Water",
+          "journal": "JACS",
+          "date": "2026-12-11",
+          "score": 89,
+          "dims": [
+            34,
+            19,
+            15,
+            5,
+            9,
+            7
+          ],
+          "notes": {
+            "一句话": "1,4-丁二醇（BDO）目前靠能耗极高的热化学路线；这里用**乙烯 + 水**，阳极溴介导氧化、阴极还原偶联，一步成 BDO。",
+            "方法": "MEA 构型：阴极纯水进料，阳极 C₂H₄ 饱和 NaBr 溶液；Br⁻ 同时充当电荷载体与介体；十二硫醇修饰 Cu₂O 催化剂。",
+            "结果": "C₂H₄→BDO FE **~50%**、电流密度 **275 mA cm⁻²**，稳定运行 **350 h**。",
+            "点评": "50% FE 单看不高，但**350 小时、275 mA cm⁻²** 的组合在有机电合成里属于工业相关量级，而且绕开了 H 池里\"浓度 vs 电导\"的两难。可疑：溴介导体系的腐蚀与溴损耗、产物分离（BDO/水/溴盐）都没在摘要里算。"
+          },
+          "source": "摘要（ACS 摘要被屏蔽，OpenAlex 还原）"
+        },
+        {
+          "id": "A3",
+          "title": "Overcoming the Activity–Selectivity Trade-Off Enables Highly Efficient Nitrate-to-Hydroxylamine Electrosynthesis for Oxime Production",
+          "journal": "Angew. Chem.",
+          "date": "2026-12-11",
+          "score": 86,
+          "dims": [
+            33,
+            18,
+            14,
+            5,
+            8,
+            8
+          ],
+          "notes": {
+            "一句话": "硝酸盐还原到羟胺有\"活性-选择性\"死结：加氢快则过度还原成 NH₃；用 **CuBi₂O₄ 在酸性下重构出的 Bi-rich/Cu-subsurface 结构** 把 *NH₂OH 脱附与进一步还原解耦。",
+            "方法": "DFT 扫 8 种单金属表面，找到 *NO 结合能为共同描述符（*NO→*NHO 控活性、*NH₂OH 脱附控选择性）；据此选 CuBi₂O₄。",
+            "结果": "NH₂OH FE **97.22±0.2%** @ 106 mA cm⁻²；170 mA cm⁻² 仍有 93.47%；流动池 400 mA cm⁻² 下 >80% 维持 **240 h**；已用于肟合成。",
+            "点评": "\"用表面重构打破标度关系\"是近两年电催化最有效的套路之一，这篇把描述符、重构、器件三层都做了。可疑：酸性条件下的 Bi 溶出与肟产物分离纯化未讨论。"
+          },
+          "source": "摘要（Wiley，OpenAlex 还原）"
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "name": "光催化",
+      "desc": "",
+      "papers": [
+        {
+          "id": "B1",
+          "title": "Efficient Solar-Driven Photocatalytic Acetylene Semi-hydrogenation via Active-Site Microenvironment Regulation of Covalent Organic Frameworks",
+          "journal": "ACS Catal.",
+          "date": "2026-12-11",
+          "score": 85,
+          "dims": [
+            34,
+            18,
+            12,
+            5,
+            8,
+            8
+          ],
+          "notes": {
+            "一句话": "乙烯中脱除痕量乙炔（工业\"聚合级\"提纯）一直靠热催化加氢；这里用**全氟烷基侧链的 Co-卟啉 COF** 调控微环境，太阳光下完成半加氢。",
+            "方法": "系列 COF（不同侧链）系统比较，以 [Ru(bpy)₃]²⁺/抗坏血酸钠体系在室温下反应；XPS + DRIFTS + DFT 解释侧链如何影响亲水性、电子结构、孔可达性与底物结合。",
+            "结果": "选择性 **>99.9%**、产率 **2271.44 µmol h⁻¹ g⁻¹**；自然太阳光下 **2351.70 µmol h⁻¹ g⁻¹**；可放大 **100 倍**无明显衰减；1 vol% 乙炔的粗乙烯中接近 100% 转化，达到聚合级。",
+            "点评": "\"侧链微环境\"是 COF 光催化里少被系统化的变量，这篇用同骨架不同侧链做对照，结论干净。可疑：抗坏血酸钠牺牲剂在实际乙炔提纯场景中不可接受，无牺牲剂版本没有数据。"
+          },
+          "source": "摘要（ACS 摘要被屏蔽，OpenAlex 还原）"
+        },
+        {
+          "id": "B2",
+          "title": "Synergistic Enhancement of Interfacial Charge Transfer by Plasmonic Effects and Oxygen Vacancies for Boosted Photocatalytic Hydrogen Evolution in Hollow TiO2@CdS-Au Nanocomposites",
+          "journal": "Small",
+          "date": "2026-12-11",
+          "score": 71,
+          "dims": [
+            31,
+            16,
+            8,
+            5,
+            5,
+            6
+          ],
+          "notes": {
+            "一句话": "一个反直觉的结果：加 Au 之前，氧空位**多**的样品最好；加 Au 之后，最优配方翻转成氧空位**少**的样品。",
+            "方法": "中空 TiO₂@CdS-Au 纳米复合物；独立调控 TiO₂ 与 CdS 的氧/硫空位（高/低），系统比较含 Au 与不含 Au 的 HER。",
+            "结果": "无 Au 时 TiO₂(H)@CdS(H) 最优 **0.56 mmol g⁻¹ h⁻¹**（是 TiO₂(L)@CdS(H) 的 5 倍）；加 Au 后 TiO₂(L)@CdS(H)-Au 达 **38.51 mmol g⁻¹ h⁻¹**，是 TiO₂(H)@CdS(H)-Au 的 **12 倍**、无 Au 最优样的 **69 倍**。",
+            "点评": "这篇的真正价值是那个\"配方翻转\"——说明缺陷工程与等离激元不能各调各的，必须联合优化。数字很漂亮，但体系复杂（三重组成 + 两种空位），可复现性是隐忧。"
+          },
+          "source": "摘要（Wiley，OpenAlex 还原）"
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "name": "传统催化（热催化）",
+      "desc": "",
+      "papers": [
+        {
+          "id": "C1",
+          "title": "Enabling high-turnover methanol-to-syngas reforming",
+          "journal": "Nat. Commun.",
+          "date": "2026-12-11",
+          "score": 86,
+          "dims": [
+            34,
+            18,
+            13,
+            5,
+            8,
+            8
+          ],
+          "notes": {
+            "一句话": "甲醇重整制合成气一直用**间歇釜**，气体产物累积把平衡压死；改成**连续流 + 相分离**，把\"平衡受限\"变成\"可连续移出产物\"。",
+            "方法": "Ru-MACHO 类分子催化剂；连续流系统通过相分离移除气态产物；用 DoE 找出影响产率的关键操作参数，并靠配体设计提升稳定性。",
+            "结果": "持续产合成气、长时间稳定运行；相对于间歇操作性能大幅提升。",
+            "点评": "甲醇作为可再生液体 C1 平台，能否\"回炉\"成合成气是关键一环；这篇的贡献在工程构型而非新催化剂，反而更可能被工业化采纳。可疑：连续流下的催化剂流失/降解速率、以及合成气比例（H₂/CO）能否按需调节，摘要未给。"
+          },
+          "source": "摘要"
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "name": "材料合成",
+      "desc": "",
+      "papers": [
+        {
+          "id": "D1",
+          "title": "Single-Crystal Multivariate Covalent Organic Frameworks for Adaptive Guest Reorientation",
+          "journal": "JACS",
+          "date": "2026-12-11",
+          "score": 87,
+          "dims": [
+            34,
+            19,
+            15,
+            5,
+            5,
+            9
+          ],
+          "notes": {
+            "一句话": "用三种二甲苯异构体当\"指针\"，在**单晶**里直接看到多变量 COF（COF-300-A / -H / -AH）如何让客体分子改变取向。",
+            "方法": "吸附等温线 + 单晶 XRD + 原位粉末 XRD + 第一性原理计算；对比原始 COF-300 与吡啶功能化的 MTV 版本。",
+            "结果": "COF-300-AH 对 PX 经历**分步相变**（经中间相）；PX 平行于孔壁排列、结合能 −106.2 kJ mol⁻¹，而打开构型为 −52.9 kJ mol⁻¹；角取向构型最强 −123.5 kJ mol⁻¹；MX、OX 各自对应不同取向。",
+            "点评": "\"组成 × 几何共同决定框架响应\"在单晶层面被直接观测到，这是这类柔性 COF 少有的原子级证据。对二甲苯分离有直接意义。"
+          },
+          "source": "摘要（ACS 摘要被屏蔽，OpenAlex 还原）"
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "name": "有机合成",
+      "desc": "",
+      "papers": [
+        {
+          "id": "E1",
+          "title": "Enantioselective Total Synthesis of Pentalenolactone A Methyl Ester",
+          "journal": "JACS",
+          "date": "2026-12-11",
+          "score": 86,
+          "dims": [
+            34,
+            19,
+            15,
+            5,
+            4,
+            9
+          ],
+          "notes": {
+            "一句话": "邻苯醌-炔前体**一步**变成三环三奎烷核心：分子内 [4+2] 环加成 + Cargill 重排 + 逆 Dieckmann 开环 + 乙烯基 Dieckmann 环化，四步级联在一个锅里完成。",
+            "方法": "骨架重组策略；单步构建三个环、两个手性中心，非对映选择性优异；从已知酚 13 出发。",
+            "结果": "首次不对称全合成 pentalenolactone A 甲酯，最长线性 **15 步**。",
+            "点评": "\"一个前体、一次操作、三个环\"是合成设计的极致压缩，且把四类经典反应串成级联的可行性验证得很漂亮。局限：总步数 15 仍不算短，放大与实用化未涉及。"
+          },
+          "source": "摘要（ACS 摘要被屏蔽，OpenAlex 还原）"
+        }
+      ]
+    }
+  ],
+  "trends": [
+    "**\"骨架/微环境编程\"取代\"换金属\"**：A1 用菲咯啉口袋 + 炔桥 + 芘核编程 Cu 位点，B1 用全氟侧链编程 Co-卟啉——都在不换活性金属的前提下改性能。",
+    "**表面重构被当作设计工具而非失活**：A3 主动利用 CuBi₂O₄ 在酸性下的重构生成 Bi-rich/Cu-subsurface 结构，与近期多篇\"重构即活性态\"的思路一致。",
+    "**工程构型创新带来性能跃迁**：A2 的 MEA、C1 的连续流 + 相分离，都不是新催化剂，却解决了各自领域的根本瓶颈（浓度-电导矛盾、平衡抑制）。"
+  ],
+  "watch": [
+    {
+      "title": "Precise Synthesis of Medium-Range Ordered Intermetallic Single-Atom Alloy for Practical Water Electrolysis",
+      "journal": "JACS",
+      "note": ""
+    },
+    {
+      "title": "Fundamental Insights into Inter-Site Distance Effects in Single–Atom Catalysis",
+      "journal": "JACS",
+      "note": ""
+    },
+    {
+      "title": "A Self-Regenerative Biomimetic Selenium Redox Protects Single-Atom Catalysts from Radical-Induced Degradation",
+      "journal": "JACS",
+      "note": ""
+    },
+    {
+      "title": "Dynamic Reconstruction of Monolithic High-Entropy Alloy Electrodes Enables Site-Dependent Oxygen Evolution",
+      "journal": "Adv. Funct. Mater.",
+      "note": ""
+    },
+    {
+      "title": "Ligand-Evolved Ni-Catalyzed Enantioselective Si–H Arylation",
+      "journal": "Angew",
+      "note": ""
+    }
+  ],
+  "health": {
+    "rows": [
+      [
+        "源",
+        "状态"
+      ],
+      [
+        "OpenAlex `search` 端点",
+        "**HTTP 429 持续限流**（本期 3 次失败），匿名共享额度被打满"
+      ],
+      [
+        "OpenAlex ISSN 直连",
+        "正常，且一次拉回 89 篇（12-11 单日），命中率高于关键词检索"
+      ],
+      [
+        "影响",
+        "关键词检索不可用时，ISSN 直连 + 标题筛选是稳定后备方案，已写进本期流程"
+      ]
+    ],
+    "note": ""
+  }
+}
