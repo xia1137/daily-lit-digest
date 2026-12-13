@@ -1,0 +1,296 @@
+{
+  "date": "2026-12-14",
+  "weekday": "星期一",
+  "title": "文献日报 · 2026-12-14",
+  "stats": {
+    "candidates": 18,
+    "selected": 12,
+    "average": "77.1",
+    "best": 87
+  },
+  "sections": [
+    {
+      "letter": "A",
+      "name": "电化学催化",
+      "desc": "",
+      "papers": [
+        {
+          "id": "A1",
+          "title": "Coupling Reactive Hydrogen Supply with Nitrate Hydrogenation in a Bimetallic Metal–Organic Framework",
+          "journal": "ACS Appl. Mater. Interfaces",
+          "date": "2026-12-14",
+          "score": 79,
+          "dims": [
+            33,
+            18,
+            8,
+            5,
+            8,
+            7
+          ],
+          "notes": {
+            "一句话": "硝酸盐还原需要\"解离水出 \\*H\"和\"加氢中间体\"两件事，单个位点难以兼顾；用**双金属 CuCo-MOF** 把两者分给 Cu 和 Co。",
+            "方法": "混合氮/氧给体配体构建 CuCo-MOF，空间上区分 Cu 与 Co 中心并保留配体介导的电子通讯；阻抗 + 自旋捕获 EPR + KIE + 原位 ATR-FTIR + DFT。",
+            "结果": "NH₃ 产率 **663.8±31.0 µmol h⁻¹ cm⁻²**、FE **97.6±2.5%** @ −0.7 V vs RHE；连续流下转化约 85%、选择性 >95%；DFT 显示 Co 位 \\*H 吸附自由能 0.26 eV（对比 Cu 位 1.12 eV）。",
+            "点评": "\"配体介导的电子通讯\"让两个金属位既分工又耦合，是 MOF 电催化里比较讲究的位点设计。可疑：ACS AMI 层级的工作，长周期稳定性（>24 h）与真实废水基质未验证。"
+          },
+          "source": "摘要（ACS 摘要被屏蔽，OpenAlex 还原）"
+        },
+        {
+          "id": "A2",
+          "title": "Ga−Cu Interfaces Tune Oxygenated C2-Intermediate Stabilization for Selective C2+ Formation in CO2 Electroreduction",
+          "journal": "ACS Appl. Mater. Interfaces",
+          "date": "2026-12-14",
+          "score": 78,
+          "dims": [
+            33,
+            17,
+            8,
+            5,
+            8,
+            7
+          ],
+          "notes": {
+            "一句话": "适量 Ga 掺进 Cu₂O，界面形成\"O 端锚定 + 相邻 Cu 端结合\"的分工，把 C₂ 中间体稳住；Ga 过量则 Ga₂O₃ 偏析、选择性翻向 CH₄。",
+            "方法": "Ga 调控的 Cu₂O 催化剂；operando 光谱 + DFT；系统扫描 Ga 含量。",
+            "结果": "最优 Ga₀.₀₅–Cu₂O 在 −0.6 V vs RHE 下 C₂₊ FE **86.0%**，流动池稳定 **240 h**。",
+            "点评": "把\"掺多少\"的火山型行为讲清楚了（过量即偏析），对 Cu 基 CO₂RR 的配方筛选有直接参考价值。可疑：86% FE 下 C₂₊ 具体产物分布（乙烯/乙醇/丙醇比例）摘要未拆分。"
+          },
+          "source": "摘要（ACS 摘要被屏蔽，OpenAlex 还原）"
+        },
+        {
+          "id": "A3",
+          "title": "Co-production of Furoic Acid and Green Hydrogen by Electrocatalytic Oxidative Dehydrogenation of Furfural over Cu6Sn5 Alloy",
+          "journal": "ACS Appl. Mater. Interfaces",
+          "date": "2026-12-14",
+          "score": 77,
+          "dims": [
+            32,
+            17,
+            8,
+            5,
+            8,
+            7
+          ],
+          "notes": {
+            "一句话": "糠醛氧化脱氢（FOD）替代析氧：阳极产糠酸、阴极产氢，两边都是\"值钱的东西\"。",
+            "方法": "泡沫铜上伽伐尼置换制备自支撑 Cu₆Sn₅ 合金；1.0 M KOH + 50 mM 糠醛。",
+            "结果": "峰值电流密度 **201 mA cm⁻²** @ 0.58 V vs RHE；0.4 V 下转化 92.2%、糠酸选择性 92.7%、两侧 FE 接近 100%；MEA 双极产线在 100 cm⁻²、100 mA cm⁻² 下槽压仅 **0.18 V**（比全解水低 1.33 V）。",
+            "点评": "\"0.18 V 槽压\"这个数字很有冲击力——把生物质氧化当\"免费\"阳极用，是电合成降本最现实的路线之一。可疑：糠醛在强碱中的长期稳定性（康尼查罗副反应）未讨论。"
+          },
+          "source": "摘要（ACS 摘要被屏蔽，OpenAlex 还原）"
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "name": "光催化",
+      "desc": "",
+      "papers": []
+    },
+    {
+      "letter": "C",
+      "name": "传统催化（热催化）",
+      "desc": "",
+      "papers": []
+    },
+    {
+      "letter": "D",
+      "name": "材料合成",
+      "desc": "",
+      "papers": [
+        {
+          "id": "D1",
+          "title": "Encapsulating Zero-Valence Nickel in a Fullerene Cage",
+          "journal": "JACS",
+          "date": "2026-12-11",
+          "score": 87,
+          "dims": [
+            34,
+            19,
+            15,
+            5,
+            5,
+            9
+          ],
+          "notes": {
+            "一句话": "首次把**零价金属镍**关进富勒烯笼子（Tb₂NiC₂@C₈₂），给 Ni(0) 装上了一个\"惰性气体式\"的稳定壳。",
+            "方法": "单晶 XRD 解出结构；吸收谱 + 理论确定电子结构为 [(Tb³⁺)₂Ni⁰(C₂)²⁻]⁴⁺。",
+            "结果": "Ni 与端基 [C≡C]²⁻ 配体成键（与 CO 等电子），Ni–炔键长 **1.708(10) Å**；显著的 π 回馈（Ni 3d¹⁰ → [C≡C]²⁻），与常规\"σ-给电子为主\"的炔基配合物形成鲜明对比；同时存在弱的 Ni–芳烃 η⁶ 配位，赋予其形式上的 18 电子惰性气体构型。",
+            "点评": "把\"零价过渡金属\"稳定在分子笼里，对单原子/单分子磁体、以及 Ni(0) 催化剂的固定化都有启发。可疑：产率与可放大性未提，Tb 的存在让体系更像\"结构奇观\"而非可用量。"
+          },
+          "source": "摘要（ACS 摘要被屏蔽，OpenAlex 还原）"
+        },
+        {
+          "id": "D2",
+          "title": "Structure−Property Relationship of Guest-Regulated Phonon Transport in Hydroquinone Clathrates",
+          "journal": "Chem. Mater.",
+          "date": "2026-12-12",
+          "score": 75,
+          "dims": [
+            31,
+            17,
+            9,
+            5,
+            5,
+            8
+          ],
+          "notes": {
+            "一句话": "在 β-氢醌包合物里关进 He/Ne/Ar/Kr/Xe，看\"几乎不参与传热的客体\"如何间接改变热导率。",
+            "方法": "平衡动力学 + Green–Kubo 计算；各向异性晶格弛豫、热流分解、态密度、声子寿命、参与比与局域化分析。",
+            "结果": "热导率 **0.344–0.422 W/(m·K)**，随客体呈**非单调**依赖；氢醌骨架贡献总热导的 **96–98%**，惰性气体直接贡献 <1.3%。",
+            "点评": "结论很干净：客体不传热，却通过扰动低频声子与 O–H···O 氢键网络来调热导。对\"超晶格/包合物热管理材料\"的设计是个可复用原则。"
+          },
+          "source": "摘要（ACS 摘要被屏蔽，OpenAlex 还原）"
+        },
+        {
+          "id": "D3",
+          "title": "Hierarchically Porous and Mechanically Robust COF-Like Aerogels via Gel-State Framework Reorganization",
+          "journal": "Small",
+          "date": "2026-12-11",
+          "score": 73,
+          "dims": [
+            31,
+            16,
+            8,
+            5,
+            6,
+            7
+          ],
+          "notes": {
+            "一句话": "COF 有有序孔但脆、有机气凝胶有宏观韧性但无序；靠**亚胺键的可逆性**让溶胶-凝胶后的有机凝胶在热诱导下自行重排成 COF-like 有序结构——不加催化剂。",
+            "方法": "溶胶-凝胶有机凝胶 → 热诱导框架重组；SAXS 分析多尺度凝胶相。",
+            "结果": "比表面 **1327–1752 m² g⁻¹**；热稳定性 T_d5% > **386 °C**；压缩模量 **1.54–2.48 MPa**；热导率 **17.2 mW m⁻¹K⁻¹**（超隔热）；兼具溶剂吸附能力。",
+            "点评": "\"利用可逆键让凝胶自己结晶\"是条省事的路子，省掉催化剂与溶剂热。可疑：COF-like 的\"like\"意味着长程有序度有限，与真 COF 的性能差距没量化。"
+          },
+          "source": "摘要（Wiley，OpenAlex 还原）"
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "name": "有机合成",
+      "desc": "",
+      "papers": [
+        {
+          "id": "E1",
+          "title": "Ligand-Evolved Ni-Catalyzed Enantioselective Si−H Arylation",
+          "journal": "Angew. Chem.",
+          "date": "2026-12-11",
+          "score": 83,
+          "dims": [
+            33,
+            18,
+            14,
+            5,
+            6,
+            7
+          ],
+          "notes": {
+            "一句话": "不对称 Si–C 键构建远比 C–C 交叉偶联落后；用**进化型膦-噁唑啉（PHOX）配体 + 镍**，让二氢硅烷与芳基碘直接给出硅手性芳基硅烷。",
+            "方法": "系统配体演化：电子调控主链 + 位阻调膦端；机理显示经碘化物对 Ni 的氧化加成。",
+            "结果": "最高 **98:2 er**，且**不需要硅烷上有大位阻取代基**；产物可转化为手性聚碳硅烷与圆偏振发光材料。",
+            "点评": "\"不需要大位阻硅烷\"是实用性的关键——很多硅手性方法卡在底物必须带大基团。用丰产金属 Ni 做到这点，成本优势明显。"
+          },
+          "source": "摘要（Wiley，OpenAlex 还原）"
+        },
+        {
+          "id": "E2",
+          "title": "Electrosynthesis of Bis-spirocycles via a Radical Strain-Release Dearomatization Cascade",
+          "journal": "Org. Lett.",
+          "date": "2026-12-12",
+          "score": 72,
+          "dims": [
+            31,
+            17,
+            8,
+            5,
+            4,
+            7
+          ],
+          "notes": {
+            "一句话": "把双环[1.1.0]丁烷（BCB）的**张力释放**与芳烃去芳构化串成一条电氧化自由基级联，一步搭出双螺环。",
+            "方法": "电氧化条件，无需氧化剂与介体；机理为阳极驱动的\"BCB 加成 → 开环 → ipso-去芳构化\"。",
+            "结果": "多种前体适用，官能团容忍度高，得到三维双螺环结构。",
+            "点评": "螺环化合物在药物化学里越来越重要，但合成方法少；\"电化学 + 张力释放 + 去芳构化\"三合一是个高效组合。局限：短通讯，产率范围与放大数据较简略。"
+          },
+          "source": "摘要（ACS 摘要被屏蔽，OpenAlex 还原）"
+        },
+        {
+          "id": "E3",
+          "title": "Epoxide Deoxygenation via Bioinspired Vitamin B12 Catalysis",
+          "journal": "Org. Lett",
+          "date": "2026-12-12",
+          "score": 70,
+          "dims": [
+            30,
+            16,
+            8,
+            5,
+            4,
+            7
+          ],
+          "notes": {
+            "一句话": "环氧化物的\"脱氧回到烯烃\"一直缺温和方法；模仿自然界 QueG 酶，用**维生素 B12** 在 Zn/NH₄Cl 下 20 分钟内完成。",
+            "方法": "仿生 VB12 催化；加热或光照均可，机理指向自由基路径。",
+            "结果": "反应 **<20 min** 完成，条件温和、水相可行。",
+            "点评": "\"用最便宜的天然辅因子替代复杂催化剂\"是这类工作的价值所在，且脱氧-环氧化可逆对合成路线设计（保护/去保护）有直接用处。"
+          },
+          "source": "摘要（ACS 摘要被屏蔽，OpenAlex 还原）"
+        }
+      ]
+    }
+  ],
+  "trends": [
+    "**周末供给枯竭是结构性的**：本期 25 刊两日仅 18 篇入库，且集中在 ACS AMI 的提前上线批次。连续 9 天里，B/C 两栏同时为 0 已出现两次。",
+    "**\"把两种功能分给两个位点\"仍在主导电催化设计**：A1 的 Cu/Co 分工、A2 的 Ga 界面\"O 端锚定 + Cu 端结合\"，与前几天 A 栏的多篇思路一致。"
+  ],
+  "watch": [
+    {
+      "title": "Enzymatic Late-Stage Functionalization of the Antibiotic Fidaxomicin",
+      "journal": "JACS",
+      "note": ""
+    },
+    {
+      "title": "Polyazabicyclobutanes: Thermally Adaptable and Photochemically Deconstructable Materials",
+      "journal": "JACS",
+      "note": ""
+    },
+    {
+      "title": "Reorganizing Hybrid Lattice Leads to Giant Second-Harmonic Generation in a Hybrid Tin Halide",
+      "journal": "JACS",
+      "note": ""
+    },
+    {
+      "title": "Regulating S−H Binding in Ni₃S₂/Co₉S₈/CoO Multiphase Heterostructures for Alkaline HER",
+      "journal": "ACS AMI",
+      "note": ""
+    },
+    {
+      "title": "Decoupling Stereoconvergence from Substrate Racemization: Pseudo-DKR of Sulfinamides",
+      "journal": "JACS",
+      "note": ""
+    }
+  ],
+  "health": {
+    "rows": [
+      [
+        "源",
+        "状态"
+      ],
+      [
+        "OpenAlex ISSN 直连",
+        "正常，未再触发 429"
+      ],
+      [
+        "关键词检索端点",
+        "未使用（避开限流）"
+      ],
+      [
+        "周末效应",
+        "12-12/12-13 为周六日，两个板块零供给"
+      ]
+    ],
+    "note": ""
+  }
+}
