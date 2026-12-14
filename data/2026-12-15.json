@@ -1,0 +1,298 @@
+{
+  "date": "2026-12-15",
+  "weekday": "星期二",
+  "title": "文献日报 · 2026-12-15",
+  "stats": {
+    "candidates": 1213,
+    "selected": 12,
+    "average": "82.4",
+    "best": 91
+  },
+  "sections": [
+    {
+      "letter": "A",
+      "name": "电化学催化",
+      "desc": "",
+      "papers": [
+        {
+          "id": "A1",
+          "title": "Precise Synthesis of Medium-Range Ordered Intermetallic Single-Atom Alloy for Practical Water Electrolysis",
+          "journal": "JACS",
+          "date": "2026-12-11",
+          "score": 91,
+          "dims": [
+            35,
+            19,
+            15,
+            5,
+            9,
+            8
+          ],
+          "notes": {
+            "一句话": "单原子合金里\"金属间化合物\"通常只有长程有序；这篇做出**中程有序（MROI）**的 Ir₁–Pd 结构，把单原子promoter 周期性地排进 Pd 纳米片。",
+            "方法": "一锅动力学控制：精确调节 Ir 在 Pd 纳米片表面的浓度梯度，操控 Ir 的还原与扩散动力学。",
+            "结果": "中性电解液中 HER 过电位仅 **7.3 mV @ 10 mA cm⁻²**；纯水进料 AEMWE 在 1.89 V 达 **3.0 A cm⁻²**、**2100 h** 稳定；2.0 V 下达 500 mA cm⁻² 并维持 1900 h。",
+            "点评": "这是本期最硬的一条：中程有序 + 2100 h 纯水电解，直接把\"单原子合金能不能用\"的问题往前推了一大步。可疑：Ir 用量与成本没给——单原子化的卖点就是省贵金属，这个数恰恰最关键。"
+          },
+          "source": "摘要（ACS 摘要被屏蔽，OpenAlex 还原）"
+        },
+        {
+          "id": "A2",
+          "title": "Fundamental Insights into Inter-Site Distance Effects in Single–Atom Catalysis",
+          "journal": "JACS",
+          "date": "2026-12-11",
+          "score": 89,
+          "dims": [
+            35,
+            19,
+            15,
+            5,
+            6,
+            9
+          ],
+          "notes": {
+            "一句话": "直接复核一篇 Nat Catal 的结论（Jin et al. 2021）：现在用更现实的原子模型 + DFT 显示，**超过 ~0.5 nm 后单原子之间既无电子耦合也无静电耦合**。",
+            "方法": "Fe@N-Gr 模型，Fe–Fe 间距扫 0.5–7.8 nm；ORR/HER/CO₂RR 三类反应一起看吸附能、磁矩、净电荷。",
+            "结果": "所有判据在 >0.5 nm 后基本不变；原文观察到的\"活性随负载升高\"可归因于**等效活性位数量增加**，而非位点间耦合。",
+            "点评": "这是一篇\"争论型\"工作，会得罪人但很有价值：把单原子催化的\"位点独立性\"重新确立为标准假设。需要留意的边界：作者也承认结构动力学、溶剂介导通讯、界面电场、吸附质效应这些不在模型里。"
+          },
+          "source": "摘要（ACS 摘要被屏蔽，OpenAlex 还原）"
+        },
+        {
+          "id": "A3",
+          "title": "A Self-Regenerative Biomimetic Selenium Redox Protects Single-Atom Catalysts from Radical-Induced Degradation during Oxygen Reduction",
+          "journal": "JACS",
+          "date": "2026-12-11",
+          "score": 88,
+          "dims": [
+            34,
+            18,
+            15,
+            5,
+            8,
+            8
+          ],
+          "notes": {
+            "一句话": "Fe–N–C 的失效主因是 ORR 原位产生的 •OH 攻击活性位；引入低价 Se 做\"抗氧化剂循环\"，把自由基消耗掉再电化学再生。",
+            "方法": "Fe-NC/Se；准原位 XPS + EPR 支持 Se（低价）→ SeOₓ → 电化学还原回 Se 的循环。",
+            "结果": "1 万次 AST（0.1 M HClO₄）后半波电位只降 **10 mV**；PEMFC 中 H₂/O₂ 峰值功率 **1144 mW cm⁻²**（2.0 bar），H₂/空气下耐久性优异；该策略在 FePc 基催化剂上同样有效。",
+            "点评": "\"把失效机制单独关掉\"的思路比常规掺杂更对症：不是提高活性，而是给活性位装可再生的清除剂。可疑：Se 的溶出与长期循环后是否仍保持 Se/Sex 平衡未量化。"
+          },
+          "source": "摘要（ACS 摘要被屏蔽，OpenAlex 还原）"
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "name": "光催化",
+      "desc": "",
+      "papers": [
+        {
+          "id": "B1",
+          "title": "An Artificial Photoredox Enzyme Based on a Fluorescein-Binding Lipocalin",
+          "journal": "Angew. Chem.",
+          "date": "2026-12-11",
+          "score": 87,
+          "dims": [
+            34,
+            19,
+            14,
+            5,
+            6,
+            9
+          ],
+          "notes": {
+            "一句话": "把带电荷的有机染料塞进**脂质运载蛋白（lipocalin）**口袋，做成结构明确的人工光氧化还原酶，还能靠基因突变调活性。",
+            "方法": "计算稳定化把重组产率提约 7 倍，保持 Kd = 55 nM 的紧结合；1.6 Å 晶体结构显示明确的发色团口袋；H86D/H127 突变分别提高对亚胺与醛亚胺的 turnover number。",
+            "结果": "水相中亚胺光还原；H86D 把 TON 从 7.6 提到 32.3；H127 突变对醛亚胺同样有效。",
+            "点评": "\"蛋白口袋 + 有机染料\"是人工金属酶之外的另一条路：不需要金属、可遗传编码、可定向进化。可疑：TON 32 量级仍偏低，光稳定性与过氧化问题没提。"
+          },
+          "source": "摘要（Wiley，OpenAlex 还原）"
+        },
+        {
+          "id": "B2",
+          "title": "Geometric Design of Self-Floating Platforms for Light Redistribution and Oxygen Availability in Photocatalysis",
+          "journal": "Adv. Funct. Mater.",
+          "date": "2026-12-11",
+          "score": 73,
+          "dims": [
+            30,
+            16,
+            9,
+            5,
+            7,
+            6
+          ],
+          "notes": {
+            "一句话": "把光催化剂做成**自漂浮的仿植物结构**：花状几何把光重新分布，漂浮位置让湿润区域贴近气-水界面以便补氧。",
+            "方法": "3D 打印 + 喷涂制备自漂浮平台；暗态复氧实验 + 自旋捕获 + 四环素降解动力学；也验证了 ZnO、CdS 与 Pt-TiO₂ 体系。",
+            "结果": "漂浮平台暗态复氧后溶解氧较浸没式高 **43.4 µM vs 6.1 µM**；TiO₂ 平台 3 h 去除约 89% 四环素，速率常数 0.708 min⁻¹；第 10 次循环仍保留首轮 91.2% 的速率。",
+            "点评": "工程化视角：催化剂固定化和光/氧传质的经典矛盾，用宏观几何就能缓一缓。可疑：太阳光下实际效率与放大后的稳定性，摘要只给了模拟光。"
+          },
+          "source": "摘要（Wiley，OpenAlex 还原）"
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "name": "传统催化（热催化）",
+      "desc": "",
+      "papers": [
+        {
+          "id": "C1",
+          "title": "Interface-Stabilized NiCo Alloy Nanoparticles for Efficient Aromatic Ring Hydrogenation",
+          "journal": "ACS Catal.",
+          "date": "2026-12-11",
+          "score": 82,
+          "dims": [
+            32,
+            17,
+            12,
+            5,
+            9,
+            7
+          ],
+          "notes": {
+            "一句话": "非贵金属加氢催化剂在高温液相条件下会颗粒长大 + 金属流失；用 **NiCoAl-LDH 前驱体做\"界面-合金协同\"**同时压住两者。",
+            "方法": "Ni₃Co₃Al₂ 催化剂；表征 + DFT；高温液相邻苯二甲酸二辛酯加氢。",
+            "结果": "连续 **24 个循环**性能不衰减；DFT 显示 Ni–O 界面诱导电荷重分布以稳定嵌入结构，NiCo 合金化使 d 带中心下移、促进氢脱附。",
+            "点评": "把\"稳定性和活性用两个不同机制分别解决（界面稳、合金活化）\"讲得很清楚。可疑：非贵金属加氢常见的抗硫/抗水性能未涉及，而工业原料几乎一定带这些。"
+          },
+          "source": "摘要（ACS 摘要被屏蔽，OpenAlex 还原）"
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "name": "材料合成",
+      "desc": "",
+      "papers": [
+        {
+          "id": "D1",
+          "title": "Steric Protection Enabled Air-Stable α-Amide/Ester Radicals: Concise Synthesis, Broad Scope and Luminescent Behavior",
+          "journal": "JACS",
+          "date": "2026-12-11",
+          "score": 85,
+          "dims": [
+            33,
+            18,
+            15,
+            5,
+            5,
+            9
+          ],
+          "notes": {
+            "一句话": "酰胺/酯 α-碳自由基通常稍纵即逝；用**两个多氯芳基**做位阻保护，做出可在空气中稳定存在的 A1/E1 自由基，还带发光。",
+            "方法": "单晶结构确认分子内拥挤构型；DFT 给出自旋密度分布与 SOMO 能级；对照实验验证稳定性来源。",
+            "结果": "20 多个实例，可从简单的醇和胺一步制备；部分 α-酯自由基呈红光发射（657–764 nm），PLQY 0.04–11.4%。",
+            "点评": "\"用位阻换稳定性\"的极致示范，而且把有机自由基做成了发光材料，绕开了三苯甲基自由基的范式。可疑：这些自由基在溶液/固体的半衰期数据、以及 air-stable 的定量时长摘要未报。"
+          },
+          "source": "摘要（ACS 摘要被屏蔽，OpenAlex 还原）"
+        },
+        {
+          "id": "D2",
+          "title": "Robust Ultra-microporous MOFs Enabling CO2 Capture from Natural Gas-Fired Flue Gas under Dry and Humid Environments",
+          "journal": "ACS Appl. Mater. Interfaces",
+          "date": "2026-12-11",
+          "score": 74,
+          "dims": [
+            32,
+            16,
+            8,
+            5,
+            7,
+            6
+          ],
+          "notes": {
+            "一句话": "天然气电厂烟气既湿又带 SO₂/NO₂；用超微孔 MOF **UTSA-280** 在 90% RH 与酸性气体下测稳定性与吸附。",
+            "方法": "平衡与动态吸附；XRD/FTIR/FESEM/XPS 验证 195 K 与 298 K、90% RH、SO₂、NO₂ 下结构保持；DRIFTS 追踪吸附机理。",
+            "结果": "在 CO₂/N₂（4/96）与 CO₂/O₂/N₂（4/10/86）混合气中穿透性能良好；湿度下因生成碳酸氢盐物种使 CO₂ 吸附提升约 10%，机理以物理吸附为主。",
+            "点评": "对 DAC/烟气捕集是实用向的数据包（含真实湿度与酸性杂质）。可疑：SO₂/NO₂ 虽测了稳定性，但竞争吸附对 CO₂ 容量的影响没有量化。"
+          },
+          "source": "摘要（ACS 摘要被屏蔽，OpenAlex 还原）"
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "name": "有机合成",
+      "desc": "",
+      "papers": [
+        {
+          "id": "E1",
+          "title": "Formal Total Synthesis of Vindorosine",
+          "journal": "Org. Lett.",
+          "date": "2026-12-11",
+          "score": 73,
+          "dims": [
+            32,
+            17,
+            8,
+            5,
+            4,
+            7
+          ],
+          "notes": {
+            "一句话": "11 步做到 (±)-vindorosine 的形式全合成：Ag(I) 介导的串联 propargyl-Claisen 重排 / 6-endo-trig 环化 / 原位还原，一次搭出四环骨架。",
+            "方法": "色胺衍生炔磺酰胺为底物；手性池路线给出对映体富集中间体，完成不对称 (−)-vindorosine。",
+            "结果": "11 步；消旋与不对称两条路线都通。",
+            "点评": "短通讯，信息量有限；亮点是那个串联反应的组合方式。属于\"路线可复用\"而非\"方法突破\"。"
+          },
+          "source": "摘要（ACS 摘要被屏蔽，OpenAlex 还原）"
+        }
+      ]
+    }
+  ],
+  "trends": [
+    "**稳定性开始被当成可独立设计的通道**：A3（Se 抗氧化循环）、C1（界面-合金分工）都在\"不改活性位、只加保护机制\"。",
+    "**对领域共识的复核型工作增多**：A2 直接重算并质疑单原子\"远程耦合\"的原始证据——这类工作引用价值高，但要留意模型边界。"
+  ],
+  "watch": [
+    {
+      "title": "Dynamic Reconstruction of Monolithic High-Entropy Alloy Electrodes Enables Site-Dependent Oxygen Evolution",
+      "journal": "Adv. Funct. Mater.",
+      "note": ""
+    },
+    {
+      "title": "Three-Dimensional Mapping of Metal–Oxygen Coordination Environments in Mn₃O₄ Nanoparticle Catalysts",
+      "journal": "JACS",
+      "note": ""
+    },
+    {
+      "title": "Ligand Relay Catalysis Enables DyKAT of Atropisomeric Biaryls",
+      "journal": "Angew",
+      "note": ""
+    },
+    {
+      "title": "Electrochemical α-Aminoalkylation of Cyclic Sulfamidate Imines",
+      "journal": "Org. Lett.",
+      "note": ""
+    },
+    {
+      "title": "Building stable platinum catalysts through reticular control",
+      "journal": "Nat. Synth.",
+      "note": "摘要未公开"
+    }
+  ],
+  "health": {
+    "rows": [
+      [
+        "源",
+        "状态"
+      ],
+      [
+        "OpenAlex ISSN 直连",
+        "正常，未触发 429"
+      ],
+      [
+        "检索策略",
+        "本期改为**窗口内回看**（12-04 起），不再只取最近 24 小时"
+      ],
+      [
+        "效果",
+        "从「0–2 篇新文」回到 9 篇，五栏齐全"
+      ]
+    ],
+    "note": ""
+  }
+}

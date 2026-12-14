@@ -1,5 +1,44 @@
 [
   {
+    "date": "2026-12-15",
+    "weekday": "星期二",
+    "count": 9,
+    "average": "82.4",
+    "sections": [
+      {
+        "letter": "A",
+        "name": "电化学催化",
+        "count": 3
+      },
+      {
+        "letter": "B",
+        "name": "光催化",
+        "count": 2
+      },
+      {
+        "letter": "C",
+        "name": "传统催化（热催化）",
+        "count": 1
+      },
+      {
+        "letter": "D",
+        "name": "材料合成",
+        "count": 2
+      },
+      {
+        "letter": "E",
+        "name": "有机合成",
+        "count": 1
+      }
+    ],
+    "top": {
+      "id": "A1",
+      "title": "Precise Synthesis of Medium-Range Ordered Intermetallic Single-Atom Alloy for Practical Water Electrolysis",
+      "journal": "JACS",
+      "score": 91
+    }
+  },
+  {
     "date": "2026-12-14",
     "weekday": "星期一",
     "count": 9,
