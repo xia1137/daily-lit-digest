@@ -1,5 +1,44 @@
 [
   {
+    "date": "2026-12-16",
+    "weekday": "星期三",
+    "count": 12,
+    "average": "85.2",
+    "sections": [
+      {
+        "letter": "A",
+        "name": "电化学催化",
+        "count": 2
+      },
+      {
+        "letter": "B",
+        "name": "光催化",
+        "count": 3
+      },
+      {
+        "letter": "C",
+        "name": "传统催化（热催化）",
+        "count": 2
+      },
+      {
+        "letter": "D",
+        "name": "材料合成",
+        "count": 3
+      },
+      {
+        "letter": "E",
+        "name": "有机合成",
+        "count": 2
+      }
+    ],
+    "top": {
+      "id": "A1",
+      "title": "Breaking the Flooding-Conductivity Trade-Off in CO2 Electrolysis via a Decoupled Gas Diffusion Current Collector",
+      "journal": "Angew. Chem.",
+      "score": 89
+    }
+  },
+  {
     "date": "2026-12-15",
     "weekday": "星期二",
     "count": 9,
