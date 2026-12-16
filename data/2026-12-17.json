@@ -1,0 +1,365 @@
+{
+  "date": "2026-12-17",
+  "weekday": "星期四",
+  "title": "文献日报 · 2026-12-17",
+  "stats": {
+    "candidates": 960,
+    "selected": 40,
+    "average": "79.2",
+    "best": 91
+  },
+  "sections": [
+    {
+      "letter": "A",
+      "name": "电化学催化",
+      "desc": "",
+      "papers": [
+        {
+          "id": "A1",
+          "title": "Open-Framework Ionomer Programs Adaptive Interfacial Water for Efficient PEM Water Electrolysis",
+          "journal": "JACS",
+          "date": "2026-12-15",
+          "score": 91,
+          "dims": [
+            35,
+            19,
+            15,
+            5,
+            9,
+            8
+          ],
+          "notes": {
+            "一句话": "PEMWE 的界面水既影响 \\*OOH 生成、又影响氧气泡的迁移——两个步骤对氢键的要求不同。用**开放框架离聚物**在 IrO₂ 表面\"编程\"出两种可切换的氢键网络。",
+            "方法": "在受限通道内调节羰基位密度/间距，构建\"电位响应型\"氢键网络，使双给体-双受体与单给体-受体两类基元可相互转化；operando 光谱 + 动力学同位素 + 理论计算。",
+            "结果": "商用 IrO₂ 的 MEA 在含 PGM 载量 **0.0535 g kW⁻¹** 时达 **3 A cm⁻² @ 1.72 V**；1.8 V 下 **1000 h**，退化仅 **14 mV kh⁻¹**。",
+            "点评": "把\"离聚物\"从被动的质子导体升级为主动的界面水编程层，且给了 1000 h 的器件数据。这一条对 PEMWE 很实际——离聚物-催化剂界面长期被忽视。"
+          },
+          "source": "摘要（ACS 摘要被屏蔽，OpenAlex 还原）"
+        },
+        {
+          "id": "A2",
+          "title": "Balancing Oxygen-Defect Formation and Local Metallic Screening in Mg-Doped Pr2Ir2O7 Pyrochlore Electrocatalysts for Acidic Oxygen Evolution",
+          "journal": "ACS Catal.",
+          "date": "2026-12-15",
+          "score": 83,
+          "dims": [
+            33,
+            18,
+            12,
+            5,
+            7,
+            8
+          ],
+          "notes": {
+            "一句话": "烧绿石 A 位掺杂造氧空位提升酸性 OER，但\"造多少算够\"一直没答案；这篇给出火山型关系——缺陷形成与 Ir–O–Ir 网络完整性要平衡。",
+            "方法": "Pr₂₋ₓMgₓIr₂O₇；XRD + DFT + XPS + O K-edge XAS。",
+            "结果": "Mg²⁺ 优先占 Pr 位（1.22 eV/Mg，比 Ir 位取代更稳），降低相邻 48f 氧空位形成能 0.63 eV；空位把 IrO₆ 变成五配位并局部破坏 Ir–O–Ir 网络；**x = 0.2 最优**；芯能级屏蔽只在超过最优组成后才退化；尺寸匹配的 Ca²⁺ 不产生火山行为，说明**掺杂离子-宿主尺寸失配诱导的应变**决定了极值位置。",
+            "点评": "\"缺陷越多越好\"的直觉被火山曲线否定，且用 Ca 对照把\"尺寸失配\"这一机制坐实，实验设计很干净。"
+          },
+          "source": "摘要（ACS 摘要被屏蔽，OpenAlex 还原）"
+        },
+        {
+          "id": "A3",
+          "title": "Single-atom iridium in spinel Co3O4 enables an oxide path mechanism for robust acidic oxygen evolution",
+          "journal": "Chem. Commun.",
+          "date": "2026-12-15",
+          "score": 73,
+          "dims": [
+            32,
+            16,
+            7,
+            5,
+            6,
+            7
+          ],
+          "notes": {
+            "一句话": "把单原子 Ir 装进 Co₃O₄ 尖晶石，靠强金属-载体相互作用改变氧中间体的吸附/活化，把 OER 机理导向**氧化物路径**（OPM），酸性下更稳。",
+            "方法": "Ir 单原子/Co₃O₄；对比无 Ir 的 Co₃O₄；机理指向 OPM 而非传统 AEM。",
+            "结果": "活性与稳定性均优于无 Ir 的 Co₃O₄。",
+            "点评": "机理层面的信息有价值（OPM 能在酸性下兼顾活性和稳定性），但这是篇短通讯，缺少长时间电解与 Ir 溶出数据——对酸性 OER 来说这两个数据恰恰最关键。"
+          },
+          "source": "摘要（RSC）"
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "name": "光催化",
+      "desc": "",
+      "papers": [
+        {
+          "id": "B1",
+          "title": "Constructing π-Conjugated Metallosalen Covalent Organic Frameworks via Ligand Electronic Tuning for Efficient Photocatalytic CO2 Reduction",
+          "journal": "JACS",
+          "date": "2026-12-15",
+          "score": 87,
+          "dims": [
+            34,
+            18,
+            15,
+            5,
+            7,
+            8
+          ],
+          "notes": {
+            "一句话": "金属-salen 的 N₂O₂ 口袋是很好的单原子催化位，但做成**π 共轭 COF** 一直很难；用氨基调电子结构 + 可逆配位自组装解决。",
+            "方法": "精确调节配体电子结构做强金属导向自组装，得到高结晶 Zn-Salen COF；再利用亚胺键可逆性做后合成离子交换（Fe/Co/Ni/Cu）。",
+            "结果": "Zn/Co-Salen COF 在 KHCO₃ 溶液中光催化 CO₂→CO 达 **10.3 mmol g⁻¹ h⁻¹**、选择性 **92.5%**（对 H₂）。",
+            "点评": "\"先合成、再换金属\"的设计使得同一骨架能扫一遍金属，很实用。可疑：光敏剂/Ru 体系没提（若需外加光敏剂，实用性打折）；稳定性数据缺失。"
+          },
+          "source": "摘要（ACS 摘要被屏蔽，OpenAlex 还原）"
+        },
+        {
+          "id": "B2",
+          "title": "Single atom palladium mediated relayed electron transfer for high-efficiency photocatalytic hydrogen evolution",
+          "journal": "Nat. Commun.",
+          "date": "2026-12-15",
+          "score": 86,
+          "dims": [
+            34,
+            19,
+            13,
+            5,
+            7,
+            8
+          ],
+          "notes": {
+            "一句话": "模仿光合作用的\"接力传电子\"：把单原子 Pd 锚在 Ni₃O₁₆ 簇上，形成配体→Ni 簇→Pd 的三级电子接力。",
+            "方法": "Pd₁–Ni₃O₁₆ 锚定在 Ni-TBAPy MOF；DFT 筛选出 Pd 位点引入能量上有利的中间态，实现定向转移。",
+            "结果": "H₂ 产率 **65.3 mmol h⁻¹ g⁻¹**，420 nm 表观量子效率 **43.2%**；薄膜器件产氢 **140 mmol m⁻² h⁻¹**。",
+            "点评": "43.2% 的 AQE 在光催化产氢里属于顶级水平，且做了薄膜器件验证。可疑：是否含牺牲剂（摘要未直接说明），这是光催化产氢数据可比性的关键前提。"
+          },
+          "source": "摘要"
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "name": "传统催化（热催化）",
+      "desc": "",
+      "papers": [
+        {
+          "id": "C1",
+          "title": "Single-Reactor Tandem Catalyst Configuration for the Efficient Butadiene Production via Ostromislensky Route",
+          "journal": "ACS Catal.",
+          "date": "2026-12-15",
+          "score": 85,
+          "dims": [
+            33,
+            18,
+            12,
+            5,
+            9,
+            8
+          ],
+          "notes": {
+            "一句话": "乙醇→丁二烯的 Ostromislensky 路线传统上要\"两个反应器串联\"或\"双温区\"；这篇把 Cu 基脱氢催化剂与 Zr 基分子筛压进**同一个固定床**。",
+            "方法": "Cu 基催化剂在 Zr 分子筛兼容温度下脱氢乙醇→乙醛，Zr 分子筛随即把乙醇/乙醛混合物转为丁二烯；operando DRIFTS + UV-vis 追踪反应序列。",
+            "结果": "单反应器实现两步串联，无需中间体分离；Cu 催化剂在该构型下不发生失活。",
+            "点评": "工艺上的简化很实在（省一个反应器和中间换热），对乙醇制丁二烯的工业化有直接价值。可疑：丁二烯选择性与收率的具体数值摘要未给，只给了定性描述。"
+          },
+          "source": "摘要（ACS 摘要被屏蔽，OpenAlex 还原）"
+        },
+        {
+          "id": "C2",
+          "title": "Mg-doped Cu/CeO2 catalyst with abundant oxygen vacancies for efficient CO2 hydrogenation to methanol",
+          "journal": "Chem. Commun.",
+          "date": "2026-12-15",
+          "score": 73,
+          "dims": [
+            31,
+            16,
+            7,
+            5,
+            7,
+            7
+          ],
+          "notes": {
+            "一句话": "异价 Mg 掺入 CeO₂ 同时调三件事：氧空位、表面碱性、Cu 电子态——CO₂ 加氢制甲醇。",
+            "方法": "Cu/Mg₀.₂Ce₀.₈O₂₋δ；光谱显示反应走甲酸根介导路径。",
+            "结果": "250 °C、3 MPa 下甲醇时空产率 **2.1 mmol g_cat⁻¹ h⁻¹**、选择性 **50.4%**。",
+            "点评": "三个变量一起调、最后用甲酸根路径统一解释，逻辑完整。数据在同类里属中等——2.1 的时空产率与 50% 选择性仍有提升空间。"
+          },
+          "source": "摘要（RSC）"
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "name": "材料合成",
+      "desc": "",
+      "papers": [
+        {
+          "id": "D1",
+          "title": "Salt-Assisted Growth of Two-Dimensional Nanostructure from One-Dimensional van der Waals Crystal Structure",
+          "journal": "ACS Appl. Mater. Interfaces",
+          "date": "2026-12-16",
+          "score": 75,
+          "dims": [
+            32,
+            17,
+            8,
+            5,
+            7,
+            6
+          ],
+          "notes": {
+            "一句话": "准 1D 的 PbSnS₃ 天生只长纳米线；用**盐辅助的常压 CVD** 把它直接长成大尺寸 2D 微片（约 200×50 µm、厚约 63 nm）。",
+            "方法": "盐辅助 APCVD；角度分辨偏振拉曼、圆偏振拉曼、变温拉曼 + 第一性原理分析。",
+            "结果": "单晶质量、原子级平整表面；面内光学各向异性显著；圆偏振拉曼显示 A_g 模螺旋性守恒而 B₁g 模反转；温度相关拉曼给出显著各向异性声子行为。",
+            "点评": "\"打破晶体本征生长维度\"是这篇的卖点——同样的思路可用于其他准 1D 材料做平面器件。可疑：是否对厚度与面积有普适可控性、以及 63 nm 仍偏厚（对栅控器件）。"
+          },
+          "source": "摘要（ACS 摘要被屏蔽，OpenAlex 还原）"
+        },
+        {
+          "id": "D2",
+          "title": "Transferring chirality and functionality through persistent rod-like building units: a homochiral MOF for ibuprofen enantiodiscrimination",
+          "journal": "Chem. Commun.",
+          "date": "2026-12-15",
+          "score": 70,
+          "dims": [
+            31,
+            15,
+            7,
+            5,
+            6,
+            6
+          ],
+          "notes": {
+            "一句话": "用**丝氨酸衍生的手性棒状单元**同时传递立体信息与化学功能，做手性 MOF 在 SPE 条件下拆分布洛芬。",
+            "方法": "手性棒作为持久构筑单元；丝氨酸功能基团在孔道内创造手性环境。",
+            "结果": "外消旋布洛芬经 SPE 后，洗脱液富集 (R)-对映体。",
+            "点评": "手性 MOF 拆分布洛芬的案例不新，亮点是\"用持久棒状单元同时传手性和官能\"的做法。可疑：对映体过量值（ee）与容量未给，实际分离性能难以判断。"
+          },
+          "source": "摘要（RSC）"
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "name": "有机合成",
+      "desc": "",
+      "papers": [
+        {
+          "id": "E1",
+          "title": "Enantioselective Strain-Release Formal (3 + 3) Annulation of 1-Azabicyclo[1.1.0]Butanes to Chiral 1,4-Diazabicyclo[3.1.1]heptanes via Relay Dy/Ir Catalysis",
+          "journal": "Angew. Chem.",
+          "date": "2026-12-15",
+          "score": 86,
+          "dims": [
+            34,
+            19,
+            14,
+            5,
+            6,
+            8
+          ],
+          "notes": {
+            "一句话": "1,4-二氮杂双环[3.1.1]庚烷是药物化学里热门的刚性三维骨架，但缺对映选择性合成；用**Dy/Ir 接力催化**把 1-氮杂双环丁烷的张力释放与不对称烯丙胺化串起来。",
+            "方法": "Dy(OTf)₃ 促 ABB 张力释放 + Ir 催化不对称烯丙胺化；对照实验 + ¹H NMR + DFT 支持分步机理。",
+            "结果": "50 个例子，最高 **93% 收率、99% ee**；兼容酮/酯取代的 ABB 与药物/天然产物衍生底物；可制备级放大与产物多样化。",
+            "点评": "把\"张力释放\"从消旋环加成推进到不对称版本，且直接对准药化需求的三维骨架。稀土/铱双催化成本是隐忧，但 50 个底物说明稳健性不错。"
+          },
+          "source": "摘要（Wiley，OpenAlex 还原）"
+        },
+        {
+          "id": "E2",
+          "title": "Organocatalytic Asymmetric Construction of Spiro[isoindoline-1,3′-phenanthro[4,3-f]chromen]-3-ones Bearing Central and Helical Chirality from α-(3-Isoindolinonyl)propargylic Alcohols",
+          "journal": "Org. Lett.",
+          "date": "2026-12-15",
+          "score": 72,
+          "dims": [
+            31,
+            17,
+            8,
+            5,
+            4,
+            7
+          ],
+          "notes": {
+            "一句话": "手性磷酸催化 α-(3-异吲哚啉酮基)炔丙醇与苯并[c]菲-2-醇的形式环化，一次建立**中心手性 + 螺旋手性**的螺环骨架。",
+            "方法": "手性磷酸有机催化；机理经历脱水→共轭加成→联烯异构化→分子内环化的串联。",
+            "结果": "高效构建兼具中心与螺旋手性的螺环杂环。",
+            "点评": "同时建两种手性（中心+螺旋）在合成上不简单，且产物骨架在药物里常见。局限：短通讯，ee 与底物范围数据较简略。"
+          },
+          "source": "摘要（ACS 摘要被屏蔽，OpenAlex 还原）"
+        },
+        {
+          "id": "E3",
+          "title": "Catalytic and Recyclable Oxidation for Pd(II)-Catalyzed Regioselective C–H Alkenylation of Phenylacetic Acid Derivatives",
+          "journal": "Org. Lett.",
+          "date": "2026-12-15",
+          "score": 70,
+          "dims": [
+            30,
+            16,
+            8,
+            5,
+            5,
+            6
+          ],
+          "notes": {
+            "一句话": "Pd 催化 C–H 烯基化通常要化学计量的金属氧化剂；换成**催化量的非金属盐氧化剂**，还能做 para 位选择性。",
+            "方法": "Pd(II) 催化；首次使用寡肽配体；比较极性/非极性氨基酸残基对单烯基化选择性的影响。",
+            "结果": "含约 6–9 个残基的寡肽配体给出更高单烯基化选择性。",
+            "点评": "\"用寡肽配体调选择性\"这个角度有意思（极性残基更有优势）。可疑：氧化剂类型与产率具体数值摘要未给；催化氧化体系的副产物与 Pd 残留对药物合成是关注点。"
+          },
+          "source": "摘要（ACS 摘要被屏蔽，OpenAlex 还原）"
+        }
+      ]
+    }
+  ],
+  "trends": [
+    "**\"界面水\"从背景变成可编程对象**：A1 的离聚物编程界面水、与 12-13 的 A1/A2 一脉相承——从\"给水分子排序\"到\"按电位切换氢键网络\"。",
+    "**对\"越多越好\"的定量反驳**：A2 的火山曲线（Mg 掺杂量）、E1 的 50 底物范围，都在用系统性数据给长期的经验直觉划线。",
+    "**单原子/单簇的\"接力\"设计**：B2 的 Pd₁–Ni₃O₁₆ 三级电子接力，与上周 A 栏的\"位点分工\"同源——从\"单点高效\"转向\"链式协同\"。"
+  ],
+  "watch": [
+    {
+      "title": "Polarity Driven Molecular Design for Anion Regulation Within the Inner Helmholtz Plane",
+      "journal": "Adv. Funct. Mater.",
+      "note": ""
+    },
+    {
+      "title": "A Highly Stretchable, Self-Recoverable, and Antifreezing Conductive Eutectic Elastomer",
+      "journal": "ACS AMI",
+      "note": ""
+    },
+    {
+      "title": "Simultaneous Micropatterning of Distinct Colloidal Crystals",
+      "journal": "Adv. Mater.",
+      "note": ""
+    },
+    {
+      "title": "Modulation of Proton Transfer Through Electron-Donating/Withdrawing Effect Within Supramolecular Organic Framework Materials",
+      "journal": "Adv. Funct. Mater.",
+      "note": ""
+    },
+    {
+      "title": "Calcination-Engineered High-Entropy Perovskites With Ag Cocatalysts for Piezocatalytic CO₂ Reduction",
+      "journal": "Angew",
+      "note": ""
+    }
+  ],
+  "health": {
+    "rows": [
+      [
+        "源",
+        "状态"
+      ],
+      [
+        "OpenAlex ISSN 直连",
+        "正常；12-10～12-17 共 960 篇，扣除已推后候选充足"
+      ],
+      [
+        "关键词检索端点",
+        "未使用（避开 429）"
+      ],
+      [
+        "本期结构",
+        "30 天窗口 + 去重；五栏各 2–3 篇"
+      ]
+    ],
+    "note": ""
+  }
+}

@@ -1,5 +1,44 @@
 [
   {
+    "date": "2026-12-17",
+    "weekday": "星期四",
+    "count": 12,
+    "average": "79.2",
+    "sections": [
+      {
+        "letter": "A",
+        "name": "电化学催化",
+        "count": 3
+      },
+      {
+        "letter": "B",
+        "name": "光催化",
+        "count": 2
+      },
+      {
+        "letter": "C",
+        "name": "传统催化（热催化）",
+        "count": 2
+      },
+      {
+        "letter": "D",
+        "name": "材料合成",
+        "count": 2
+      },
+      {
+        "letter": "E",
+        "name": "有机合成",
+        "count": 3
+      }
+    ],
+    "top": {
+      "id": "A1",
+      "title": "Open-Framework Ionomer Programs Adaptive Interfacial Water for Efficient PEM Water Electrolysis",
+      "journal": "JACS",
+      "score": 91
+    }
+  },
+  {
     "date": "2026-12-16",
     "weekday": "星期三",
     "count": 12,
