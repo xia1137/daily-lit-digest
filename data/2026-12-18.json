@@ -1,0 +1,365 @@
+{
+  "date": "2026-12-18",
+  "weekday": "星期五",
+  "title": "文献日报 · 2026-12-18",
+  "stats": {
+    "candidates": 1060,
+    "selected": 40,
+    "average": "81.0",
+    "best": 90
+  },
+  "sections": [
+    {
+      "letter": "A",
+      "name": "电化学催化",
+      "desc": "",
+      "papers": [
+        {
+          "id": "A1",
+          "title": "Exploring Active Site Stability and Accessibility in a Cobalt-Porphyrin Covalent Organic Framework for the Oxygen Evolution Reaction",
+          "journal": "JACS",
+          "date": "2026-12-16",
+          "score": 88,
+          "dims": [
+            34,
+            19,
+            15,
+            5,
+            6,
+            9
+          ],
+          "notes": {
+            "一句话": "2D COF 表面积很大，但**真正能接触到电解液的钴位只有表面那一层**；用 EDTA 选择性毒化表面 Co，把\"能用多少位点\"这件事第一次量化了。",
+            "方法": "COF-366-Co 做 OER；EDTA 四钠盐选择性封堵表面可及的 Co 位点；量子化学计算辅助判断。",
+            "结果": "0.1 M KOH 中过电位 **507±13 mV @ 10 mA cm⁻²**，碱性配位稳定；EDTA 毒化后活性大幅下降 → 说明 bulk 中的 Co 位点尽管有高比表面，**对 OER 基本不可及**。",
+            "点评": "这是对 2D COF 催化一个\"常识\"的直接证伪：高比表面 ≠ 高位点利用率。对所有把 2D COF 当单原子催化载体的工作，都需要重新考虑\"位点可达性\"这一设计参数。"
+          },
+          "source": "摘要（ACS 摘要被屏蔽，OpenAlex 还原）"
+        },
+        {
+          "id": "A2",
+          "title": "Shielding anode with dense hydrogen-bond network for stable seawater electrolysis",
+          "journal": "Nat. Commun.",
+          "date": "2026-12-16",
+          "score": 86,
+          "dims": [
+            34,
+            18,
+            13,
+            5,
+            9,
+            7
+          ],
+          "notes": {
+            "一句话": "海水电解的阳极失活一直被归咎于 Cl⁻ 腐蚀催化剂；这篇给出新证据——是 Cl⁻ 通过**催化剂层缺陷**攻击下方的金属基底。用致密氢键网络把这条路堵死。",
+            "方法": "三步策略：F⁻ 促进致密羟基氧化物层在含 Fe³⁺ 环境下连续生长 → 电化学沉积 → Pt 辅助钝化缺陷；MD 模拟支持保护机制。",
+            "结果": "真实海水中 0.5 A cm⁻² 稳定 **5200 h**，氧气 FE 接近 100%。",
+            "点评": "5200 小时的实测海水电解数据非常硬；\"失活源于基底被攻击\"这个诊断若成立，会改变整个海水电解阳极的设计思路。可疑：Pt 辅助钝化的成本、以及长期后 F⁻ 的流失与否未量化。"
+          },
+          "source": "摘要"
+        },
+        {
+          "id": "A3",
+          "title": "Atom Imparity of Bimetallic Catalysts in Electrochemical Redox Reactions for Wastewater Treatment and Energy Supply",
+          "journal": "Adv. Funct. Mater.",
+          "date": "2026-12-16",
+          "score": 80,
+          "dims": [
+            33,
+            18,
+            9,
+            5,
+            8,
+            7
+          ],
+          "notes": {
+            "一句话": "在有序 CuPd 金属间化合物里故意引入**原子级不对称**，让 NO₃⁻ 还原走 N₂ 而非 NH₃——用于废水脱氮而不是产氨。",
+            "方法": "AD-CuPd；DFT 揭示不对称位点降低决速步 ONNO→NNO 的能垒，并拉长 N–O 键。",
+            "结果": "1 M NO₃⁻ 中 1.5 h 去除 99%，气体产物 N₂ 选择性 98%；真实高盐电镀废水从 19454 降到 231 mg L⁻¹（1.5 h，效率 99%、N₂ 选择性 97%）；**100 次循环**稳定；还能配成 Zn–NO₃⁻ 电池输出 23 mW cm⁻²。",
+            "点评": "从真实废水到电池的完整闭环，数据链齐全。可疑：把硝酸盐导向 N₂ 虽然环保，但对\"产氨\"路线是反向取舍，摘要没有比较两者能耗。"
+          },
+          "source": "摘要（Wiley，OpenAlex 还原）"
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "name": "光催化",
+      "desc": "",
+      "papers": [
+        {
+          "id": "B1",
+          "title": "Calcination-Engineered High-Entropy Perovskites With Ag Cocatalysts for Piezocatalytic CO2 Reduction",
+          "journal": "Angew. Chem.",
+          "date": "2026-12-15",
+          "score": 81,
+          "dims": [
+            32,
+            17,
+            14,
+            5,
+            6,
+            7
+          ],
+          "notes": {
+            "一句话": "用钙钛矿的**高熵设计 + 煅烧温度**同时调局部畸变与压电极化，再用 Ag 纳米颗粒收电荷，靠机械能驱动 CO₂ 还原。",
+            "方法": "Ag/HEP1000（1000 °C 煅烧的高熵钙钛矿）；煅烧调控局部结构畸变与压电性，Ag 沉积改善电荷分离。",
+            "结果": "CO 产率 **113.4 µmol g⁻¹ h⁻¹**，是原始高熵钙钛矿的 6.2 倍。",
+            "点评": "用\"机械能\"（超声/振动）驱动 CO₂ 还原是一条小众但特色鲜明的路线，高熵钙钛矿的压电性可作为新设计空间。可疑：数据量级离实用很远（113 µmol g⁻¹ h⁻¹），\"高熵\"带来的性能提升机理仍偏现象学。"
+          },
+          "source": "摘要（Wiley，OpenAlex 还原）"
+        },
+        {
+          "id": "B2",
+          "title": "Energy-Transfer-Driven Construction and Engineering of Photocatalytic Covalent Organic Polymers through [2 + 2] Cycloaddition",
+          "journal": "ACS Appl. Mater. Interfaces",
+          "date": "2026-12-15",
+          "score": 75,
+          "dims": [
+            32,
+            17,
+            8,
+            5,
+            6,
+            7
+          ],
+          "notes": {
+            "一句话": "用光驱动 [2+2] 环加成一步构建共价有机聚合物（COP），同时把光敏单元（PTH）**共价嵌进骨架里**，不用再后修饰。",
+            "方法": "三足构筑单元 PTH-TA 身兼\"成网单体 + 光敏位点\"；调控 PTH 的掺入比例得到不同 COP。",
+            "结果": "COP-PTH-15 活性最高，可还原脱卤（C–Br、C–Cl）并捕获碳自由基做 C–C / C–P / C–B 偶联；循环 **9 次**几乎无衰减。",
+            "点评": "\"单体即光敏位点\"的设计省去了后修饰。可疑：这是 ACS AMI 层级的工作，底物范围与量子效率数据未给。"
+          },
+          "source": "摘要（ACS 摘要被屏蔽，OpenAlex 还原）"
+        },
+        {
+          "id": "B3",
+          "title": "Synergistic lattice distortion and interfacial engineering in Bi2WO6 for photocatalytic C(sp3)–H activation",
+          "journal": "Chem. Commun.",
+          "date": "2026-12-15",
+          "score": 72,
+          "dims": [
+            31,
+            16,
+            7,
+            5,
+            6,
+            7
+          ],
+          "notes": {
+            "一句话": "用 NaCl 辅助水热合成 Bi₂WO₆/BiOCl，靠**晶格畸变 + 异质界面**协同活化甲苯的 C(sp³)–H。",
+            "方法": "NaCl 辅助水热；扭曲的 W–O 配位 + 结晶异质界面。",
+            "结果": "405 nm 光照下，纯甲苯直接转化为苯甲醛，产率 **39809 µmol g⁻¹ h⁻¹**，是未改性 Bi₂WO₆ 的 **9.53 倍**。",
+            "点评": "纯甲苯直接光氧化到苯甲醛在温和条件下不容易，产率数字可观。可疑：选择性未提（苯甲醛易过度氧化成苯甲酸），这是关键指标。"
+          },
+          "source": "摘要（RSC）"
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "name": "传统催化（热催化）",
+      "desc": "",
+      "papers": [
+        {
+          "id": "C1",
+          "title": "Holey Carbon Nitride-Supported Palladium Nanostructures: Unlocking High-Performance Catalysis for Quinoline Hydrogenation",
+          "journal": "Small",
+          "date": "2026-12-15",
+          "score": 77,
+          "dims": [
+            32,
+            17,
+            8,
+            5,
+            8,
+            7
+          ],
+          "notes": {
+            "一句话": "把 Pd 纳米颗粒均匀镶在**富边缘缺陷的多孔氮化碳**上，Pd 主要以 Pd²⁺–N 配位形式存在，氢气活化 + 喹啉选择性加氢一步到位。",
+            "方法": "PdNP@hCN；XPS + XAS 确认 Pd 物种与 N 配位；水作绿色溶剂。",
+            "结果": "喹啉→1,2,3,4-四氢喹啉 转化 >99%、选择性 >99%，**TOF 1320.8 h⁻¹**；克级放大与连续流均可；**10 次循环**无显著流失。",
+            "点评": "用\"孔洞氮化碳锚定\"稳住 Pd-N 活性位，是多相加氢里比较实用的设计。可疑：与均相/商业 Pd/C 的对照数据未在摘要中给出，TOF 1320 h⁻¹ 的基准不明。"
+          },
+          "source": "摘要（Wiley，OpenAlex 还原）"
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "name": "材料合成",
+      "desc": "",
+      "papers": [
+        {
+          "id": "D1",
+          "title": "Programming Electronic States in Conductive Metal–Organic Frameworks Through Crystallization-Enabled Proton Management",
+          "journal": "Angew. Chem.",
+          "date": "2026-12-16",
+          "score": 87,
+          "dims": [
+            34,
+            19,
+            14,
+            5,
+            7,
+            8
+          ],
+          "notes": {
+            "一句话": "导电 MOF 的电导通常靠换配体/换金属来调；这里只靠**结晶过程中的质子环境**（HNO₃ vs NaOAc）就能把电导调 **4 个数量级**。",
+            "方法": "以 Co₉HHTP₄ 为模型体系；不同质子环境改变 Co–O 组装中两条竞争性 PCET 路径的平衡，骨架结构不变。",
+            "结果": "Co₉HHTP₄–HNO₃ 单晶电导 **8.4×10⁻² S cm⁻¹**，比 NaOAc 版本（1.7×10⁻⁵）高近 4 个量级；活化能显著降低；Hall 测量显示载流子浓度大增，提供直接证据。",
+            "点评": "不换骨架、只调质子环境就能\"编程\"电子态——对 c-MOF 的合成化学是个重要提醒：合成条件本身就是功能变量。"
+          },
+          "source": "摘要（Wiley，OpenAlex 还原）"
+        },
+        {
+          "id": "D2",
+          "title": "Crystallographic Visualization of Cooperative Molecular Motion Underlying the Photomechanical Response of a Diarylethene Crystal",
+          "journal": "JACS",
+          "date": "2026-12-16",
+          "score": 85,
+          "dims": [
+            33,
+            18,
+            15,
+            5,
+            5,
+            9
+          ],
+          "notes": {
+            "一句话": "光机械晶体宏观会\"动\"，但分子层面怎么协同的不知道；用偏振光按不同**转化率**制备一系列单晶，逐个解结构。",
+            "方法": "DAE-Et 二芳基乙烯晶体；偏振选择性光照 + SCXRD 跟踪不同 photoconversion 下的结构变化与无序分析。",
+            "结果": "闭环构象有两种（CI、CII），CII 占比随转化率上升；关键的是——**未反应的开环分子也发生了构象重排**（O → O′），并与晶格角变化相关；据此解释\"诱导期\"：初期光闭环几乎不带晶格重排，后期才出现分子间耦合运动。",
+            "点评": "把光机械效应的\"诱导期\"在原子层面解释清楚，属于机理型高价值工作。"
+          },
+          "source": "摘要（ACS 摘要被屏蔽，OpenAlex 还原）"
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "name": "有机合成",
+      "desc": "",
+      "papers": [
+        {
+          "id": "E1",
+          "title": "Scalable enantioselective oxidation of aliphatic N-heterocycles via catalytic hydride abstraction",
+          "journal": "Nat. Chem.",
+          "date": "2026-12-16",
+          "score": 90,
+          "dims": [
+            35,
+            19,
+            15,
+            5,
+            8,
+            8
+          ],
+          "notes": {
+            "一句话": "不对称 C–H 氧化通常先\"非选择性取氢、再不对称转化\"；这里反过来，用**氧铵盐直接不对称夺氢**，一步生成多个手性中心。",
+            "方法": "N-保护环状胺 → 手性内酰胺；氧铵（oxoammonium）催化剂；机理研究鉴定出对映决定步与关键立体电子因素。",
+            "结果": "底物范围宽，操作简单、耐空气和水；实验室规模 **22 g**、工厂多公斤级；可直接合成药物中间体与结构类似物。",
+            "点评": "本期综合最强的一篇：机理清晰 + 放大到多公斤级 + 直接产出医药中间体。尤其值得注意的是\"直接不对称 C–H 活化\"这一路线仍很少被探索，它可能打开一批以前做不到的分子。"
+          },
+          "source": "摘要"
+        },
+        {
+          "id": "E2",
+          "title": "Beyond BINOL: A Rigid SPINOL-Based Self-Supported Microporous Catalyst with Expanded Reaction Scope and Enhanced Stereocontrol",
+          "journal": "ACS Catal.",
+          "date": "2026-12-17",
+          "score": 79,
+          "dims": [
+            32,
+            17,
+            12,
+            5,
+            5,
+            8
+          ],
+          "notes": {
+            "一句话": "自支撑手性催化剂一直用柔性 BINOL 骨架；换成**刚性 SPINOL** 把比表面从 123 提到 568 m² g⁻¹，范围与选择性一起上去。",
+            "方法": "PSCPA（SPINOL 基自支撑微孔有机催化剂）；与 BINOL 基 PBCPA 及单体 SCPA 系统对比；四类机理不同的不对称转化。",
+            "结果": "Baeyer–Villiger 氧化中给 **99% ee**，而单体和 BINOL 类似物完全无效；16 次循环、24 h 连续流仍保持性能。",
+            "点评": "\"单体骨架几何决定聚合物孔结构与催化行为\"这个结论清楚。可疑：自支撑体系的可放大性与批次重现性未报。"
+          },
+          "source": "摘要（ACS 摘要被屏蔽，OpenAlex 还原）"
+        },
+        {
+          "id": "E3",
+          "title": "Nickel-Catalyzed Selective Reductive Coupling of Acyl Chlorides with Chlorophosphines: Divergent Synthesis of Acylphosphines and Decarbonylative Phosphines",
+          "journal": "Org. Lett.",
+          "date": "2026-12-16",
+          "score": 72,
+          "dims": [
+            31,
+            16,
+            8,
+            5,
+            5,
+            7
+          ],
+          "notes": {
+            "一句话": "酰氯 + 氯膦在镍催化下走\"偶联\"还是\"脱羰偶联\"，靠**调反应参数**分叉，分别得到酰基膦或脱羰膦。",
+            "方法": "Ni 催化还原偶联；无需预先制备磷试剂；底物官能团兼容性好，可做后期修饰。",
+            "结果": "可发散得到 C(O)–P(III) 或 C–P(III) 两类产物。",
+            "点评": "\"一锅两分叉\"的合成经济性很好，磷手性化合物的构建一直是难点。局限：短通讯，产率与磷手性版本未在摘要给出。"
+          },
+          "source": "摘要（ACS 摘要被屏蔽，OpenAlex 还原）"
+        }
+      ]
+    }
+  ],
+  "trends": [
+    "**\"可达性/利用率\"被单独拎出来量化**：A1 用 EDTA 毒化证明 2D COF 的 bulk Co 位点不可及——高比表面 ≠ 高位点利用率，这对一大类 COF 催化工作是提醒。",
+    "**合成条件本身成为功能变量**：D1 证明\"结晶时的质子环境\"就能调电导 4 个量级，不必改骨架——与上周的\"界面水编程\"同源。",
+    "**机理从\"黑箱\"走向\"逐原子可视化\"**：D2 用不同转化率的单晶把光机械效应的诱导期解出来；A2 重新诊断海水电解失活的真正位置（基底而非催化剂）。"
+  ],
+  "watch": [
+    {
+      "title": "Iron-Catalyzed Multiphase Redox of NO₂ and SO₂ Boosts Synchronous Growth of Sulfate and HONO",
+      "journal": "JACS",
+      "note": ""
+    },
+    {
+      "title": "A Hybrid Chemoenzymatic Strategy for Site-Defined Synthesis of Glycopeptides",
+      "journal": "JACS",
+      "note": ""
+    },
+    {
+      "title": "Ambient Growth of Cu@Cu₂O Hierarchical Nanodendrites via Liquid Metal Mediated Interfacial Reconstruction",
+      "journal": "ACS AMI",
+      "note": ""
+    },
+    {
+      "title": "*Beyond BINOL*（已在 E2）；*Iron-Catalyzed Multiphase Redox*（见上）",
+      "journal": "",
+      "note": ""
+    },
+    {
+      "title": "Isolable Phosphine Radical Cations Supported by N-Heterocyclic Vinyl Scaffolds",
+      "journal": "Angew",
+      "note": ""
+    }
+  ],
+  "health": {
+    "rows": [
+      [
+        "源",
+        "状态"
+      ],
+      [
+        "OpenAlex ISSN 直连",
+        "正常；12-11～12-18 共 1060 篇，扣除已推后候选充足"
+      ],
+      [
+        "关键词检索端点",
+        "未使用（避开 429）"
+      ],
+      [
+        "本期结构",
+        "30 天窗口 + 去重；五栏各 1–3 篇"
+      ]
+    ],
+    "note": ""
+  }
+}

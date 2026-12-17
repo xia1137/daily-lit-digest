@@ -1,5 +1,44 @@
 [
   {
+    "date": "2026-12-18",
+    "weekday": "星期五",
+    "count": 12,
+    "average": "81.0",
+    "sections": [
+      {
+        "letter": "A",
+        "name": "电化学催化",
+        "count": 3
+      },
+      {
+        "letter": "B",
+        "name": "光催化",
+        "count": 3
+      },
+      {
+        "letter": "C",
+        "name": "传统催化（热催化）",
+        "count": 1
+      },
+      {
+        "letter": "D",
+        "name": "材料合成",
+        "count": 2
+      },
+      {
+        "letter": "E",
+        "name": "有机合成",
+        "count": 3
+      }
+    ],
+    "top": {
+      "id": "E1",
+      "title": "Scalable enantioselective oxidation of aliphatic N-heterocycles via catalytic hydride abstraction",
+      "journal": "Nat. Chem.",
+      "score": 90
+    }
+  },
+  {
     "date": "2026-12-17",
     "weekday": "星期四",
     "count": 12,
