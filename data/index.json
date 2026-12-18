@@ -1,5 +1,44 @@
 [
   {
+    "date": "2026-12-19",
+    "weekday": "星期六",
+    "count": 12,
+    "average": "78.8",
+    "sections": [
+      {
+        "letter": "A",
+        "name": "电化学催化",
+        "count": 3
+      },
+      {
+        "letter": "B",
+        "name": "光催化",
+        "count": 2
+      },
+      {
+        "letter": "C",
+        "name": "传统催化（热催化）",
+        "count": 2
+      },
+      {
+        "letter": "D",
+        "name": "材料合成",
+        "count": 2
+      },
+      {
+        "letter": "E",
+        "name": "有机合成",
+        "count": 3
+      }
+    ],
+    "top": {
+      "id": "D1",
+      "title": "Predicting the Thermodynamic Stability of Ce/Ti Nanoclusters under Synthetic Conditions",
+      "journal": "JACS",
+      "score": 87
+    }
+  },
+  {
     "date": "2026-12-18",
     "weekday": "星期五",
     "count": 12,

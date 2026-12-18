@@ -1,0 +1,365 @@
+{
+  "date": "2026-12-19",
+  "weekday": "星期六",
+  "title": "文献日报 · 2026-12-19",
+  "stats": {
+    "candidates": 1135,
+    "selected": 40,
+    "average": "78.8",
+    "best": 87
+  },
+  "sections": [
+    {
+      "letter": "A",
+      "name": "电化学催化",
+      "desc": "",
+      "papers": [
+        {
+          "id": "A1",
+          "title": "Decoupling ionic transfer kinetics via undercoordinated constraints for energy-efficient and high-quality zinc electrowinning",
+          "journal": "Nat. Commun.",
+          "date": "2026-12-17",
+          "score": 86,
+          "dims": [
+            34,
+            18,
+            13,
+            5,
+            9,
+            7
+          ],
+          "notes": {
+            "一句话": "湿法炼锌耗能高是因为析氢副反应；传统添加剂靠\"吸附\"抑制 HER，难以同时兼顾电流效率与槽压。这篇用**欠配位拓扑约束**把 Zn²⁺ 与质子传输解耦。",
+            "方法": "电解质工程：欠配位拓扑约束（UTC）保留母体溶剂化环境、只放宽 Zn²⁺ 配位约束、扰动长程氢键连通性；乙腈为模型分子。",
+            "结果": "500 A m⁻²、40 °C 下电流效率 **94.3%**，能耗 **2531.4 kWh t⁻¹**（仅为理论最小值的 1.55 倍）；在 1 g L⁻¹ F⁻ 污染下仍有效；700 A m⁻² 时 CE 提升 11.96%、能耗降 12.87%；得到抗腐蚀的 (101) 晶面沉积。",
+            "点评": "\"解耦两种离子的传输动力学\"这个思路对所有存在竞争 HER 的电沉积/电冶金都适用，而且给了工业级电流密度的数据。"
+          },
+          "source": "摘要"
+        },
+        {
+          "id": "A2",
+          "title": "In situ probing of structural evolution on iridium oxide under acidic OER conditions by resonance Raman spectroscopy",
+          "journal": "Chem. Commun.",
+          "date": "2026-12-17",
+          "score": 77,
+          "dims": [
+            32,
+            19,
+            7,
+            5,
+            6,
+            8
+          ],
+          "notes": {
+            "一句话": "用**多波长原位共振拉曼**跟踪酸性 OER 条件下 IrOₓ 的结构演化：从初期氧化、μ₂-OH 去质子化，到桥连网络被部分破坏。",
+            "方法": "多波长 in situ 共振拉曼光谱；在 OER 相关电位下观察到归属于端基 Ir=O 的谱带，对应羟基的部分耗尽。",
+            "结果": "给出了 IrOₓ 在酸性 OER 过程中的逐步结构演变序列。",
+            "点评": "对理解 PEMWE 阳极 IrO₂ 的失活机理有直接意义（\"桥氧网络什么时候坏\"）。局限：短通讯，没有与活性衰减的定量关联。"
+          },
+          "source": "摘要（RSC）"
+        },
+        {
+          "id": "A3",
+          "title": "Nitrogen-doped carbon nanotubes enable concerted regulation of Pt active sites for ammonia electro-oxidation",
+          "journal": "Chem. Commun.",
+          "date": "2026-12-17",
+          "score": 72,
+          "dims": [
+            31,
+            16,
+            7,
+            5,
+            7,
+            6
+          ],
+          "notes": {
+            "一句话": "三聚氰胺衍生氮掺杂碳纳米管同时调控 Pt 纳米颗粒的**尺寸分布**和**电子结构**，用于氨电氧化（AOR）。",
+            "方法": "不同吡啶氮含量的 N-CNT 载体；DFT 指出氮构型依赖的吸附趋势。",
+            "结果": "Pt/N-CNT3 的 AOR 质量活性 **47.2 A g_Pt⁻¹**；DA-AEMFC 中功率密度 **171.1 mW cm⁻²**。",
+            "点评": "氮掺杂碳载体的\"构型-性能\"关系有数据支撑。可疑：氨电氧化的稳定性/抗中毒（Pt 对 N 物种的毒化）未见数据，这是 AOR 的老问题。"
+          },
+          "source": "摘要（RSC）"
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "name": "光催化",
+      "desc": "",
+      "papers": [
+        {
+          "id": "B1",
+          "title": "Solar Fertilizer Production via Photocatalysis: A Leapfrog Strategy for Decentralized and Resource Efficient Nitrogen Fixation",
+          "journal": "Adv. Funct. Mater.",
+          "date": "2026-12-17",
+          "score": 79,
+          "dims": [
+            32,
+            16,
+            9,
+            5,
+            8,
+            9
+          ],
+          "notes": {
+            "一句话": "综述：把光催化固氮从\"产氨\"推到\"直接产**太阳肥料**\"——氨、尿素、硝酸盐、硫酸铵等就地、分散地生产。",
+            "方法": "系统梳理光催化固氮到各类氮肥的机理、催化剂、反应器设计（含中试尺度）与关键操作参数。",
+            "结果": "对比传统 Haber-Bosch + 集中式肥料厂的运输与排放问题，给出分散式路线的资源效率论证。",
+            "点评": "视角很实用：与其卷产氨速率，不如盯\"植物能吸收的氮形态\"。适合做光催化固氮的人作为方向校准的阅读。"
+          },
+          "source": "摘要（Wiley，OpenAlex 还原）"
+        },
+        {
+          "id": "B2",
+          "title": "Pd-rich Pd/PdO deposited TiO2 nanosheets for enhanced visible-light-driven photocatalytic nitrogen fixation",
+          "journal": "Chem. Commun.",
+          "date": "2026-12-17",
+          "score": 71,
+          "dims": [
+            31,
+            16,
+            7,
+            5,
+            6,
+            6
+          ],
+          "notes": {
+            "一句话": "Pd-rich Pd/PdO 纳米颗粒沉积在 TiO₂ 纳米片上，可见光下把 N₂ 还原成 NH₃。",
+            "方法": "Pd-TiO₂ NS（Pd-rich Pd/PdO）；对比纯 TiO₂ 与 P25。",
+            "结果": "NH₃ 生成速率 **81.2 µmol g⁻¹ h⁻¹**，分别是 TiO₂ 与 P25 的 6 倍与 8 倍；420 nm 下表观量子产率 **0.20%**，优于此前报道。",
+            "点评": "数字在光催化固氮里属于中等偏上，AQY 0.20% 有一定竞争力。可疑：是否加牺牲剂/空穴牺牲剂未在摘要明确，且没有循环稳定性数据。"
+          },
+          "source": "摘要（RSC）"
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "name": "传统催化（热催化）",
+      "desc": "",
+      "papers": [
+        {
+          "id": "C1",
+          "title": "Discovery and Engineering of a Waxworm Gut Bacterium-Derived Cutinase for Thermoset Polyester-Based Polyurethane Foam Depolymerization",
+          "journal": "ACS Catal.",
+          "date": "2026-12-17",
+          "score": 85,
+          "dims": [
+            33,
+            19,
+            12,
+            5,
+            8,
+            8
+          ],
+          "notes": {
+            "一句话": "热固性聚氨酯泡沫（PUF）不能熔融回收；从吃塑料的蜡螟肠道菌里找到一种**角质酶 BsCut**，用计算指导迭代改造把它从 54 °C 的 Tm 提升到 80 °C，才撑得住长期解聚。",
+            "方法": "柠檬酸盐诱导分泌组筛选 → BsCut（与已知酯酶 LipB 序列一致但具未被认识的角质酶活性）；11 轮替换突变得 BsCutM11（Tm 54.3 → 80.1 °C；55 °C 下半衰期 0.75 → 28.9 h）；Pichia 分泌表达达 1.32 g L⁻¹。",
+            "结果": "48 h 对 PUF 的转化率高于野生型及多种天然聚酯酶；144 h 累计转化率（补加酶）：55 °C 下 **76.4%**、45 °C 下约 60%，优于 LCCICCG 基准的 49.2%；未纯化的无细胞发酵液上清在 25 g L⁻¹ 载荷下 144 h 达 61.1%。",
+            "点评": "本期工艺完整度最高的一篇：从菌种发现 → 酶工程 → 表达放大 → 实际泡沫解聚，一条链走完。对塑料酶解回收是里程碑级的工作。"
+          },
+          "source": "摘要（ACS 摘要被屏蔽，OpenAlex 还原）"
+        },
+        {
+          "id": "C2",
+          "title": "Fast microwave catalytic synthesis of bis-hydroxyethyl terephthalate from plastic waste utilizing ultrathin 2D nanosheets",
+          "journal": "Chem. Commun.",
+          "date": "2026-12-17",
+          "score": 76,
+          "dims": [
+            32,
+            17,
+            7,
+            5,
+            8,
+            7
+          ],
+          "notes": {
+            "一句话": "把 PET 废物微波催化醇解成 BHET：超薄 MnO₂ 纳米片在**2 分钟**内几乎 100% 转化 1 g PET。",
+            "方法": "超薄 MnO₂ 纳米片；微波加热 + 乙二醇醇解；用真实废弃饮料瓶验证。",
+            "结果": "2 min 内 PET 转化近 **100%**、BHET 收率约 **82%**；真实瓶子同样可达；作者推测热电子迁移 + 瞬态 Mn³⁺ 自旋态调控影响表面 Mn 电子环境。",
+            "点评": "速度惊人（2 分钟），对 PET 化学回收有直接吸引力。可疑：机理是\"tentatively propose\"，且微波放大（穿透深度）是工程上的老问题。"
+          },
+          "source": "摘要（RSC）"
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "name": "材料合成",
+      "desc": "",
+      "papers": [
+        {
+          "id": "D1",
+          "title": "Predicting the Thermodynamic Stability of Ce/Ti Nanoclusters under Synthetic Conditions",
+          "journal": "JACS",
+          "date": "2026-12-17",
+          "score": 87,
+          "dims": [
+            34,
+            19,
+            15,
+            5,
+            5,
+            9
+          ],
+          "notes": {
+            "一句话": "合成中到底得到哪个 Ce/Ti 氧簇，靠试；这篇用**显式溶剂采样 + 机器学习势 + meta-GGA 杂化 DFT** 算出自由能，直接预测。",
+            "方法": "两个六核 Ce/Ti 簇：温和条件生成黄色的 Ce^IV₄Ti₂，更高温/更长时间/更浓 Ti 下生成红色的 Ce^III₂Ti₄；模拟退火找到比\"弛豫晶体结构\"低约 0.7 eV 的构型。",
+            "结果": "Ce^III₂Ti₄ 比 Ce^IV₄Ti₂ 稳定约 **5.01 eV**，这一差值拆成两部分：Ce^III 氧化态稳定化 4.36 eV + 富 Ti 组分的额外 0.65 eV 稳定化；二者最终都转成同一个双金属 MOF（NU-3001）——说明 Ce^III₂Ti₄ 是热力学产物，而它的\"相纯\"合成受动力学限制。",
+            "点评": "把\"合成条件 → 产物热力学\"做成可计算预测，对稀土-钛氧簇这类合成变量多的体系很有价值。可疑：只有两个簇的体系，方法能否推广到更大的簇要看后续。"
+          },
+          "source": "摘要（ACS 摘要被屏蔽，OpenAlex 还原）"
+        },
+        {
+          "id": "D2",
+          "title": "Killing Two Birds with One Stone: Supramolecular Assembly Synergistically Enhances 1O2 Generation and NIR-II Luminescence in Yb3+ Complexes",
+          "journal": "JACS",
+          "date": "2026-12-17",
+          "score": 85,
+          "dims": [
+            32,
+            18,
+            15,
+            5,
+            7,
+            8
+          ],
+          "notes": {
+            "一句话": "光疗里单线态氧生成与 NIR-II 发光共用同一个三线态激子，天然竞争；用**超分子自组装**在同一个分子里实现\"两个都要\"。",
+            "方法": "Yb(Lx)₃Phen-R 三元配合物：Lx 主敏化产 ¹O₂，Phen-R 共配体敏化其 NIR-II 发光；水溶液中自发自组装成 J-聚集体纳米颗粒。",
+            "结果": "刚性的受限微环境带来\"分子锁\"效应，抑制非辐射振动弛豫、显著延长三线态寿命 → ¹O₂ 生成与 NIR-II 发光同时增强，用于光动力治疗与实时成像。",
+            "点评": "把\"三线态激子竞争\"这个矛盾用超分子组装而不是静态配体设计来解，思路有启发性。可疑：体内数据与长期毒性摘要未涉及。"
+          },
+          "source": "摘要（ACS 摘要被屏蔽，OpenAlex 还原）"
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "name": "有机合成",
+      "desc": "",
+      "papers": [
+        {
+          "id": "E1",
+          "title": "N-Nucleophile-Controlled α/β-Selective N-Glycosylation of Glycals via Photoredox/Cobalt Dual Catalysis",
+          "journal": "ACS Catal.",
+          "date": "2026-12-17",
+          "score": 82,
+          "dims": [
+            33,
+            18,
+            12,
+            5,
+            6,
+            8
+          ],
+          "notes": {
+            "一句话": "2-脱氧-N-糖苷对酸敏感、易水解，而且 α/β 立构难控；这篇用光氧化还原/钴双催化，**按亲核试剂类型分叉**：芳胺型走 Co–N，酰胺型走 Co(IV) 亲电取代。",
+            "方法": "光氧化还原/钴催化甘氨酸烯（glycals）的氢胺化；机理研究揭示亲核试剂依赖的分叉点（RLT vs SN2-like 途径）。",
+            "结果": "温和条件下从相同原料立体发散地得到 α- 或 β-2-脱氧-N-糖苷；底物范围广。",
+            "点评": "同一催化体系靠\"换亲核试剂\"来切换 α/β，是立体发散糖化学里少见的方式，对糖类药物合成有用。"
+          },
+          "source": "摘要（ACS 摘要被屏蔽，OpenAlex 还原）"
+        },
+        {
+          "id": "E2",
+          "title": "α,β-Dibromohydrocinnamic Acid as a General Brominating Reagent",
+          "journal": "Org. Lett.",
+          "date": "2026-12-17",
+          "score": 74,
+          "dims": [
+            31,
+            17,
+            8,
+            5,
+            6,
+            7
+          ],
+          "notes": {
+            "一句话": "DBCA（α,β-二溴氢化肉桂酸）：**市售、便宜、室温稳定**的溴化试剂，DMF 中 80 °C 热活化即释放 Br₂，副产肉桂酸。",
+            "方法": "无需催化剂、光照、添加剂，也不用隔绝空气；一套条件覆盖 40 个例子：酮的 α-溴化、芳烃/杂芳烃的 C–H 溴化、烯烃/炔烃/联烯的 1,2-二溴化，以及脱羧溴化、溴内酯化、semipinacol 重排、环氧化物开环、张力释放双官能化等。",
+            "结果": "40 例；机理研究支持 DBCA 先限速电离、再慢速释放 Br₂。",
+            "点评": "\"便宜稳定的固体 Br₂ 等价物\"在合成里永远有需求；这套条件一站到底（不用除氧）是实用加分项。可疑：DBCA 本身毒性/腐蚀性数据未提（释放 Br₂ 的试剂都差不多）。"
+          },
+          "source": "摘要（ACS 摘要被屏蔽，OpenAlex 还原）"
+        },
+        {
+          "id": "E3",
+          "title": "Strain-release cyclization of bicyclo[1.1.0]butanes with N-halosuccinimides: synthesis of halo-spirocyclobutyl oxindoles and one-pot dehalogenative deuteration",
+          "journal": "Chem. Commun.",
+          "date": "2026-12-17",
+          "score": 71,
+          "dims": [
+            31,
+            16,
+            7,
+            5,
+            5,
+            7
+          ],
+          "notes": {
+            "一句话": "BCB 的张力释放与 N-卤代丁二酰亚胺反应，得到带卤素的螺环丁基氧化吲哚；\"一锅\"再把卤素换成氘。",
+            "方法": "张力释放环化；N-卤代丁二酰亚胺作卤源；一锅脱卤氘代。",
+            "结果": "非对映选择性优异；可用于药物样分子的后期官能化与氘代类似物合成。",
+            "点评": "把\"张力释放\"和\"氘代\"两个热门工具接到一起，实用。局限：短通讯，底物范围较简略。"
+          },
+          "source": "摘要（RSC）"
+        }
+      ]
+    }
+  ],
+  "trends": [
+    "**\"解耦\"仍是主旋律**：A1 把 Zn²⁺ 与质子传输拆开、D2 用超分子组装解耦激子竞争、E1 靠亲核试剂切换立体化学——都在把耦合的矛盾拆成可独立调节的两件事。",
+    "**塑料升级/降解两条路线同时推进**：C1 的工程化酶（Tm 提 26 °C）与 C2 的微波催化（2 分钟）分别代表生物法与化学法的最新速度。",
+    "**合成条件被纳入\"热力学预测\"**：D1 把溶剂、温度、浓度都放进自由能计算，直接预测\"合成会得到哪个簇\"——计算化学从\"解释\"走向\"指导合成条件\"。"
+  ],
+  "watch": [
+    {
+      "title": "Beyond Debye–Hückel: Quantifying Electrolyte Energetics in Concentrated Regimes",
+      "journal": "JACS",
+      "note": ""
+    },
+    {
+      "title": "Photoredox-catalyzed ¹⁸F/¹⁹F-arene deoxyfluorination via traceless nucleofuges",
+      "journal": "Nat. Commun.",
+      "note": ""
+    },
+    {
+      "title": "Standalone photoactive chiral copper complexes for light-driven asymmetric organic transformations",
+      "journal": "Chem. Commun.",
+      "note": ""
+    },
+    {
+      "title": "In situ manganese deposition-mediated interfacial reconstruction promotes electrochemical chlorine oxidation",
+      "journal": "Nat. Commun.",
+      "note": ""
+    },
+    {
+      "title": "Planar hexacoordinate lithium",
+      "journal": "Chem. Commun.",
+      "note": ""
+    }
+  ],
+  "health": {
+    "rows": [
+      [
+        "源",
+        "状态"
+      ],
+      [
+        "OpenAlex ISSN 直连",
+        "正常；12-12～12-19 共 1135 篇，扣除已推后候选充足"
+      ],
+      [
+        "关键词检索端点",
+        "未使用（避开 429）"
+      ],
+      [
+        "本期结构",
+        "30 天窗口 + 去重；五栏 2–3 篇"
+      ]
+    ],
+    "note": ""
+  }
+}
