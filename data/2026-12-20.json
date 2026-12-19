@@ -1,0 +1,321 @@
+{
+  "date": "2026-12-20",
+  "weekday": "星期日",
+  "title": "文献日报 · 2026-12-20",
+  "stats": {
+    "candidates": 1324,
+    "selected": 40,
+    "average": "82.2",
+    "best": 88
+  },
+  "sections": [
+    {
+      "letter": "A",
+      "name": "电化学催化",
+      "desc": "",
+      "papers": [
+        {
+          "id": "A1",
+          "title": "Metastable Hexagonal Ir Based Porous Transport Electrode for Durable and Efficient Oxygen Evolution Reaction in Acidic Media",
+          "journal": "Adv. Energy Mater.",
+          "date": "2026-12-18",
+          "score": 88,
+          "dims": [
+            34,
+            19,
+            13,
+            5,
+            9,
+            8
+          ],
+          "notes": {
+            "一句话": "把**亚稳六方相 Ir** 稳定下来并直接做成多孔传输电极（PTE）——靠多价态 Re 掺杂，既保相又调活性。",
+            "方法": "一维纳米结构、自支撑的 Ir 基多孔传输电极，六方 Ir 相由动态 Re 掺杂稳定；第一性原理 + 原位分析显示 Re 促使表面重构出 IrO₂ 的双路径机理。",
+            "结果": "过电位仅 **210 mV @ 10 mA cm⁻²**；单电池 1.8 V 下 **3.13 A cm⁻²**、衰减 **5 µV h⁻¹**；1.8 V 下 2 A cm⁻²；还用大面积有机光伏驱动产氢做了演示。",
+            "点评": "把\"亚稳相\"用在**电极结构件**层面而不是仅催化剂粉末，且实测衰减 5 µV/h —— 这是近几期最硬的 PEMWE 数据之一。可疑：Re 本身是稀贵金属，\"亚稳六方 Ir + Re\"的成本与长期稳定性需要更长的验证。"
+          },
+          "source": "摘要（Wiley，OpenAlex 还原）"
+        },
+        {
+          "id": "A2",
+          "title": "Spatially Coupled Dual-Site MoS2 Cathodes for Ampere-Level Alkaline Water Electrolysis via Curved Pickering Interfacial Self-Assembly",
+          "journal": "Adv. Energy Mater.",
+          "date": "2026-12-18",
+          "score": 85,
+          "dims": [
+            33,
+            18,
+            13,
+            5,
+            9,
+            7
+          ],
+          "notes": {
+            "一句话": "MoS₂ 的基面析氢慢、边缘位又只占一小部分；用**弯曲的 Pickering 乳液界面自组装**把壳聚糖修饰的 MoS₂ 片弯成皱褶结构，让 Ni 沉积在基面、S 边保留 H* 位，两种位点在空间上相邻。",
+            "方法": "壳聚糖功能化 MoS₂（CS-MS）在弯曲油水界面自组装；随后 Ni 沉积活化基面；多孔 Ni 基底一体化。",
+            "结果": "10 mA cm⁻² 过电位 **19.3 mV**（1 M KOH）；AEM 电解槽 1 A cm⁻² 下 2.0 V，**稳定运行 1500 h**。",
+            "点评": "\"几何约束促成短程 Ni–S 位点耦合\"是设计亮点，1500 h 的 AEM 稳定性数据也很硬。可疑：MoS₂ 在强碱长期运行中被氧化为钼酸盐的风险未见讨论。"
+          },
+          "source": "摘要（Wiley，OpenAlex 还原）"
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "name": "光催化",
+      "desc": "",
+      "papers": [
+        {
+          "id": "B1",
+          "title": "Femtosecond Laser-Enabled Defect-Anchored Pt Single-Atom/Cluster Ensembles for Enhanced Photocatalysis",
+          "journal": "ACS Catal.",
+          "date": "2026-12-18",
+          "score": 84,
+          "dims": [
+            34,
+            19,
+            12,
+            5,
+            6,
+            8
+          ],
+          "notes": {
+            "一句话": "单原子/团簇共存体系难做，因为残余配体会让单原子失稳；用**飞秒激光**同时造 Ti 空位、去配体，一步把 Pt 单原子+团簇锚在 TiO₂ 上。",
+            "方法": "fs 激光辐照在一步内产生钛空位并脱除配体中的氯；得到氯自由、强稳定的 Pt 单原子/团簇集合体；优化后用于光催化产氢。",
+            "结果": "365 nm 下表观量子效率 **89.9%**；远超单原子或含颗粒的对照；策略可扩展到 Au/TiO₂、Pt/CeO₂。",
+            "点评": "89.9% 的 AQE 非常高（需注意测试条件与牺牲剂），但\"激光去配体+造缺陷\"这个一石二鸟的工艺本身可迁移。可疑：激光大面积均匀性与可放大性未讨论。"
+          },
+          "source": "摘要（ACS 摘要被屏蔽，OpenAlex 还原）"
+        },
+        {
+          "id": "B2",
+          "title": "Overcoming Ni-Based Selectivity Limitations: Spatially Separated Redox Sites on a Heterojunction for Photocatalytic C−C Coupling of Alcohols",
+          "journal": "ACS Catal.",
+          "date": "2026-12-18",
+          "score": 80,
+          "dims": [
+            32,
+            17,
+            12,
+            5,
+            7,
+            7
+          ],
+          "notes": {
+            "一句话": "Ni 基光催化剂做醇的 C–C 偶联时通常只到羰基化合物；用**异质结上空间分离的氧化/还原位**让 Ni 只负责偶联。",
+            "方法": "Ni-Cd₀.₆Zn₀.₄S-ZnIn₂S₄ 三元异质结；Ni 助催化剂位点选择性沉积在还原位，氧化位则在另一侧。",
+            "结果": "目标产物氢化安息香（HBN）产率 **40.0 mmol g⁻¹ h⁻¹**、选择性 **98%**；比原始 CZS 高 8 倍（Ni-CZS 仅 72% 选择性）。",
+            "点评": "\"空间分离氧化还原位\"这个策略在光催化里越来越流行（与 12-10/12-16 的 B 栏同源），这里又解决了一个选择性顽疾。"
+          },
+          "source": "摘要（ACS 摘要被屏蔽，OpenAlex 还原）"
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "name": "传统催化（热催化）",
+      "desc": "",
+      "papers": [
+        {
+          "id": "C1",
+          "title": "Confined Ni-Al nanodomains from medium-entropy oxides enable solar-driven methane dry reforming",
+          "journal": "Sci. Adv.",
+          "date": "2026-12-18",
+          "score": 88,
+          "dims": [
+            34,
+            19,
+            13,
+            5,
+            9,
+            8
+          ],
+          "notes": {
+            "一句话": "甲烷干重整（DRM）要在高温下才跑得动、催化剂还容易积碳；用**中熵氧化物**在反应条件下\"自己光热重构\"出被限域的 Ni–Al 纳米域。",
+            "方法": "Ni-Ce-Zr-Al 中熵氧化物；在 DRM 条件下光热重构生成 Ni-Al/oxide 架构；Ni 位点负活化 CH₄ 与 CO₂，氧化物界面负责氧介导的除碳。",
+            "结果": "聚光模拟太阳光下、**无需外部加热**：H₂ 107.3、CO 141.1 mmol g⁻¹ h⁻¹；稳定 **160 h**；户外阳光实测连续产合成气。",
+            "点评": "\"反应驱动的熵工程重构\"是本期机理上最新颖的一条，用太阳能直接驱动 DRM 也有实际意义。可疑：聚光条件（光强）与放大后的光热管理没展开。"
+          },
+          "source": "摘要"
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "name": "材料合成",
+      "desc": "",
+      "papers": [
+        {
+          "id": "D1",
+          "title": "Tuning Mechanical Properties of Covalent Organic Frameworks via Single-Crystal to Single-Crystal Bond Editing",
+          "journal": "JACS",
+          "date": "2026-12-18",
+          "score": 87,
+          "dims": [
+            34,
+            19,
+            15,
+            5,
+            5,
+            9
+          ],
+          "notes": {
+            "一句话": "想单独研究\"连接键化学\"对 COF 力学性能的贡献，但换键往往也换拓扑/结晶度；用配位模板长出**大单晶**（>100 µm），再做单晶→单晶的键编辑。",
+            "方法": "金属-共价有机框架（MCOF）单晶；亚胺→胺、酰胺转化保持晶格骨架；单晶原子力显微镜纳米压痕 + DFT 弹性张量计算。",
+            "结果": "杨氏模量：胺 2.24 GPa < 亚胺 2.97 GPa < 酰胺 4.32 GPa；选择性脱除配位支柱得到保留有序性的 COF 纳米片，绝对刚度下降。",
+            "点评": "把\"结构-键-力学\"关系在原子级可辨的条件下解耦出来，对柔性多孔材料的力学设计有指导。也是首次用 SCSC 编辑在 COF 上做到这种精度。"
+          },
+          "source": "摘要（ACS 摘要被屏蔽，OpenAlex 还原）"
+        },
+        {
+          "id": "D2",
+          "title": "Monothio Substitution Crystallizes an Atactic PLA Analogue",
+          "journal": "JACS",
+          "date": "2026-12-18",
+          "score": 85,
+          "dims": [
+            33,
+            17,
+            15,
+            5,
+            7,
+            8
+          ],
+          "notes": {
+            "一句话": "聚乳酸要结晶就得立构规整（要昂贵的手性单体）；这篇把酯键的一个 O 换成 S，得到**无规立构也能结晶**的 PLA 类似物。",
+            "方法": "单硫代丙交酯的开环聚合（有机催化）得到 PMTLA，主链为交替的酯-硫酯；红外、单晶、DFT 支持\"相互作用辅助堆积\"模型。",
+            "结果": "PMTLA 出现明确的熔融转变和结晶衍射峰（无规立构的 PLA/PTLA 没有）；兼具强度-延展性平衡；可解聚回收单体并再聚合（闭环化学回收）。",
+            "点评": "用\"主链原子替换\"代替\"立构控制\"来诱导结晶，思路非常经济——直接绕开昂贵的立构规整单体。对可降解聚酯的闭环回收有实用价值。"
+          },
+          "source": "摘要（ACS 摘要被屏蔽，OpenAlex 还原）"
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "name": "有机合成",
+      "desc": "",
+      "papers": [
+        {
+          "id": "E1",
+          "title": "Photocatalyzed tail-to-tail olefin cross-coupling",
+          "journal": "Nat. Commun.",
+          "date": "2026-12-18",
+          "score": 81,
+          "dims": [
+            32,
+            18,
+            13,
+            5,
+            6,
+            7
+          ],
+          "notes": {
+            "一句话": "烯烃交叉偶联通常只能头-尾（反马氏）偶联；这篇用**原位 Brown 硼氢化**把末端烯烃变成线性烷基硼烷，再在光氧化还原下做 Giese 型加成，实现\"尾-尾\"偶联。",
+            "方法": "原位硼氢化 + 光催化 Giese 加成，无需分离中间体；配位溶剂中光氧化还原条件下烷基硼烷可作自由基前体。",
+            "结果": "方法操作简单、底物适用范围广，可快速构建 C(sp³) 富集分子。",
+            "点评": "\"尾-尾\"区域选择性一直是自由基烯烃偶联的难点，这条\"先硼氢化再光催化\"的模块化路线很巧妙。局限性：是否兼容内烯、以及是否需要化学计量的硼试剂未在摘要中说明。"
+          },
+          "source": "摘要"
+        },
+        {
+          "id": "E2",
+          "title": "Bifunctional Organocatalysis Enables Atroposelective Hydrothiolation of Alkynes",
+          "journal": "Org. Lett.",
+          "date": "2026-12-18",
+          "score": 74,
+          "dims": [
+            32,
+            17,
+            8,
+            5,
+            5,
+            7
+          ],
+          "notes": {
+            "一句话": "硫醇会让金属催化剂失活，所以不对称炔烃氢硫加成很难；改用**双功能有机催化**做阻转选择性氢硫加成。",
+            "方法": "双功能有机催化；DFT 解释机理与立体选择性的来源。",
+            "结果": "产率最高 **99%**、**99:1 er**；区域与 E-立体选择性都很好；5 mol% 催化剂下可克级放大。",
+            "点评": "用有机催化绕开\"硫醇毒化金属\"的老问题，且直接得到轴手性乙烯基硫醚——这类结构原先少有人做。"
+          },
+          "source": "摘要（ACS 摘要被屏蔽，OpenAlex 还原）"
+        },
+        {
+          "id": "E3",
+          "title": "Single-Electron Redox Rh2(II)-Catalyzed Oxyazidation of Diazo Compounds via Carbene-Derived Radical C−N Coupling",
+          "journal": "Org. Lett.",
+          "date": "2026-12-18",
+          "score": 70,
+          "dims": [
+            30,
+            16,
+            8,
+            5,
+            4,
+            7
+          ],
+          "notes": {
+            "一句话": "Rh₂(II) 单电子氧化还原催化，让重氮化合物的卡宾经**自由基 C–N 偶联**与 Zhdankin 试剂一步完成氧叠氮化。",
+            "方法": "Rh₂(II,III)–N₃ 中间体桥接金属卡宾自由基；实验 + DFT 给出完整机理：氧化 → 脱 N₂ → 氧鎓叶立德 → C–N 偶联。",
+            "结果": "合成 C2-季碳的叠氮苯并呋喃-3-酮与 3(2H)-呋喃酮，产率良好到高。",
+            "点评": "把 Rh(II) 卡宾化学从\"亲电\"拓展到\"自由基\"通道，且机理链条完整。属于方法学增量，应用面相对专。"
+          },
+          "source": "摘要（ACS 摘要被屏蔽，OpenAlex 还原）"
+        }
+      ]
+    }
+  ],
+  "trends": [
+    "**\"空间位点分工\"进入制度性主流**：A2 靠弯曲界面把 Ni 位与 S 边挨在一起、B2 把氧化/还原位分到异质结两侧——这两周已有 4 篇同一范式。",
+    "**用\"相/键的编辑\"替代\"组成筛选\"**：A1 的亚稳六方 Ir 靠 Re 稳相、D2 的酯→硫酯改键让无规立构结晶——都在分子/晶格层面换一个\"开关\"。",
+    "**反应条件被当作设计要素**：C1 的中熵氧化物\"在反应中原位重构\"出活性构型，说明合成与催化可以在同一过程中完成。"
+  ],
+  "watch": [
+    {
+      "title": "How single-atom catalysis took shape",
+      "journal": "Nat. Catal.",
+      "note": "回顾性评论，摘要未公开"
+    },
+    {
+      "title": "The fate of the (single) atom",
+      "journal": "Nat. Catal.",
+      "note": "同上"
+    },
+    {
+      "title": "A short history of operando catalysis",
+      "journal": "Nat. Catal.",
+      "note": ""
+    },
+    {
+      "title": "Bifunctional Organocatalysis Enables Atroposelective Hydrothiolation of Alkynes",
+      "journal": "已在 E；",
+      "note": ""
+    },
+    {
+      "title": "Room-temperature in situ phase transformation enables inorganic tin-based perovskite nanocrystals",
+      "journal": "Nat. Commun.",
+      "note": ""
+    }
+  ],
+  "health": {
+    "rows": [
+      [
+        "源",
+        "状态"
+      ],
+      [
+        "OpenAlex ISSN 直连",
+        "正常；12-13～12-20 共 1324 篇，扣除已推后候选充足"
+      ],
+      [
+        "关键词检索端点",
+        "未使用（避开 429）"
+      ],
+      [
+        "本期结构",
+        "30 天窗口 + 去重；五栏 1–3 篇"
+      ]
+    ],
+    "note": ""
+  }
+}

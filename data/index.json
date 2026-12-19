@@ -1,5 +1,44 @@
 [
   {
+    "date": "2026-12-20",
+    "weekday": "星期日",
+    "count": 10,
+    "average": "82.2",
+    "sections": [
+      {
+        "letter": "A",
+        "name": "电化学催化",
+        "count": 2
+      },
+      {
+        "letter": "B",
+        "name": "光催化",
+        "count": 2
+      },
+      {
+        "letter": "C",
+        "name": "传统催化（热催化）",
+        "count": 1
+      },
+      {
+        "letter": "D",
+        "name": "材料合成",
+        "count": 2
+      },
+      {
+        "letter": "E",
+        "name": "有机合成",
+        "count": 3
+      }
+    ],
+    "top": {
+      "id": "A1",
+      "title": "Metastable Hexagonal Ir Based Porous Transport Electrode for Durable and Efficient Oxygen Evolution Reaction in Acidic Media",
+      "journal": "Adv. Energy Mater.",
+      "score": 88
+    }
+  },
+  {
     "date": "2026-12-19",
     "weekday": "星期六",
     "count": 12,
