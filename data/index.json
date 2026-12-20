@@ -1,5 +1,44 @@
 [
   {
+    "date": "2026-12-21",
+    "weekday": "星期一",
+    "count": 12,
+    "average": "84.3",
+    "sections": [
+      {
+        "letter": "A",
+        "name": "电化学催化",
+        "count": 3
+      },
+      {
+        "letter": "B",
+        "name": "光催化",
+        "count": 2
+      },
+      {
+        "letter": "C",
+        "name": "传统催化（热催化）",
+        "count": 2
+      },
+      {
+        "letter": "D",
+        "name": "材料合成",
+        "count": 2
+      },
+      {
+        "letter": "E",
+        "name": "有机合成",
+        "count": 3
+      }
+    ],
+    "top": {
+      "id": "D1",
+      "title": "Nanoconfinement Redefines Oxygen Solvation in Water",
+      "journal": "JACS",
+      "score": 91
+    }
+  },
+  {
     "date": "2026-12-20",
     "weekday": "星期日",
     "count": 10,
