@@ -1,0 +1,365 @@
+{
+  "date": "2026-12-22",
+  "weekday": "星期二",
+  "title": "文献日报 · 2026-12-22",
+  "stats": {
+    "candidates": 1259,
+    "selected": 40,
+    "average": "79.8",
+    "best": 88
+  },
+  "sections": [
+    {
+      "letter": "A",
+      "name": "电化学催化",
+      "desc": "",
+      "papers": [
+        {
+          "id": "A1",
+          "title": "Lewis acidity engineering on catalyst surfaces promotes electrochemical hydrogenation of α-H-free aromatic aldehydes",
+          "journal": "Nat. Commun.",
+          "date": "2026-12-20",
+          "score": 88,
+          "dims": [
+            34,
+            19,
+            13,
+            5,
+            9,
+            8
+          ],
+          "notes": {
+            "一句话": "α-H-free 的芳香醛电加氢总走 C–C 偶联而不是加氢成醇；这篇指出**表面 Lewis 酸度**是关键，用\"电驱动原子嵌入\"把 Mo 嵌进 Cu 调酸性。",
+            "方法": "Mo-doped Cu；系统比较 7 种催化剂的 Lewis 酸度、d 带中心、ΔG(H*)，找\"适度 H* 覆盖\"的窗口。",
+            "结果": "糠醛→糠醇选择性从 **32% 提升到 96%**（−150 mA cm⁻²）；100 cm² 电解槽、总电流 20 A 下稳定 **1000 h**；放大到 500 cm²。",
+            "点评": "\"酸度作为独立设计旋钮\"在电加氢里少见，1000 h / 20 A 的放大数据也很实。这对生物质醛类增值有直接意义。"
+          },
+          "source": "摘要"
+        },
+        {
+          "id": "A2",
+          "title": "Dynamic Evolution of the Surface Chemical State of the Rh/Cu(111) Single-Atom Alloy under Ambient Pressure of CO",
+          "journal": "ACS Appl. Mater. Interfaces",
+          "date": "2026-12-20",
+          "score": 76,
+          "dims": [
+            33,
+            18,
+            8,
+            5,
+            5,
+            7
+          ],
+          "notes": {
+            "一句话": "单原子合金在反应气氛下会\"变脸\"：常压 CO 下，Rh/Cu(111) 的表面组成取决于**表面形貌**——缺陷/台阶处形成稳定二/三羰基并驱动 Rh 近完全偏析到表面。",
+            "方法": "原位常压 XPS（AP-XPS）+ DFT；对比富缺陷的台阶表面与平整的台面主导表面。",
+            "结果": "富缺陷表面上形成二/三羰基 Rh 物种 → 次表层 Rh 原子近完全偏析到表面；平整表面只有部分偏析。",
+            "点评": "提醒单原子合金的\"单原子\"身份在反应条件下可能不成立，是原位表征价值的典型案例。"
+          },
+          "source": "摘要（ACS 摘要被屏蔽，OpenAlex 还原）"
+        },
+        {
+          "id": "A3",
+          "title": "Unveiling the Unique Chain Effect of Special Ni3Fe Sites in Boosting Alkaline Hydrogen Evolution With Dual Hydrogen Spillover Pathways",
+          "journal": "Small",
+          "date": "2026-12-20",
+          "score": 75,
+          "dims": [
+            31,
+            17,
+            8,
+            5,
+            7,
+            7
+          ],
+          "notes": {
+            "一句话": "在 Ni₃Fe 合金上用 Cr/Co 分别取代，得到\"双位点\"核壳结构，让 H 沿两条平行路径（Ni→C、Mo→C）溢流。",
+            "方法": "Cr-Ni₃Fe/NC/Mo-MoOₓ 核壳；Cr、Co 取代掺杂分别调 Ni₃Fe 的几何与电子结构。",
+            "结果": "10 mA cm⁻² 过电位 **72 mV**（42 mV 气体扩散电极）；无贵金属 AEMWE 在 1 A cm⁻² 下 **1.86 V**、稳定 100 h。",
+            "点评": "贵金属-free 碱性 HER 的常规强稿。可疑：100 h 稳定性对 AEMWE 偏短。"
+          },
+          "source": "摘要（Wiley，OpenAlex 还原）"
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "name": "光催化",
+      "desc": "",
+      "papers": [
+        {
+          "id": "B1",
+          "title": "Rewiring a DPOR Scaffold With a Surface Nitrogenase Cofactor Site for Photochemical Dinitrogen Reduction",
+          "journal": "Angew. Chem.",
+          "date": "2026-12-20",
+          "score": 87,
+          "dims": [
+            34,
+            19,
+            14,
+            5,
+            6,
+            9
+          ],
+          "notes": {
+            "一句话": "把固氮酶的铁钼辅因子位点\"移植\"到光合相关的 DPOR 蛋白骨架上，让光激发电子从叶绿素类发色团的 [Fe₄S₄] 簇传到表面辅因子，实现不含 FeP 的 15 N₂ → NH₄⁺ 光还原。",
+            "方法": "从 NifEN 移植含半胱氨酸的表面环到 BchNB 得到 BchNB S2 变体；光谱确认光激发电子经天然 [Fe₄S₄] 簇流向表面结合的辅因子。",
+            "结果": "光照下 ATP 非依赖地把 **¹⁵N₂ 还原为 ¹⁵NH₄⁺**，不需要专性还原酶。",
+            "点评": "用\"蛋白骨架移植 + 空间分离发色团与催化位点\"来解决光生物固氮里电子中转的位阻问题，是合成生物学与光催化的交叉范式。"
+          },
+          "source": "摘要（Wiley，OpenAlex 还原）"
+        },
+        {
+          "id": "B2",
+          "title": "Solvent-Directed Topology Divergence in Covalent Organic Frameworks for Tunable Hydrogen Peroxide Photosynthesis",
+          "journal": "Small",
+          "date": "2026-12-20",
+          "score": 79,
+          "dims": [
+            33,
+            18,
+            8,
+            5,
+            7,
+            8
+          ],
+          "notes": {
+            "一句话": "COF 研究里拓扑变化常与化学组成变化混在一起；这里**用同一组构筑单元、只改溶剂**就得到 sql 或 kgm 两种拓扑，化学组成与连接完全相同。",
+            "方法": "溶剂导向策略；实验 + 理论显示 sql 拓扑的 COF-BDF-BAQD-sql 有更延展的 π 共轭、更色散的能带、更低的激子结合能。",
+            "结果": "纯水中无牺牲剂的光催化 H₂O₂ 产率显著高于其 kgm 异构体。",
+            "点评": "\"同一组成、不同拓扑\"的纯异构体对，为 COF 构效关系提供了一个难得的干净平台。"
+          },
+          "source": "摘要（Wiley，OpenAlex 还原）"
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "name": "传统催化（热催化）",
+      "desc": "",
+      "papers": [
+        {
+          "id": "C1",
+          "title": "Catalytic Z-Selective Alkyne Semi-Hydrogenation Enabled by Scandium/Phosphorus Cooperation",
+          "journal": "Nat. Commun.",
+          "date": "2026-12-20",
+          "score": 87,
+          "dims": [
+            34,
+            19,
+            13,
+            5,
+            7,
+            9
+          ],
+          "notes": {
+            "一句话": "炔烃半加氢要 Z-选择性、还要抑制过度加氢；用**稀土磷氧配合物**可逆地活化 H₂，走与 σ-bond 复分解不同的\"协同氢负/质子转移\"。",
+            "方法": "系列 Cp*₂REOP(NRCH₂)₂ 配合物（RE = Sc, Y）；Sc 版本最有效；实验 + 计算支持 Sc/P 协同活化 H₂ 后协同迁氢。",
+            "结果": "温和条件、优异的化学与立体选择性、底物范围宽；末端炔还能\"二聚/半加氢\"串联得到 Z-1,3-二烯。",
+            "点评": "用丰产稀土（Sc）而非 Pd/超贵金属做 Z-选择性半加氢，机理也与常规不同，是本周机理类高分工作。"
+          },
+          "source": "摘要"
+        },
+        {
+          "id": "C2",
+          "title": "Interfacial Carbon-Oxygen Coupling for Carbon-Intermediate Removal in Exsolution-Based SOFC Anodes",
+          "journal": "Small",
+          "date": "2026-12-20",
+          "score": 74,
+          "dims": [
+            31,
+            17,
+            8,
+            5,
+            6,
+            7
+          ],
+          "notes": {
+            "一句话": "直接烧丙烷的固体氧化物燃料电池阳极会积碳；在 FeRu 出溶颗粒的 SrTiO₃ 阳极上分别加 CeO₂ 与 MoOₓ 作\"对照改性剂\"，看界面酸碱/氧化还原性如何调碳中间体的转化。",
+            "方法": "多尺度表征 + 理论计算：CeO₂–FeRu 界面把 C* 极化为缺电子构型，促其与相邻含氧物种偶联，使 COH* 生成能垒从 2.99 降到 1.62 eV。",
+            "结果": "STFR-3%Ce 在 850 °C 下丙烷/氢气的峰值功率密度为 1.37 / 1.50 W cm⁻²；丙烷燃料稳定运行 **500 h 无明显积碳**。",
+            "点评": "把\"界面氧偶联\"讲成机理解释，且 500 h 无积碳是该领域少见的硬数据。可疑：稀土/贵金属出溶阳极的成本与硫中毒只字未提。"
+          },
+          "source": "摘要（Wiley，OpenAlex 还原）"
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "name": "材料合成",
+      "desc": "",
+      "papers": [
+        {
+          "id": "D1",
+          "title": "Crystalline Chiral Triphenylphosphine Cage Membranes via Space-Confined Assembly Enable Efficient Enantioseparation",
+          "journal": "Angew. Chem.",
+          "date": "2026-12-20",
+          "score": 87,
+          "dims": [
+            33,
+            19,
+            14,
+            5,
+            8,
+            8
+          ],
+          "notes": {
+            "一句话": "手性多孔有机笼做膜常要掺到混合基质膜（MMM）里，界面缺陷多、难长期保持选择性；用三苯基膦\"面板\"的笼在**空间限域组装（SCA）**下直接长成厘米级晶体膜。",
+            "方法": "三苯基膦面板笼；SCA 法在溶液中快速形成不需要基质的手性晶体膜；可调膜厚。",
+            "结果": "对外消旋 1-苯乙醇：ee **99.2%**、通量 **1.31×10⁻² mol m⁻² h⁻¹**；还能分离含碘的甲状腺素药物前体；长期运行的 ee 衰减仅 0.29% h⁻¹（或 0.17% h⁻¹），通量衰减 1.0% h⁻¹。",
+            "点评": "\"不需要混合基质膜\"的纯晶体膜解决了界面缺陷问题，且用 P···I 相互作用专门拆含碘底物，设计感强。"
+          },
+          "source": "摘要（Wiley，OpenAlex 还原）"
+        },
+        {
+          "id": "D2",
+          "title": "On-Surface Synthesis of Two-Dimensional Nickel and Erbium Squarate Networks",
+          "journal": "Chem. Mater.",
+          "date": "2026-12-20",
+          "score": 77,
+          "dims": [
+            32,
+            18,
+            9,
+            5,
+            5,
+            8
+          ],
+          "notes": {
+            "一句话": "同样的方酸（squarate）配体，在 Au(111) 上换金属就换结构：Ni 给出不相称的弱皱褶网络（3 种 Ni 位点），Er 给出强褶皱的畸变八面体网络。",
+            "方法": "STM + nc-AFM + DFT + XPS/XAS/XLD/XMCD。",
+            "结果": "Ni-squarate 为局域高自旋 Ni²⁺、弱磁各向异性；Er-squarate 有显著的**单离子磁各向异性**；尽管金属间距很短，两者在 3 K 以上都**没有集体磁有序**。",
+            "点评": "同配体、不同金属的 2D 配位网络对比研究，为表面磁性单层设计提供了结构-性质基准。属于基础表面化学，应用尚远。"
+          },
+          "source": "摘要（ACS 摘要被屏蔽，OpenAlex 还原）"
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "name": "有机合成",
+      "desc": "",
+      "papers": [
+        {
+          "id": "E1",
+          "title": "Regioconvergent Transformation of Alkylbenzene Mixtures",
+          "journal": "Angew. Chem.",
+          "date": "2026-12-20",
+          "score": 85,
+          "dims": [
+            33,
+            18,
+            14,
+            5,
+            7,
+            8
+          ],
+          "notes": {
+            "一句话": "工业上由区域发散反应得到的**二烷基苯异构体混合物**通常要物理分离；这篇用\"无过渡金属\"的条件把富电子的各异构体统一转成单一的间位二烷基苯酰基化产物。",
+            "方法": "机理实验 + DFT：净\"区域收敛\"来自累积增强的热力学预平衡 + 动力学选择性酰化。",
+            "结果": "直接把异构体混合物转为单产物，无需预先物理分离，可用于后期官能化。",
+            "点评": "\"不管从哪个异构体出发，都汇到同一个产物\"——区域收敛（regioconvergence）这个思路对大宗精细化学品的纯化成本是革命性的。"
+          },
+          "source": "摘要（Wiley，OpenAlex 还原）"
+        },
+        {
+          "id": "E2",
+          "title": "Metal-Free Direct Amination of para-Quinone Methides or Phenols into para-Aminophenols or Anilines",
+          "journal": "Org. Lett.",
+          "date": "2026-12-20",
+          "score": 72,
+          "dims": [
+            31,
+            17,
+            8,
+            5,
+            4,
+            7
+          ],
+          "notes": {
+            "一句话": "用芳磺酰羟胺做氮源，无金属直接对**对醌甲醚或酚**进行胺化，分别得到对氨基苯酚或苯胺。",
+            "方法": "两条互补路径（Path 1 走离子型、经 aza-Hock 重排，Path 2 走自由基型）；测试了不同迁移基团能力。",
+            "结果": "条件温和、时间短、区域选择性好、底物范围广，且两条路径对位阻底物有互补性。",
+            "点评": "无金属、无电化学的温和胺化，实用性不错；机理上 aza-Hock 重排的迁移能力规律值得一读。"
+          },
+          "source": "摘要（ACS 摘要被屏蔽，OpenAlex 还原）"
+        },
+        {
+          "id": "E3",
+          "title": "Zinc-Mediated Reductive Cross-Pinacol Coupling of Pyridyl Ketones with Aldehydes",
+          "journal": "Org. Lett.",
+          "date": "2026-12-20",
+          "score": 71,
+          "dims": [
+            31,
+            16,
+            8,
+            5,
+            4,
+            7
+          ],
+          "notes": {
+            "一句话": "吡啶酮 + 醛的**交叉**频哪醇偶联一直选择性难控；用锌作还原剂、iPr₂NH·HCl 作质子源，得到高非对映选择性的 1,2-二醇。",
+            "方法": "Zn/iPr₂NH·HCl；克级规模；产物可进一步脱水成环氧化物、还原烯化、形式插入单碳。",
+            "结果": "产率最高近定量、非对映选择性 **>20:1**；机理研究揭示交叉选择性的来源。",
+            "点评": "吡啶基酮与醛的交叉偶联面临\"均偶联\"竞争，这个体系给出了实用的条件。局限：仍是 Zn 介导的计量还原剂。"
+          },
+          "source": "摘要（ACS 摘要被屏蔽，OpenAlex 还原）"
+        }
+      ]
+    }
+  ],
+  "trends": [
+    "**\"表面酸性/形貌\"作为可控变量**：A1 用 Mo 掺杂调 Cu 的 Lewis 酸度把选择性从 32% 拉到 96%；A2 的 Rh/Cu(111) 在 CO 下按形貌发生完全不同的重构。",
+    "**同一组成、不同结构：更干净的构效关系**：B2 的溶剂导向 sql/kgm 拓扑异构体、D2 的同配体 Ni/Er 网络——都在尽量减少\"变量混淆\"。",
+    "**用丰产金属/无金属路线替代贵金属**：C1 的 Sc 催化 Z-选择性加氢、E1 的无过渡金属区域收敛、E2 的无金属胺化。"
+  ],
+  "watch": [
+    {
+      "title": "Uniform HIMC With a Sub-1-Nanometer Channel Confinement of Cu–Zn Sites for Electrocatalytic CO₂ Reduction",
+      "journal": "Adv. Mater.",
+      "note": ""
+    },
+    {
+      "title": "Lattice-Matched RuO₂/SnO₂ Heterointerface with Oxide Path Mechanism for Durable Acidic OER",
+      "journal": "Small",
+      "note": ""
+    },
+    {
+      "title": "Microscopic Mechanisms of Pattern Formation in Two-Dimensional Covalent Organic Frameworks",
+      "journal": "ACS AMI",
+      "note": ""
+    },
+    {
+      "title": "Room-Temperature In Situ Phase Transformation Enables Inorganic Tin-Based Perovskite Nanocrystals",
+      "journal": "Nat. Commun.",
+      "note": ""
+    },
+    {
+      "title": "1D Organic Architectures via Light-Driven Dimensional Reduction",
+      "journal": "Angew",
+      "note": ""
+    }
+  ],
+  "health": {
+    "rows": [
+      [
+        "源",
+        "状态"
+      ],
+      [
+        "OpenAlex ISSN 直连",
+        "正常；12-15～12-22 共 1259 篇（12-19～12-22 单段 160 篇）"
+      ],
+      [
+        "关键词检索端点",
+        "未使用（避开 429）"
+      ],
+      [
+        "本期结构",
+        "30 天窗口 + 去重；五栏 2–3 篇"
+      ]
+    ],
+    "note": ""
+  }
+}

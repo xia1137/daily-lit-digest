@@ -1,5 +1,44 @@
 [
   {
+    "date": "2026-12-22",
+    "weekday": "星期二",
+    "count": 12,
+    "average": "79.8",
+    "sections": [
+      {
+        "letter": "A",
+        "name": "电化学催化",
+        "count": 3
+      },
+      {
+        "letter": "B",
+        "name": "光催化",
+        "count": 2
+      },
+      {
+        "letter": "C",
+        "name": "传统催化（热催化）",
+        "count": 2
+      },
+      {
+        "letter": "D",
+        "name": "材料合成",
+        "count": 2
+      },
+      {
+        "letter": "E",
+        "name": "有机合成",
+        "count": 3
+      }
+    ],
+    "top": {
+      "id": "A1",
+      "title": "Lewis acidity engineering on catalyst surfaces promotes electrochemical hydrogenation of α-H-free aromatic aldehydes",
+      "journal": "Nat. Commun.",
+      "score": 88
+    }
+  },
+  {
     "date": "2026-12-21",
     "weekday": "星期一",
     "count": 12,
