@@ -1,0 +1,966 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>文献日报 · 2026-12-23</title>
+<meta name="description" content="2026-12-23 文献日报：10 篇精选，栏目 A 电化学催化 / B 光催化 / C 传统催化（热催化） / D 材料合成 / E 有机合成">
+<meta property="og:title" content="文献日报 · 2026-12-23">
+<meta property="og:description" content="2026-12-23 文献日报：10 篇精选，栏目 A 电化学催化 / B 光催化 / C 传统催化（热催化） / D 材料合成 / E 有机合成">
+<meta property="og:type" content="article">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='15' fill='%231f5c4c'/%3E%3Ctext x='32' y='45' font-size='34' text-anchor='middle' fill='%23f7f5ef' font-family='sans-serif'%3E%E6%96%87%3C/text%3E%3C/svg%3E">
+<style>
+:root {
+  --bg: #f7f5ef;
+  --panel: #fffdf8;
+  --ink: #1b1b18;
+  --ink-2: #3c3b36;
+  --muted: #6f6b61;
+  --faint: #938e82;
+  --line: #e6e1d4;
+  --line-2: #efeadd;
+  --accent: #1f5c4c;
+  --accent-ink: #14453a;
+  --gold: #a9762b;
+  --A: #0f766e;
+  --B: #46539e;
+  --C: #9b3d5b;
+  --ok: #1f7a4d;
+  --warn: #a16207;
+  --bad: #9b2c2c;
+  --shadow: 0 1px 2px rgba(27, 27, 24, .04), 0 10px 28px -22px rgba(27, 27, 24, .35);
+}
+
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  background-color: var(--bg);
+  background-image:
+    radial-gradient(1100px 480px at 8% -12%, rgba(31, 92, 76, .09), transparent 62%),
+    radial-gradient(900px 420px at 102% -8%, rgba(169, 118, 43, .07), transparent 60%);
+  background-repeat: no-repeat;
+  color: var(--ink);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  font-size: 14px;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+a { color: var(--accent); }
+::selection { background: rgba(31, 92, 76, .16); }
+
+.wrap { max-width: 960px; margin: 0 auto; padding: 0 22px; }
+
+.skip {
+  position: absolute; left: -9999px; top: 0; z-index: 99;
+  background: var(--ink); color: #fff; padding: 8px 12px; border-radius: 0 0 8px 0;
+}
+.skip:focus { left: 0; }
+
+/* ---------- top bar ---------- */
+.top {
+  position: sticky; top: 0; z-index: 40;
+  background: rgba(247, 245, 239, .88);
+  -webkit-backdrop-filter: blur(14px) saturate(1.1);
+  backdrop-filter: blur(14px) saturate(1.1);
+  border-bottom: 1px solid var(--line);
+}
+
+.bar {
+  max-width: 960px; margin: 0 auto; height: 62px; padding: 0 22px;
+  display: flex; align-items: center; gap: 18px;
+}
+
+.brand {
+  display: flex; align-items: center; gap: 9px; flex: none;
+  text-decoration: none; color: var(--ink); font-weight: 700;
+}
+.brand .mark {
+  width: 28px; height: 28px; border-radius: 8px;
+  display: grid; place-items: center;
+  color: #f7f5ef; font-size: 13.5px; font-weight: 700;
+  background: linear-gradient(150deg, #2f7d68, #123f35);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .18);
+}
+.brand small {
+  color: var(--faint); font-weight: 500; font-size: 10px;
+  letter-spacing: .16em; text-transform: uppercase; margin-left: 2px;
+}
+
+.jump {
+  display: flex; gap: 2px; margin-left: auto; overflow: auto;
+  scrollbar-width: none;
+}
+.jump::-webkit-scrollbar { display: none; }
+.jump a {
+  flex: none; padding: 6px 10px; border-radius: 8px;
+  color: var(--muted); font-size: 12.5px; text-decoration: none;
+  transition: background .15s, color .15s;
+}
+.jump a:hover { color: var(--ink); background: rgba(27, 27, 24, .05); }
+.jump a.active { color: var(--accent-ink); background: rgba(31, 92, 76, .10); font-weight: 600; }
+
+.find {
+  flex: none; display: flex; align-items: center; gap: 7px;
+  height: 34px; padding: 0 10px;
+  background: rgba(255, 253, 248, .82);
+  border: 1px solid var(--line); border-radius: 9px; color: var(--faint);
+  transition: border-color .15s, box-shadow .15s;
+}
+.find:focus-within {
+  border-color: rgba(31, 92, 76, .45);
+  box-shadow: 0 0 0 3px rgba(31, 92, 76, .08);
+}
+.find input {
+  width: 186px; border: 0; background: transparent; outline: 0;
+  font: inherit; font-size: 12.5px; color: var(--ink);
+}
+.find input::placeholder { color: var(--faint); }
+.find kbd {
+  font: 11px/1 ui-monospace, SFMono-Regular, Consolas, monospace;
+  color: var(--faint); border: 1px solid var(--line); border-radius: 4px; padding: 2px 4px;
+}
+.mag { font-size: 15px; line-height: 1; transform: translateY(-1px); }
+
+.bar-line { height: 2px; }
+#bar {
+  display: block; height: 2px; transform: scaleX(0); transform-origin: 0 50%;
+  background: linear-gradient(90deg, var(--accent), var(--gold));
+  transition: transform .08s linear;
+}
+
+/* ---------- hero ---------- */
+.hero { padding: 54px 0 30px; }
+.dateline {
+  display: flex; align-items: center; gap: 10px;
+  color: var(--muted); font-size: 12px; letter-spacing: .04em;
+}
+.dateline .d { font-weight: 700; color: var(--accent); font-variant-numeric: tabular-nums; }
+.dateline .sep { width: 18px; height: 1px; background: var(--line); }
+
+h1 {
+  font-size: clamp(34px, 5.2vw, 50px); line-height: 1.06;
+  letter-spacing: -.035em; font-weight: 800;
+  margin: 16px 0 12px;
+}
+h1 .thin { color: var(--faint); font-weight: 300; }
+
+.lede { max-width: 56ch; color: var(--muted); font-size: 14.5px; margin: 0; }
+
+.stats {
+  list-style: none; display: grid; grid-template-columns: repeat(4, 1fr);
+  margin: 30px 0 0; padding: 0; overflow: hidden;
+  background: var(--panel); border: 1px solid var(--line); border-radius: 14px;
+  box-shadow: var(--shadow);
+}
+.stats li { padding: 14px 16px 13px; border-left: 1px solid var(--line-2); min-width: 0; }
+.stats li:first-child { border-left: 0; }
+.stats .k {
+  display: block; color: var(--faint); font-size: 10.5px;
+  letter-spacing: .14em; text-transform: uppercase;
+}
+.stats .v {
+  display: flex; align-items: baseline; gap: 3px; margin-top: 3px;
+  font-size: 25px; font-weight: 800; letter-spacing: -.02em;
+  font-variant-numeric: tabular-nums; line-height: 1.2;
+}
+.stats .v small { font-size: 11px; font-weight: 500; color: var(--muted); letter-spacing: 0; }
+.stats .v.date { font-size: 17px; letter-spacing: -.01em; padding-top: 5px; }
+
+.source-line { margin: 14px 0 0; color: var(--faint); font-size: 11.5px; line-height: 1.75; }
+
+.method { margin-top: 10px; font-size: 11.5px; color: var(--muted); }
+.method summary {
+  cursor: pointer; color: var(--accent); width: max-content;
+  outline-offset: 3px; list-style: none;
+}
+.method summary::-webkit-details-marker { display: none; }
+.method summary::before { content: "＋ "; font-weight: 700; }
+.method[open] summary::before { content: "− "; }
+.method p { margin: 8px 0 0; max-width: 72ch; color: var(--muted); }
+
+/* ---------- columns ---------- */
+.col { padding-top: 46px; scroll-margin-top: 78px; }
+.col-head {
+  display: flex; align-items: flex-end; gap: 14px;
+  border-bottom: 1px solid var(--line); padding-bottom: 14px; margin-bottom: 18px;
+}
+.letter {
+  width: 44px; height: 44px; flex: none; border-radius: 12px;
+  display: grid; place-items: center;
+  color: #fff; font-size: 20px; font-weight: 800;
+  background: var(--col);
+  box-shadow: 0 6px 16px -10px var(--col);
+}
+.col-title h2 { font-size: 22px; line-height: 1.25; margin: 0; letter-spacing: -.01em; }
+.col-title p { margin: 3px 0 0; color: var(--muted); font-size: 12.5px; }
+.count { margin-left: auto; color: var(--faint); font-size: 11.5px; white-space: nowrap; }
+
+.papers { display: grid; gap: 14px; }
+
+.paper {
+  position: relative; display: grid; grid-template-columns: 64px minmax(0, 1fr);
+  gap: 6px; padding: 20px 22px 18px;
+  background: var(--panel); border: 1px solid var(--line); border-radius: 16px;
+  box-shadow: 0 1px 2px rgba(27, 27, 24, .03);
+  transition: border-color .18s, box-shadow .18s, transform .18s;
+}
+.paper::before {
+  content: ""; position: absolute; left: 0; top: 20px; bottom: 20px; width: 3px;
+  border-radius: 0 3px 3px 0; background: var(--col); opacity: .85;
+}
+.paper:hover {
+  border-color: #d8d1bf;
+  box-shadow: var(--shadow);
+  transform: translateY(-1px);
+}
+
+.rank { display: flex; flex-direction: column; gap: 6px; align-items: flex-start; padding-top: 2px; }
+.rank b { font-size: 13px; letter-spacing: .08em; color: var(--col); }
+.rank .sc {
+  font-size: 23px; font-weight: 800; letter-spacing: -.03em; line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+.pb { min-width: 0; }
+.paper h3 {
+  font-size: 17px; line-height: 1.45; margin: 0 0 7px;
+  letter-spacing: -.012em; font-weight: 700;
+}
+.paper h3 a { color: inherit; text-decoration: none; }
+.paper h3 a:hover {
+  color: var(--accent); text-decoration: underline;
+  text-decoration-thickness: 1px; text-underline-offset: 3px;
+}
+
+.meta {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 7px;
+  font-size: 12px; color: var(--muted); font-variant-numeric: tabular-nums;
+}
+.meta .journal { color: var(--ink-2); font-weight: 650; }
+.meta .dot { color: #c9c3b4; }
+.doi {
+  border: 1px solid var(--line); border-radius: 6px; padding: 0 6px;
+  font-size: 10.5px; letter-spacing: .05em; text-decoration: none; color: var(--muted);
+  transition: border-color .15s, color .15s;
+}
+.doi:hover { border-color: rgba(31, 92, 76, .4); color: var(--accent); }
+.pill {
+  margin-left: auto; padding: 2px 8px; border-radius: 999px;
+  font-size: 11px; font-weight: 700; font-variant-numeric: tabular-nums;
+  color: var(--accent-ink); background: rgba(31, 92, 76, .09);
+  border: 1px solid rgba(31, 92, 76, .14); white-space: nowrap;
+}
+
+.meter {
+  display: flex; height: 4px; margin: 12px 0 6px;
+  border-radius: 4px; overflow: hidden; background: #eee9dd;
+}
+.meter i { display: block; height: 100%; }
+.dims {
+  font-size: 10.5px; color: #8a867b; letter-spacing: .02em;
+  font-variant-numeric: tabular-nums;
+}
+
+.notes { margin: 14px 0 0; display: grid; gap: 9px; }
+.notes > div { display: grid; grid-template-columns: 52px minmax(0, 1fr); gap: 10px; }
+.notes dt {
+  font-size: 11px; font-weight: 700; color: var(--accent);
+  letter-spacing: .04em; padding-top: 2px;
+}
+.notes dd { margin: 0; font-size: 13.5px; line-height: 1.72; color: var(--ink-2); }
+.notes dd strong { color: var(--ink); font-weight: 700; }
+.src {
+  margin: 12px 0 0; padding-top: 9px; border-top: 1px dashed var(--line);
+  font-size: 11.5px; color: #8a867b;
+}
+
+/* ---------- blocks ---------- */
+.block { padding-top: 54px; scroll-margin-top: 78px; }
+.bt {
+  display: flex; align-items: center; gap: 9px;
+  margin: 0 0 18px; font-size: 19px; letter-spacing: -.01em;
+}
+.bt .bt-ic { font-size: 15px; line-height: 1; }
+.bt .bt-n { margin-left: auto; font-size: 11px; font-weight: 500; color: var(--faint); }
+
+.trends { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; counter-reset: trend; }
+.trends li {
+  display: grid; grid-template-columns: 54px minmax(0, 1fr); gap: 14px;
+  padding: 16px 18px; background: var(--panel);
+  border: 1px solid var(--line); border-radius: 14px;
+}
+.trends .n {
+  font-size: 22px; font-weight: 800; line-height: 1.2;
+  color: #d8d1c0; font-variant-numeric: tabular-nums;
+}
+.trends p { margin: 0; font-size: 13.5px; line-height: 1.75; color: var(--ink-2); }
+.trends p strong { color: var(--ink); }
+
+.watch { list-style: none; margin: 0; padding: 0; }
+.watch li {
+  display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 10px;
+  padding: 11px 2px; border-bottom: 1px solid var(--line);
+}
+.watch li:first-child { border-top: 1px solid var(--line); }
+.watch a { color: var(--ink-2); font-size: 13.5px; text-decoration: none; }
+.watch a:hover { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+.watch em { font-style: italic; }
+.watch .wt {
+  font-size: 10.5px; color: var(--gold); border: 1px solid rgba(169, 118, 43, .28);
+  background: rgba(169, 118, 43, .07); border-radius: 5px; padding: 0 6px;
+  letter-spacing: .02em; white-space: nowrap;
+}
+.watch .wn { flex-basis: 100%; font-size: 11.5px; color: var(--faint); }
+
+.table-wrap {
+  background: var(--panel); border: 1px solid var(--line);
+  border-radius: 14px; overflow: hidden; box-shadow: var(--shadow);
+}
+table { width: 100%; border-collapse: collapse; font-size: 13px; }
+th {
+  text-align: left; padding: 10px 16px; font-size: 10.5px;
+  letter-spacing: .12em; text-transform: uppercase; font-weight: 600;
+  color: var(--faint); background: rgba(230, 225, 212, .35);
+  border-bottom: 1px solid var(--line);
+}
+td { padding: 12px 16px; border-top: 1px solid var(--line-2); vertical-align: top; color: var(--ink-2); }
+tbody tr:first-child td { border-top: 0; }
+td:first-child { font-weight: 600; color: var(--ink); }
+.dotstat {
+  display: inline-block; width: 7px; height: 7px; margin-right: 7px;
+  border-radius: 50%; background: var(--ok); vertical-align: 1px;
+}
+.dotstat.warn { background: var(--warn); }
+.dotstat.bad { background: var(--bad); }
+.note { margin: 12px 0 0; font-size: 11.5px; color: var(--faint); line-height: 1.7; }
+
+.empty {
+  margin: 44px 0; padding: 24px; text-align: center;
+  color: var(--muted); background: var(--panel);
+  border: 1px dashed var(--line); border-radius: 14px;
+}
+
+/* ---------- footer ---------- */
+.foot {
+  margin-top: 60px; border-top: 1px solid var(--line);
+  color: var(--faint); font-size: 11.5px;
+}
+.foot-in {
+  display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap;
+  padding-top: 20px; padding-bottom: 36px;
+}
+.foot a { color: var(--muted); text-decoration: none; }
+.foot a:hover { color: var(--accent); text-decoration: underline; }
+.foot b { color: var(--ink-2); font-weight: 700; }
+
+/* ---------- index ---------- */
+.eyebrow {
+  margin: 0; color: var(--gold); font-size: 11px;
+  letter-spacing: .2em; text-transform: uppercase;
+}
+
+.feature {
+  position: relative; overflow: hidden; display: grid;
+  grid-template-columns: minmax(0, 1fr) auto; gap: 7px 20px;
+  margin: 34px 0 0; padding: 26px 28px;
+  border-radius: 18px; text-decoration: none;
+  color: #f3efe2;
+  background:
+    radial-gradient(700px 300px at 88% -40%, rgba(169, 118, 43, .38), transparent 62%),
+    linear-gradient(145deg, #1d4a3d, #122e27 72%);
+  border: 1px solid rgba(255, 255, 255, .07);
+  box-shadow: 0 18px 42px -32px rgba(19, 47, 39, .95);
+  transition: transform .18s, box-shadow .18s;
+}
+.feature:hover { transform: translateY(-1px); box-shadow: 0 22px 46px -30px rgba(19, 47, 39, .95); }
+.feature::after {
+  content: "文"; position: absolute; right: -12px; bottom: -46px;
+  font-size: 160px; line-height: 1; font-weight: 800;
+  color: rgba(255, 255, 255, .045); pointer-events: none;
+}
+.ftag {
+  grid-column: 1; width: max-content; padding: 3px 9px;
+  font-size: 10px; letter-spacing: .18em; text-transform: uppercase;
+  color: #e0c48a; border: 1px solid rgba(224, 196, 138, .35); border-radius: 999px;
+}
+.fdate {
+  grid-column: 1; display: flex; align-items: baseline; gap: 10px;
+  font-size: 29px; font-weight: 800; letter-spacing: -.025em;
+  font-variant-numeric: tabular-nums;
+}
+.fdate em {
+  font-style: normal; font-size: 12px; font-weight: 500;
+  color: rgba(243, 239, 226, .62); letter-spacing: .06em;
+}
+.fmain { grid-column: 1; font-size: 15px; line-height: 1.55; margin-top: 3px; max-width: 60ch; }
+.fcol {
+  display: inline-block; margin-right: 8px; padding: 1px 6px;
+  font-size: 10px; font-weight: 700; letter-spacing: .06em;
+  color: #0d2b23; background: #e0c48a; border-radius: 5px; vertical-align: 1px;
+}
+.fmeta { grid-column: 1; font-size: 11.5px; color: rgba(243, 239, 226, .68); }
+.fgo {
+  grid-column: 2; grid-row: 1 / span 4; align-self: center;
+  font-size: 12.5px; color: #e0c48a; white-space: nowrap;
+}
+
+.arc-head {
+  display: flex; align-items: baseline; gap: 12px;
+  margin: 48px 0 14px; padding-bottom: 12px; border-bottom: 1px solid var(--line);
+}
+.arc-head h2 { margin: 0; font-size: 19px; }
+.arc-head p { margin: 0; color: var(--faint); font-size: 11.5px; }
+
+.rows { display: grid; gap: 10px; }
+.row {
+  display: grid; grid-template-columns: 152px 64px minmax(0, 1fr) 26px;
+  gap: 16px; align-items: center;
+  padding: 16px 18px; background: var(--panel);
+  border: 1px solid var(--line); border-radius: 13px;
+  text-decoration: none; color: inherit;
+  box-shadow: 0 1px 2px rgba(27, 27, 24, .03);
+  transition: border-color .18s, transform .18s, box-shadow .18s;
+}
+.row:hover { border-color: #d3cbb8; transform: translateY(-1px); box-shadow: var(--shadow); }
+.rdate b { display: block; font-size: 17px; letter-spacing: -.01em; font-variant-numeric: tabular-nums; }
+.rdate em { font-style: normal; font-size: 10.5px; color: var(--faint); letter-spacing: .06em; }
+.rcount { font-size: 11.5px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.rpick {
+  min-width: 0; font-size: 12.5px; color: var(--muted);
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+}
+.rpick b { color: var(--ink-2); font-weight: 650; margin-right: 6px; }
+.rgo { color: var(--faint); font-size: 14px; text-align: right; }
+
+.about {
+  margin-top: 56px; padding-top: 24px; border-top: 1px solid var(--line);
+  color: var(--muted); font-size: 12.5px; max-width: 74ch;
+}
+.about h2 {
+  margin: 0 0 10px; font-size: 11px; letter-spacing: .16em;
+  text-transform: uppercase; color: var(--faint);
+}
+.about p { margin: 0 0 8px; }
+code {
+  font: 12px ui-monospace, SFMono-Regular, Consolas, monospace;
+  background: rgba(27, 27, 24, .055); padding: 1px 5px; border-radius: 4px;
+}
+
+/* ---------- responsive ---------- */
+@media (max-width: 760px) {
+  .jump { display: none; }
+  .bar { gap: 10px; }
+  .find { margin-left: auto; }
+  .find input { width: 128px; }
+  .find kbd { display: none; }  .stats { grid-template-columns: repeat(2, 1fr); }
+  .stats li:nth-child(3) { border-left: 0; border-top: 1px solid var(--line-2); }
+  .stats li:nth-child(4) { border-top: 1px solid var(--line-2); }
+  .paper { grid-template-columns: 1fr; padding: 18px; }
+  .rank { flex-direction: row; align-items: baseline; gap: 8px; margin-bottom: 4px; }
+  .rank .sc { font-size: 15px; color: var(--muted); font-weight: 700; }
+  .notes > div { grid-template-columns: 1fr; gap: 1px; }
+  .notes dt { padding-top: 0; }
+  .feature { padding: 22px 20px; }
+  .fgo { grid-column: 1; grid-row: auto; margin-top: 6px; }
+  .row { grid-template-columns: 1fr auto; gap: 2px 12px; }
+  .rcount { display: none; }
+  .rpick { grid-column: 1 / -1; white-space: normal; font-size: 12px; }
+  .rgo { grid-row: 1 / span 2; }
+  td:first-child { white-space: normal; }
+}
+
+@media (max-width: 480px) {
+  .wrap { padding: 0 16px; }
+  .bar { padding: 0 16px; }
+  .brand small { display: none; }
+  .find { padding: 0 8px; }
+  .find input { width: 100px; }
+  h1 { font-size: clamp(30px, 9vw, 40px); }
+  .dateline { flex-wrap: wrap; gap: 6px 10px; }
+  .col-head { gap: 10px; }
+  .letter { width: 38px; height: 38px; font-size: 17px; }
+  .col-title h2 { font-size: 20px; }
+  .paper { padding: 16px; }
+  .rank .sc { font-size: 14px; }
+  .paper h3 { font-size: 16px; }
+  .notes dd { font-size: 13px; }
+  .fdate { font-size: 25px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  * { transition: none !important; }
+}
+
+/* ---------- print ---------- */
+@media print {
+  body { background: #fff; }
+  .top, .find, .jump, .fgo, .rgo, .skip { display: none !important; }
+  .hero { padding-top: 0; }
+  .paper, .stats, .table-wrap, .feature { box-shadow: none; }
+  .paper { break-inside: avoid; border-color: #ddd; }
+  .col, .block { padding-top: 28px; }
+  .foot { margin-top: 28px; }
+}
+
+
+/* ---------- 窄屏防溢出（与栏数无关） ---------- */
+@media (max-width: 820px) {
+  .paper, .notes > div, .row { grid-template-columns: minmax(0, 1fr); }
+  .paper h3, .fmain, .notes dd, .meta { overflow-wrap: anywhere; }
+}
+
+/* ---------- 左侧竖排导航（桌面）：栏目全称 + 各区块，一屏看全 ---------- */
+.page {
+  display: grid;
+  grid-template-columns: 184px minmax(0, 1fr);
+  gap: 30px;
+  align-items: start;
+}
+
+.rail {
+  position: sticky;
+  top: 84px;
+  padding-top: 34px;
+  font-size: 13px;
+}
+.rail-h {
+  margin: 0 0 8px; padding-left: 12px;
+  font-size: 10.5px; letter-spacing: .14em; text-transform: uppercase; color: var(--faint);
+}
+.rail a {
+  display: flex; align-items: baseline; gap: 8px;
+  padding: 6px 8px 6px 11px; margin-bottom: 1px;
+  border-radius: 9px; border-left: 2px solid transparent;
+  color: var(--muted); text-decoration: none; line-height: 1.4;
+  transition: background .15s, color .15s;
+}
+.rail a b {
+  flex: none; min-width: 13px; font-size: 10.5px; font-weight: 700;
+  letter-spacing: .04em; color: var(--faint);
+}
+.rail a:hover { background: rgba(27, 27, 24, .045); color: var(--ink); }
+.rail a.active {
+  background: rgba(31, 92, 76, .085);
+  color: var(--accent-ink); border-left-color: var(--accent);
+}
+.rail a.active b { color: var(--accent); }
+.rail .rail-top { margin-top: 14px; color: var(--faint); }
+
+@media (max-width: 1023px) {
+  .page { grid-template-columns: 1fr; gap: 0; }
+  .rail { display: none; }
+  .jump { overflow-x: auto; scrollbar-width: none; }
+  .jump::-webkit-scrollbar { display: none; }
+}
+@media (min-width: 1024px) {
+  .jump { display: none; }
+}
+/* 日报页容器略宽，给左侧导航让位，正文阅读宽度保持 ~950px */
+body.day .wrap,
+body.day .bar { max-width: 1180px; }
+/* 平板宽度（761–1023px）：顶栏导航换行铺满，避免横向滚动把后几项藏起来 */
+@media (min-width: 761px) and (max-width: 1023px) {
+  .bar {
+    height: auto; flex-wrap: wrap; row-gap: 4px;
+    padding-top: 10px; padding-bottom: 10px;
+  }
+  .jump {
+    order: 3; width: 100%; margin-left: 0; overflow: visible;
+    flex-wrap: wrap; gap: 2px;
+  }
+}
+/* ---------- 手机版：右下角「目录」浮层 ---------- */
+.mnav { display: none; }
+
+@media (max-width: 760px) {
+  .mnav {
+    display: block;
+    position: fixed; right: 16px; bottom: calc(18px + env(safe-area-inset-bottom));
+    z-index: 60;
+  }
+  .mnav > summary {
+    list-style: none; cursor: pointer;
+    display: flex; align-items: center; gap: 6px;
+    padding: 11px 16px; border-radius: 999px;
+    background: var(--accent); color: #fff;
+    font-size: 13.5px; font-weight: 650; letter-spacing: .02em;
+    box-shadow: 0 10px 26px -12px rgba(20, 69, 58, .75);
+  }
+  .mnav > summary::-webkit-details-marker { display: none; }
+  .mnav > summary:active { transform: scale(.97); }
+  .mn-ic { font-size: 14px; }
+
+  .mnav-list {
+    position: absolute; right: 0; bottom: 58px;
+    width: min(74vw, 264px); max-height: 62vh; overflow-y: auto;
+    background: var(--panel); border: 1px solid var(--line);
+    border-radius: 16px; padding: 8px;
+    box-shadow: 0 18px 44px -20px rgba(27, 27, 24, .55);
+  }
+  .mnav-list a {
+    display: flex; align-items: baseline; gap: 9px;
+    padding: 9px 10px; border-radius: 10px;
+    color: var(--ink-2); text-decoration: none; font-size: 14px;
+  }
+  .mnav-list a + a { margin-top: 1px; }
+  .mnav-list a b {
+    flex: none; min-width: 14px; font-size: 11px; font-weight: 700;
+    letter-spacing: .04em; color: var(--faint);
+  }
+  .mnav-list a:active { background: rgba(31, 92, 76, .1); }
+  .mnav-list .rail-top { margin-top: 8px; color: var(--muted); border-top: 1px solid var(--line-2); padding-top: 10px; }
+
+  /* 搜索框在手机上占满剩余宽度，避免被截断 */
+  .bar { height: 58px; }
+  .brand span:not(.mark) { font-size: 14px; }
+  .find { flex: 1 1 auto; min-width: 0; }
+  .find input { width: 100%; min-width: 0; }
+
+  /* 锚点跳转不被顶栏盖住 */
+  .col, section.block { scroll-margin-top: 70px; }
+}
+</style>
+</head>
+<body class="day">
+<a class="skip" href="#main">跳到正文</a>
+
+<header class="top">
+  <div class="bar">
+    <a class="brand" href="./index.html"><span class="mark">文</span><span>文献日报</span><small>wenxian</small></a>
+    <nav class="jump" aria-label="栏目导航"><a href="#col-a">A 电化学催化</a><a href="#col-b">B 光催化</a><a href="#col-c">C 传统催化（热催化）</a><a href="#col-d">D 材料合成</a><a href="#col-e">E 有机合成</a><a href="#trends">趋势</a><a href="#watch">旁听</a><a href="#health">健康度</a></nav>
+    <label class="find">
+      <span class="mag" aria-hidden="true">⌕</span>
+      <input id="q" type="search" placeholder="筛选标题 / 期刊 / 关键词" aria-label="筛选条目" autocomplete="off">
+      <kbd>/</kbd>
+    </label>
+  </div>
+  <div class="bar-line"><i id="bar"></i></div>
+</header>
+
+<details class="mnav" id="mnav">
+  <summary aria-label="打开本页目录"><span class="mn-ic" aria-hidden="true">☰</span><span>目录</span></summary>
+  <nav class="mnav-list" aria-label="本页导航"><a href="#col-a"><b>A</b><span>电化学催化</span></a><a href="#col-b"><b>B</b><span>光催化</span></a><a href="#col-c"><b>C</b><span>传统催化（热催化）</span></a><a href="#col-d"><b>D</b><span>材料合成</span></a><a href="#col-e"><b>E</b><span>有机合成</span></a><a href="#trends"><b>◆</b><span>跨栏趋势</span></a><a href="#watch"><b>◆</b><span>未入栏但值得看</span></a><a href="#health"><b>◆</b><span>数据健康度</span></a><a class="rail-top" href="#main"><b>↑</b><span>回到顶部</span></a></nav>
+</details>
+
+<main id="main" class="wrap">
+
+  <div class="page">
+    <aside class="rail" aria-label="本页导航">
+      <p class="rail-h">本页栏目</p>
+      <a href="#col-a"><b>A</b><span>电化学催化</span></a><a href="#col-b"><b>B</b><span>光催化</span></a><a href="#col-c"><b>C</b><span>传统催化（热催化）</span></a><a href="#col-d"><b>D</b><span>材料合成</span></a><a href="#col-e"><b>E</b><span>有机合成</span></a><a href="#trends"><b>◆</b><span>跨栏趋势</span></a><a href="#watch"><b>◆</b><span>未入栏但值得看</span></a><a href="#health"><b>◆</b><span>数据健康度</span></a><a class="rail-top" href="#main"><b>↑</b><span>回到顶部</span></a>
+    </aside>
+    <div class="content">
+      <section class="hero">
+        <div class="dateline">
+          <span class="d">2026-12-23</span>
+          <span class="wk">星期三</span>
+          <span class="sep"></span>
+          <span>文献日报</span>
+        </div>
+        <h1>2026 年 12 月 23 日</h1>
+        <p class="lede">5 栏 10 篇 · 摘要级速览 · 六维打分，栏内排名。</p>
+        <ul class="stats"><li><span class="k">候选池</span><span class="v">178<small>篇</small></span></li><li><span class="k">入选</span><span class="v">40<small>篇</small></span></li><li><span class="k">平均分</span><span class="v">78.9</span></li><li><span class="k">最高分</span><span class="v">89</span></li></ul>
+        <p class="source-line">检索窗口 2026-12-21 → 2026-12-23（30 天窗口内的新增） · 数据源 OpenAlex（ISSN 直连）</p>
+        <details class="method">
+          <summary>打分口径</summary>
+          <p>六维合计 100，各维封顶、总分重算，栏内排名</p>
+        </details>
+      </section>
+
+
+    <section class="col" id="col-a" style="--col:#0f766e">
+      <div class="col-head">
+        <span class="letter">A</span>
+        <div class="col-title"><h2>电化学催化</h2></div>
+        <span class="count">2 篇</span>
+      </div>
+      <div class="papers">
+      <article class="paper" data-col="A" data-search="a1 long-horizon forecasting of electrolysis durability from early stage operating data through temporal learning jacs 2026-12-21 摘要（acs 摘要被屏蔽，openalex 还原） 一句话 电解器寿命测试要跑上千小时才知道行不行；这篇提出 **electrots**——只用早期运行数据 + 时序学习，就能预测寿命、衰减速率与不确定性。 方法 数据自适应校正 + 时序序列建模；为 aemwe 与 soec（固体氧化物电解池）分别构建了结构化的数据集；few-shot 迁移学习跨平台泛化（低温水电解 ↔ 高温固态电解质）。 结果 用不超过输入窗口 **10 倍时长**的运行数据，预测跨度可超 **1000 h**；跨平台迁移有效。 点评 对电催化材料的&quot;快速筛选&quot;是范式变化：把早期衰减曲线当特征，上千小时的寿命试验可能被部分替代。**这是今天最值得精读的一篇（本期最高分）**。">
+        <div class="rank"><b>A1</b><span class="sc">89</span></div>
+        <div class="pb">
+          <h3><a href="https://doi.org/10.1021/jacs.6c18275" target="_blank" rel="noopener">Long-Horizon Forecasting of Electrolysis Durability from Early Stage Operating Data through Temporal Learning</a></h3>
+          <div class="meta">
+            <span class="journal">JACS</span>
+            <span class="dot">·</span><time datetime="2026-12-21">2026-12-21</time>
+            <a class="doi" href="https://doi.org/10.1021/jacs.6c18275" target="_blank" rel="noopener">DOI</a><span class="pill">⭐ 89</span>
+          </div>
+          <div class="meter" role="img" aria-label="主题 33 分（满分 35），方法 19 分（满分 20），期刊 15 分（满分 15），网络 5 分（满分 10），应用 8 分（满分 10），存档 9 分（满分 10）"><i style="width:33%;background:#0f766e" title="主题 33 / 35"></i><i style="width:19%;background:#2f8f83" title="方法 19 / 20"></i><i style="width:15%;background:#a9762b" title="期刊 15 / 15"></i><i style="width:5%;background:#c9a227" title="网络 5 / 10"></i><i style="width:8%;background:#6b7a8f" title="应用 8 / 10"></i><i style="width:9%;background:#9aa0a6" title="存档 9 / 10"></i></div><div class="dims">主题 33 · 方法 19 · 期刊 15 · 网络 5 · 应用 8 · 存档 9</div>
+          <dl class="notes"><div><dt>一句话</dt><dd>电解器寿命测试要跑上千小时才知道行不行；这篇提出 <strong>ElectroTS</strong>——只用早期运行数据 + 时序学习，就能预测寿命、衰减速率与不确定性。</dd></div><div><dt>方法</dt><dd>数据自适应校正 + 时序序列建模；为 AEMWE 与 SOEC（固体氧化物电解池）分别构建了结构化的数据集；few-shot 迁移学习跨平台泛化（低温水电解 ↔ 高温固态电解质）。</dd></div><div><dt>结果</dt><dd>用不超过输入窗口 <strong>10 倍时长</strong>的运行数据，预测跨度可超 <strong>1000 h</strong>；跨平台迁移有效。</dd></div><div><dt>点评</dt><dd>对电催化材料的"快速筛选"是范式变化：把早期衰减曲线当特征，上千小时的寿命试验可能被部分替代。<strong>这是今天最值得精读的一篇（本期最高分）</strong>。</dd></div></dl>
+          <p class="src">来源：摘要（ACS 摘要被屏蔽，OpenAlex 还原）</p>
+        </div>
+      </article>
+      <article class="paper" data-col="A" data-search="a2 identical-backbone polybenzimidazole blends for anion exchange membranes in water electrolysis acs appl. mater. interfaces 2026-12-21 摘要（acs 摘要被屏蔽，openalex 还原） 一句话 阴离子交换膜&quot;电导率 vs 尺寸稳定&quot;的跷跷板：用**同一 pbi 主链**的季铵化交联组分与未交联组分共混，既压住溶胀又不牺牲离子通道。 方法 qpbi 与双阳离子交联剂部分交联得 qpbi-ck，再与未交联 qpbi 共混；未交联链作为氢键&quot;介质&quot;重排亲水离子域、形成更连续的传输网络。 结果 qpbi-ck/qpbi-30% 膜 80 °c 下 oh⁻ 电导 **108.03 ms cm⁻¹**（比 qpbi-ck 高 1.5 倍），溶胀比仅 **14.49%**；1.0 m koh 的 aem 电解槽在 2.1 v、80 °c 下 **924 ma cm⁻²**。 点评 &quot;同主链共混&quot;避开了不同聚合物共混的相容性问题，思路干净。可疑：未给运行稳定性时长数据。">
+        <div class="rank"><b>A2</b><span class="sc">74</span></div>
+        <div class="pb">
+          <h3><a href="https://doi.org/10.1021/acsami.6c21529" target="_blank" rel="noopener">Identical-Backbone Polybenzimidazole Blends for Anion Exchange Membranes in Water Electrolysis</a></h3>
+          <div class="meta">
+            <span class="journal">ACS Appl. Mater. Interfaces</span>
+            <span class="dot">·</span><time datetime="2026-12-21">2026-12-21</time>
+            <a class="doi" href="https://doi.org/10.1021/acsami.6c21529" target="_blank" rel="noopener">DOI</a><span class="pill">⭐ 74</span>
+          </div>
+          <div class="meter" role="img" aria-label="主题 31 分（满分 35），方法 16 分（满分 20），期刊 8 分（满分 15），网络 5 分（满分 10），应用 8 分（满分 10），存档 6 分（满分 10）"><i style="width:31%;background:#0f766e" title="主题 31 / 35"></i><i style="width:16%;background:#2f8f83" title="方法 16 / 20"></i><i style="width:8%;background:#a9762b" title="期刊 8 / 15"></i><i style="width:5%;background:#c9a227" title="网络 5 / 10"></i><i style="width:8%;background:#6b7a8f" title="应用 8 / 10"></i><i style="width:6%;background:#9aa0a6" title="存档 6 / 10"></i></div><div class="dims">主题 31 · 方法 16 · 期刊 8 · 网络 5 · 应用 8 · 存档 6</div>
+          <dl class="notes"><div><dt>一句话</dt><dd>阴离子交换膜"电导率 vs 尺寸稳定"的跷跷板：用<strong>同一 PBI 主链</strong>的季铵化交联组分与未交联组分共混，既压住溶胀又不牺牲离子通道。</dd></div><div><dt>方法</dt><dd>QPBI 与双阳离子交联剂部分交联得 QPBI-CK，再与未交联 QPBI 共混；未交联链作为氢键"介质"重排亲水离子域、形成更连续的传输网络。</dd></div><div><dt>结果</dt><dd>QPBI-CK/QPBI-30% 膜 80 °C 下 OH⁻ 电导 <strong>108.03 mS cm⁻¹</strong>（比 QPBI-CK 高 1.5 倍），溶胀比仅 <strong>14.49%</strong>；1.0 M KOH 的 AEM 电解槽在 2.1 V、80 °C 下 <strong>924 mA cm⁻²</strong>。</dd></div><div><dt>点评</dt><dd>"同主链共混"避开了不同聚合物共混的相容性问题，思路干净。可疑：未给运行稳定性时长数据。</dd></div></dl>
+          <p class="src">来源：摘要（ACS 摘要被屏蔽，OpenAlex 还原）</p>
+        </div>
+      </article></div>
+    </section>
+    <section class="col" id="col-b" style="--col:#46539e">
+      <div class="col-head">
+        <span class="letter">B</span>
+        <div class="col-title"><h2>光催化</h2></div>
+        <span class="count">2 篇</span>
+      </div>
+      <div class="papers">
+      <article class="paper" data-col="B" data-search="b1 in situ grown β-ketoenamine covalent organic framework-nanocellulose membranes for efficient solar-driven uranium recovery from seawater acs appl. mater. interfaces 2026-12-21 摘要（acs 摘要被屏蔽，openalex 还原） 一句话 靠光催化从海水提铀：把 β-酮烯胺 cof 原位长在羧基化纳米纤维素上，热压成膜，既防 cof 团聚又保留光活性位点。 方法 tp-tta-cncm1 膜；模拟太阳光、**无牺牲剂**；光催化还原路径富集铀。 结果 120 min 去除 98.4% 的 u(vi)，速率常数 0.050 min⁻¹，最大吸附 **930.1 mg g⁻¹**，分配系数 2.1×10⁵ ml g⁻¹；动态处理对加铀海水与真实废水回收率 83.3% / 95.0%；**100 l 未加铀天然海水** 7 天后吸附 9.90 mg g⁻¹，7 次循环仍 &gt;90% 去除；光照下大肠杆菌灭活 99.7%。 点评 做了 100 l 天然海水的实测，这在铀提取文献里很少见。可疑：作者自己也说只是实验室尺度，&quot;放大与长期运行验证仍需进行&quot;。">
+        <div class="rank"><b>B1</b><span class="sc">78</span></div>
+        <div class="pb">
+          <h3><a href="https://doi.org/10.1021/acsami.6c21699" target="_blank" rel="noopener">In Situ Grown β-Ketoenamine Covalent Organic Framework-Nanocellulose Membranes for Efficient Solar-Driven Uranium Recovery from Seawater</a></h3>
+          <div class="meta">
+            <span class="journal">ACS Appl. Mater. Interfaces</span>
+            <span class="dot">·</span><time datetime="2026-12-21">2026-12-21</time>
+            <a class="doi" href="https://doi.org/10.1021/acsami.6c21699" target="_blank" rel="noopener">DOI</a><span class="pill">⭐ 78</span>
+          </div>
+          <div class="meter" role="img" aria-label="主题 32 分（满分 35），方法 18 分（满分 20），期刊 8 分（满分 15），网络 5 分（满分 10），应用 8 分（满分 10），存档 7 分（满分 10）"><i style="width:32%;background:#0f766e" title="主题 32 / 35"></i><i style="width:18%;background:#2f8f83" title="方法 18 / 20"></i><i style="width:8%;background:#a9762b" title="期刊 8 / 15"></i><i style="width:5%;background:#c9a227" title="网络 5 / 10"></i><i style="width:8%;background:#6b7a8f" title="应用 8 / 10"></i><i style="width:7%;background:#9aa0a6" title="存档 7 / 10"></i></div><div class="dims">主题 32 · 方法 18 · 期刊 8 · 网络 5 · 应用 8 · 存档 7</div>
+          <dl class="notes"><div><dt>一句话</dt><dd>靠光催化从海水提铀：把 β-酮烯胺 COF 原位长在羧基化纳米纤维素上，热压成膜，既防 COF 团聚又保留光活性位点。</dd></div><div><dt>方法</dt><dd>Tp-TTA-CNCM1 膜；模拟太阳光、<strong>无牺牲剂</strong>；光催化还原路径富集铀。</dd></div><div><dt>结果</dt><dd>120 min 去除 98.4% 的 U(VI)，速率常数 0.050 min⁻¹，最大吸附 <strong>930.1 mg g⁻¹</strong>，分配系数 2.1×10⁵ mL g⁻¹；动态处理对加铀海水与真实废水回收率 83.3% / 95.0%；<strong>100 L 未加铀天然海水</strong> 7 天后吸附 9.90 mg g⁻¹，7 次循环仍 &gt;90% 去除；光照下大肠杆菌灭活 99.7%。</dd></div><div><dt>点评</dt><dd>做了 100 L 天然海水的实测，这在铀提取文献里很少见。可疑：作者自己也说只是实验室尺度，"放大与长期运行验证仍需进行"。</dd></div></dl>
+          <p class="src">来源：摘要（ACS 摘要被屏蔽，OpenAlex 还原）</p>
+        </div>
+      </article>
+      <article class="paper" data-col="B" data-search="b2 bioinspired polarization-guided nanochannels for piezo-photocatalytic uranium extraction from seawater acs appl. mater. interfaces 2026-12-21 摘要（acs 摘要被屏蔽，openalex 还原） 一句话 仿生介晶 zno（zno-m）：用**氧空位诱导的结构不对称**放大压电极化，在日照 + 海浪机械搅动同时作用下，把应变产生的局域电场当&quot;离子泵&quot;把 uo₂²⁺ 富集到界面。 方法 分级多孔介晶 zno；压电-光催化双路径；纳米通道靠电场驱动传质。 结果 天然海水 16 天吸附 **11.0 mg g⁻¹**。 点评 &quot;用海浪自己驱动传质&quot;这个想法漂亮，把海洋的机械能也利用起来。可疑：16 天 11 mg g⁻¹ 的速率与前一篇文章同平台的做法相比并不高，且没有循环数据。">
+        <div class="rank"><b>B2</b><span class="sc">74</span></div>
+        <div class="pb">
+          <h3><a href="https://doi.org/10.1021/acsami.6c20480" target="_blank" rel="noopener">Bioinspired Polarization-Guided Nanochannels for Piezo-Photocatalytic Uranium Extraction from Seawater</a></h3>
+          <div class="meta">
+            <span class="journal">ACS Appl. Mater. Interfaces</span>
+            <span class="dot">·</span><time datetime="2026-12-21">2026-12-21</time>
+            <a class="doi" href="https://doi.org/10.1021/acsami.6c20480" target="_blank" rel="noopener">DOI</a><span class="pill">⭐ 74</span>
+          </div>
+          <div class="meter" role="img" aria-label="主题 31 分（满分 35），方法 17 分（满分 20），期刊 8 分（满分 15），网络 5 分（满分 10），应用 7 分（满分 10），存档 6 分（满分 10）"><i style="width:31%;background:#0f766e" title="主题 31 / 35"></i><i style="width:17%;background:#2f8f83" title="方法 17 / 20"></i><i style="width:8%;background:#a9762b" title="期刊 8 / 15"></i><i style="width:5%;background:#c9a227" title="网络 5 / 10"></i><i style="width:7%;background:#6b7a8f" title="应用 7 / 10"></i><i style="width:6%;background:#9aa0a6" title="存档 6 / 10"></i></div><div class="dims">主题 31 · 方法 17 · 期刊 8 · 网络 5 · 应用 7 · 存档 6</div>
+          <dl class="notes"><div><dt>一句话</dt><dd>仿生介晶 ZnO（ZnO-M）：用<strong>氧空位诱导的结构不对称</strong>放大压电极化，在日照 + 海浪机械搅动同时作用下，把应变产生的局域电场当"离子泵"把 UO₂²⁺ 富集到界面。</dd></div><div><dt>方法</dt><dd>分级多孔介晶 ZnO；压电-光催化双路径；纳米通道靠电场驱动传质。</dd></div><div><dt>结果</dt><dd>天然海水 16 天吸附 <strong>11.0 mg g⁻¹</strong>。</dd></div><div><dt>点评</dt><dd>"用海浪自己驱动传质"这个想法漂亮，把海洋的机械能也利用起来。可疑：16 天 11 mg g⁻¹ 的速率与前一篇文章同平台的做法相比并不高，且没有循环数据。</dd></div></dl>
+          <p class="src">来源：摘要（ACS 摘要被屏蔽，OpenAlex 还原）</p>
+        </div>
+      </article></div>
+    </section>
+    <section class="col" id="col-c" style="--col:#9b3d5b">
+      <div class="col-head">
+        <span class="letter">C</span>
+        <div class="col-title"><h2>传统催化（热催化）</h2></div>
+        <span class="count">1 篇</span>
+      </div>
+      <div class="papers">
+      <article class="paper" data-col="C" data-search="c1 nonequilibrium thermal shock constructs homogeneous pd nanoparticle ensembles for robust methane combustion adv. funct. mater. 2026-12-21 摘要（wiley，openalex 还原） 一句话 贵金属催化剂的老矛盾：升温提活性，但同时 ostwald 熟化让颗粒长大；用**非平衡热冲击（nets）**的超快升/降温把&quot;成核后停止生长&quot;锁定住。 方法 pd/mfi 分子筛；nets 的升温速率、峰值温度、保温时间构成工艺窗口，控制 4.8 nm 均匀 pd 颗粒；后续 pd/pdoₓ 可逆动态重构。 结果 湿甲烷燃烧 t₅₀ = **334 °c**；**100 h 转化率 &gt;99%**；同样策略可推广到 pt、ir、rh 与常规 al₂o₃ 载体。 点评 把&quot;动力学控制&quot;从实验室技巧变成可转移的载体普适工艺，是这篇的价值。可疑：只有 100 h 的测试，实际燃气尾气含硫/水气的长期行为未知。">
+        <div class="rank"><b>C1</b><span class="sc">82</span></div>
+        <div class="pb">
+          <h3><a href="https://doi.org/10.1002/adfm.80397" target="_blank" rel="noopener">Nonequilibrium Thermal Shock Constructs Homogeneous Pd Nanoparticle Ensembles for Robust Methane Combustion</a></h3>
+          <div class="meta">
+            <span class="journal">Adv. Funct. Mater.</span>
+            <span class="dot">·</span><time datetime="2026-12-21">2026-12-21</time>
+            <a class="doi" href="https://doi.org/10.1002/adfm.80397" target="_blank" rel="noopener">DOI</a><span class="pill">⭐ 82</span>
+          </div>
+          <div class="meter" role="img" aria-label="主题 33 分（满分 35），方法 19 分（满分 20），期刊 9 分（满分 15），网络 5 分（满分 10），应用 8 分（满分 10），存档 8 分（满分 10）"><i style="width:33%;background:#0f766e" title="主题 33 / 35"></i><i style="width:19%;background:#2f8f83" title="方法 19 / 20"></i><i style="width:9%;background:#a9762b" title="期刊 9 / 15"></i><i style="width:5%;background:#c9a227" title="网络 5 / 10"></i><i style="width:8%;background:#6b7a8f" title="应用 8 / 10"></i><i style="width:8%;background:#9aa0a6" title="存档 8 / 10"></i></div><div class="dims">主题 33 · 方法 19 · 期刊 9 · 网络 5 · 应用 8 · 存档 8</div>
+          <dl class="notes"><div><dt>一句话</dt><dd>贵金属催化剂的老矛盾：升温提活性，但同时 Ostwald 熟化让颗粒长大；用<strong>非平衡热冲击（NETS）</strong>的超快升/降温把"成核后停止生长"锁定住。</dd></div><div><dt>方法</dt><dd>Pd/MFI 分子筛；NETS 的升温速率、峰值温度、保温时间构成工艺窗口，控制 4.8 nm 均匀 Pd 颗粒；后续 Pd/PdOₓ 可逆动态重构。</dd></div><div><dt>结果</dt><dd>湿甲烷燃烧 T₅₀ = <strong>334 °C</strong>；<strong>100 h 转化率 &gt;99%</strong>；同样策略可推广到 Pt、Ir、Rh 与常规 Al₂O₃ 载体。</dd></div><div><dt>点评</dt><dd>把"动力学控制"从实验室技巧变成可转移的载体普适工艺，是这篇的价值。可疑：只有 100 h 的测试，实际燃气尾气含硫/水气的长期行为未知。</dd></div></dl>
+          <p class="src">来源：摘要（Wiley，OpenAlex 还原）</p>
+        </div>
+      </article></div>
+    </section>
+    <section class="col" id="col-d" style="--col:#1f5c4c">
+      <div class="col-head">
+        <span class="letter">D</span>
+        <div class="col-title"><h2>材料合成</h2></div>
+        <span class="count">3 篇</span>
+      </div>
+      <div class="papers">
+      <article class="paper" data-col="D" data-search="d1 unveiling the complex structure of nu-88: a crystalline zeolite framework with several modes of intrinsic structural disorder jacs 2026-12-21 摘要（acs 摘要被屏蔽，openalex 还原） 一句话 nu-88 是一种已知了三十年却解不出结构的分子筛（因为它是无序纳米晶）；这篇用**像差校正 stem 成像 + ptychography + 拓扑建模**把结构定出来。 方法 akporiaye–price–shannon 拓扑建模 + 像差校正 stem/电子衍射模拟；a 型子胞含 122 个 t 位点，含平行 12r 与 10r 通道（直的或弯曲的）；b 型子胞有两种正交的结构块。 结果 揭示 2.5d 孔道体系：12r 直通道被 10r 通道相交；存在位置无序、4r 单元取向无序、层错三种无序模式；还首次给出外表面终止方式的直接成像。 点评 &quot;衍射解不出的结构，用电子 microscope 解&quot;——对以有序孔著称的分子筛来说，承认其本质无序是个大反转。能解释此前难以理解的催化/吸附性质。">
+        <div class="rank"><b>D1</b><span class="sc">87</span></div>
+        <div class="pb">
+          <h3><a href="https://scholar.google.com/scholar?q=Unveiling+the+Complex+Structure+of+NU-88%3A+A+Crystalline+Zeolite+Framework+with+Several+Modes+of+Intrinsic+Structural+Disorder" target="_blank" rel="noopener">Unveiling the Complex Structure of NU-88: A Crystalline Zeolite Framework with Several Modes of Intrinsic Structural Disorder</a></h3>
+          <div class="meta">
+            <span class="journal">JACS</span>
+            <span class="dot">·</span><time datetime="2026-12-21">2026-12-21</time>
+            <a class="doi" href="https://scholar.google.com/scholar?q=Unveiling+the+Complex+Structure+of+NU-88%3A+A+Crystalline+Zeolite+Framework+with+Several+Modes+of+Intrinsic+Structural+Disorder" target="_blank" rel="noopener">Scholar</a><span class="pill">⭐ 87</span>
+          </div>
+          <div class="meter" role="img" aria-label="主题 34 分（满分 35），方法 19 分（满分 20），期刊 15 分（满分 15），网络 5 分（满分 10），应用 5 分（满分 10），存档 9 分（满分 10）"><i style="width:34%;background:#0f766e" title="主题 34 / 35"></i><i style="width:19%;background:#2f8f83" title="方法 19 / 20"></i><i style="width:15%;background:#a9762b" title="期刊 15 / 15"></i><i style="width:5%;background:#c9a227" title="网络 5 / 10"></i><i style="width:5%;background:#6b7a8f" title="应用 5 / 10"></i><i style="width:9%;background:#9aa0a6" title="存档 9 / 10"></i></div><div class="dims">主题 34 · 方法 19 · 期刊 15 · 网络 5 · 应用 5 · 存档 9</div>
+          <dl class="notes"><div><dt>一句话</dt><dd>NU-88 是一种已知了三十年却解不出结构的分子筛（因为它是无序纳米晶）；这篇用<strong>像差校正 STEM 成像 + ptychography + 拓扑建模</strong>把结构定出来。</dd></div><div><dt>方法</dt><dd>Akporiaye–Price–Shannon 拓扑建模 + 像差校正 STEM/电子衍射模拟；A 型子胞含 122 个 T 位点，含平行 12R 与 10R 通道（直的或弯曲的）；B 型子胞有两种正交的结构块。</dd></div><div><dt>结果</dt><dd>揭示 2.5D 孔道体系：12R 直通道被 10R 通道相交；存在位置无序、4r 单元取向无序、层错三种无序模式；还首次给出外表面终止方式的直接成像。</dd></div><div><dt>点评</dt><dd>"衍射解不出的结构，用电子 microscope 解"——对以有序孔著称的分子筛来说，承认其本质无序是个大反转。能解释此前难以理解的催化/吸附性质。</dd></div></dl>
+          <p class="src">来源：摘要（ACS 摘要被屏蔽，OpenAlex 还原）</p>
+        </div>
+      </article>
+      <article class="paper" data-col="D" data-search="d2 microscopic mechanisms of pattern formation in 2d covalent organic frameworks via acid-catalyzed hydrolysis acs appl. mater. interfaces 2026-12-21 摘要（acs 摘要被屏蔽，openalex 还原） 一句话 仿&quot;化学放大光刻胶&quot;的思路，用全原子长时 md 模拟研究 2d cof 在酸催化水解下的图案形成机理，瞄准纳米级光刻。 方法 单晶 cof-18 å 与 becof-pp 体系的全原子 md（长时程）；考察跨孔扩散与反应动力学。 结果 cof 的孔道把跨孔扩散**限制住**，阴离子协同的酸在界面处产生一致向前的扩散前沿 → 反应边界同步推进 → 分子级平滑的图案边缘；但当扩散长度超过约 **0.5–1 个孔径**时，随机空位加速非均匀的酸渗透，平滑度被破坏。 点评 把&quot;为什么 cof 光刻能做多精细&quot;定量到一个 0.5–1 孔径的判据，对光刻材料设计很实用。当前仍是模拟层面。">
+        <div class="rank"><b>D2</b><span class="sc">75</span></div>
+        <div class="pb">
+          <h3><a href="https://scholar.google.com/scholar?q=Microscopic+Mechanisms+of+Pattern+Formation+in+2D+Covalent+Organic+Frameworks+via+Acid-Catalyzed+Hydrolysis" target="_blank" rel="noopener">Microscopic Mechanisms of Pattern Formation in 2D Covalent Organic Frameworks via Acid-Catalyzed Hydrolysis</a></h3>
+          <div class="meta">
+            <span class="journal">ACS Appl. Mater. Interfaces</span>
+            <span class="dot">·</span><time datetime="2026-12-21">2026-12-21</time>
+            <a class="doi" href="https://scholar.google.com/scholar?q=Microscopic+Mechanisms+of+Pattern+Formation+in+2D+Covalent+Organic+Frameworks+via+Acid-Catalyzed+Hydrolysis" target="_blank" rel="noopener">Scholar</a><span class="pill">⭐ 75</span>
+          </div>
+          <div class="meter" role="img" aria-label="主题 32 分（满分 35），方法 18 分（满分 20），期刊 8 分（满分 15），网络 5 分（满分 10），应用 5 分（满分 10），存档 7 分（满分 10）"><i style="width:32%;background:#0f766e" title="主题 32 / 35"></i><i style="width:18%;background:#2f8f83" title="方法 18 / 20"></i><i style="width:8%;background:#a9762b" title="期刊 8 / 15"></i><i style="width:5%;background:#c9a227" title="网络 5 / 10"></i><i style="width:5%;background:#6b7a8f" title="应用 5 / 10"></i><i style="width:7%;background:#9aa0a6" title="存档 7 / 10"></i></div><div class="dims">主题 32 · 方法 18 · 期刊 8 · 网络 5 · 应用 5 · 存档 7</div>
+          <dl class="notes"><div><dt>一句话</dt><dd>仿"化学放大光刻胶"的思路，用全原子长时 MD 模拟研究 2D COF 在酸催化水解下的图案形成机理，瞄准纳米级光刻。</dd></div><div><dt>方法</dt><dd>单晶 COF-18 Å 与 BECOF-PP 体系的全原子 MD（长时程）；考察跨孔扩散与反应动力学。</dd></div><div><dt>结果</dt><dd>COF 的孔道把跨孔扩散<strong>限制住</strong>，阴离子协同的酸在界面处产生一致向前的扩散前沿 → 反应边界同步推进 → 分子级平滑的图案边缘；但当扩散长度超过约 <strong>0.5–1 个孔径</strong>时，随机空位加速非均匀的酸渗透，平滑度被破坏。</dd></div><div><dt>点评</dt><dd>把"为什么 COF 光刻能做多精细"定量到一个 0.5–1 孔径的判据，对光刻材料设计很实用。当前仍是模拟层面。</dd></div></dl>
+          <p class="src">来源：摘要（ACS 摘要被屏蔽，OpenAlex 还原）</p>
+        </div>
+      </article>
+      <article class="paper" data-col="D" data-search="d3 morphology-programmable one-step synthesis of 1t′-mos2 for high-performance electrochemical gating in organic transistors acs appl. mater. interfaces 2026-12-22 摘要（acs 摘要被屏蔽，openalex 还原） 一句话 常规水热用硫脲/硫代乙酰胺会&quot;硫得太快&quot;只能得到 2h-mos₂；改用**二苄基二硫醚**当硫源、加聚苯乙烯磺酸盐当形貌导向剂，一步得到高纯 1t′ 相的规整微米盘。 方法 一步水热 → 堆叠片 → 剥离成 3–4 nm 薄、厚度分布窄的 1t′ 纳米片；作有机晶体管的栅极材料。 结果 相比 ag/agcl 栅极，开关比高 **2 个数量级**、阈值电压更低；关键是 1t′ 相在空气中稳定。 点评 亚稳 1t′ 相的高纯、可控形貌合成一直是难点；用&quot;慢硫源 + 聚电解质&quot;的简单组合达成。可疑：实验细节（产率、相纯度定量）摘要未给。">
+        <div class="rank"><b>D3</b><span class="sc">74</span></div>
+        <div class="pb">
+          <h3><a href="https://scholar.google.com/scholar?q=Morphology-Programmable+One-Step+Synthesis+of+1T%E2%80%B2-MoS2+for+High-Performance+Electrochemical+Gating+in+Organic+Transistors" target="_blank" rel="noopener">Morphology-Programmable One-Step Synthesis of 1T′-MoS2 for High-Performance Electrochemical Gating in Organic Transistors</a></h3>
+          <div class="meta">
+            <span class="journal">ACS Appl. Mater. Interfaces</span>
+            <span class="dot">·</span><time datetime="2026-12-22">2026-12-22</time>
+            <a class="doi" href="https://scholar.google.com/scholar?q=Morphology-Programmable+One-Step+Synthesis+of+1T%E2%80%B2-MoS2+for+High-Performance+Electrochemical+Gating+in+Organic+Transistors" target="_blank" rel="noopener">Scholar</a><span class="pill">⭐ 74</span>
+          </div>
+          <div class="meter" role="img" aria-label="主题 31 分（满分 35），方法 17 分（满分 20），期刊 8 分（满分 15），网络 5 分（满分 10），应用 6 分（满分 10），存档 7 分（满分 10）"><i style="width:31%;background:#0f766e" title="主题 31 / 35"></i><i style="width:17%;background:#2f8f83" title="方法 17 / 20"></i><i style="width:8%;background:#a9762b" title="期刊 8 / 15"></i><i style="width:5%;background:#c9a227" title="网络 5 / 10"></i><i style="width:6%;background:#6b7a8f" title="应用 6 / 10"></i><i style="width:7%;background:#9aa0a6" title="存档 7 / 10"></i></div><div class="dims">主题 31 · 方法 17 · 期刊 8 · 网络 5 · 应用 6 · 存档 7</div>
+          <dl class="notes"><div><dt>一句话</dt><dd>常规水热用硫脲/硫代乙酰胺会"硫得太快"只能得到 2H-MoS₂；改用<strong>二苄基二硫醚</strong>当硫源、加聚苯乙烯磺酸盐当形貌导向剂，一步得到高纯 1T′ 相的规整微米盘。</dd></div><div><dt>方法</dt><dd>一步水热 → 堆叠片 → 剥离成 3–4 nm 薄、厚度分布窄的 1T′ 纳米片；作有机晶体管的栅极材料。</dd></div><div><dt>结果</dt><dd>相比 Ag/AgCl 栅极，开关比高 <strong>2 个数量级</strong>、阈值电压更低；关键是 1T′ 相在空气中稳定。</dd></div><div><dt>点评</dt><dd>亚稳 1T′ 相的高纯、可控形貌合成一直是难点；用"慢硫源 + 聚电解质"的简单组合达成。可疑：实验细节（产率、相纯度定量）摘要未给。</dd></div></dl>
+          <p class="src">来源：摘要（ACS 摘要被屏蔽，OpenAlex 还原）</p>
+        </div>
+      </article></div>
+    </section>
+    <section class="col" id="col-e" style="--col:#1f5c4c">
+      <div class="col-head">
+        <span class="letter">E</span>
+        <div class="col-title"><h2>有机合成</h2></div>
+        <span class="count">2 篇</span>
+      </div>
+      <div class="papers">
+      <article class="paper" data-col="E" data-search="e1 synergistic catalysis enables chemoselective asymmetric carbene n–h insertion of functionalized anilines nat. commun. 2026-12-21 摘要 一句话 苯胺上既有 n–h 又有**未保护的醇羟基**时，卡宾该插到哪？用 ru(ii)/手性 n,o-有机催化的协同体系，化学选择性只走 n–h 插入。 方法 ru(ii) + 手性 n,o-双功能有机催化剂协同；还开发了同一催化剂的**蓝光驱动**光化学版本，对金属催化不适用的底物有效。 结果 中等至高对映选择性、高化学选择性；温和条件下把游离羟基苯胺直接转成 n-芳基 α-氨基酸衍生物。 点评 无保护基团的选择性问题在药物合成里很实际；&quot;金属 + 有机小分子&quot;协同加光化学备选方案，实用性强。">
+        <div class="rank"><b>E1</b><span class="sc">86</span></div>
+        <div class="pb">
+          <h3><a href="https://scholar.google.com/scholar?q=Synergistic+catalysis+enables+chemoselective+asymmetric+carbene+N%E2%80%93H+insertion+of+functionalized+anilines" target="_blank" rel="noopener">Synergistic catalysis enables chemoselective asymmetric carbene N–H insertion of functionalized anilines</a></h3>
+          <div class="meta">
+            <span class="journal">Nat. Commun.</span>
+            <span class="dot">·</span><time datetime="2026-12-21">2026-12-21</time>
+            <a class="doi" href="https://scholar.google.com/scholar?q=Synergistic+catalysis+enables+chemoselective+asymmetric+carbene+N%E2%80%93H+insertion+of+functionalized+anilines" target="_blank" rel="noopener">Scholar</a><span class="pill">⭐ 86</span>
+          </div>
+          <div class="meter" role="img" aria-label="主题 34 分（满分 35），方法 19 分（满分 20），期刊 13 分（满分 15），网络 5 分（满分 10），应用 6 分（满分 10），存档 9 分（满分 10）"><i style="width:34%;background:#0f766e" title="主题 34 / 35"></i><i style="width:19%;background:#2f8f83" title="方法 19 / 20"></i><i style="width:13%;background:#a9762b" title="期刊 13 / 15"></i><i style="width:5%;background:#c9a227" title="网络 5 / 10"></i><i style="width:6%;background:#6b7a8f" title="应用 6 / 10"></i><i style="width:9%;background:#9aa0a6" title="存档 9 / 10"></i></div><div class="dims">主题 34 · 方法 19 · 期刊 13 · 网络 5 · 应用 6 · 存档 9</div>
+          <dl class="notes"><div><dt>一句话</dt><dd>苯胺上既有 N–H 又有<strong>未保护的醇羟基</strong>时，卡宾该插到哪？用 Ru(II)/手性 N,O-有机催化的协同体系，化学选择性只走 N–H 插入。</dd></div><div><dt>方法</dt><dd>Ru(II) + 手性 N,O-双功能有机催化剂协同；还开发了同一催化剂的<strong>蓝光驱动</strong>光化学版本，对金属催化不适用的底物有效。</dd></div><div><dt>结果</dt><dd>中等至高对映选择性、高化学选择性；温和条件下把游离羟基苯胺直接转成 N-芳基 α-氨基酸衍生物。</dd></div><div><dt>点评</dt><dd>无保护基团的选择性问题在药物合成里很实际；"金属 + 有机小分子"协同加光化学备选方案，实用性强。</dd></div></dl>
+          <p class="src">来源：摘要</p>
+        </div>
+      </article>
+      <article class="paper" data-col="E" data-search="e2 highly β-selective synthesis of 2-deoxy n- and c-glycosides via photoredox/cobalt catalysis: total synthesis of streptcytosine g org. lett. 2026-12-21 摘要（acs 摘要被屏蔽，openalex 还原） 一句话 用光氧化还原/钴催化的&quot;自由基-极性交叉&quot;策略，从易得的糖烯直接做 β-选择性 2-脱氧 n-糖苷与 c-糖苷，并用它完成 streptcytosine g 的全合成。 方法 光氧化还原/钴催化；自由基-极性交叉；可用于复杂糖类底物的后期糖苷化。 结果 高 β 选择性；天然产物 streptcytosine g 的全合成作为应用验证。 点评 与 12-19 那篇 α/β 分叉的糖苷化出自同一课题组方向，是&quot;光/钴&quot;体系在糖化学上的连续输出。局限：短通讯，选择性数据简略。">
+        <div class="rank"><b>E2</b><span class="sc">70</span></div>
+        <div class="pb">
+          <h3><a href="https://scholar.google.com/scholar?q=Highly+%CE%B2-Selective+Synthesis+of+2-Deoxy+N-+and+C-Glycosides+via+Photoredox%2FCobalt+Catalysis%3A+Total+Synthesis+of+Streptcytosine+G" target="_blank" rel="noopener">Highly β-Selective Synthesis of 2-Deoxy N- and C-Glycosides via Photoredox/Cobalt Catalysis: Total Synthesis of Streptcytosine G</a></h3>
+          <div class="meta">
+            <span class="journal">Org. Lett.</span>
+            <span class="dot">·</span><time datetime="2026-12-21">2026-12-21</time>
+            <a class="doi" href="https://scholar.google.com/scholar?q=Highly+%CE%B2-Selective+Synthesis+of+2-Deoxy+N-+and+C-Glycosides+via+Photoredox%2FCobalt+Catalysis%3A+Total+Synthesis+of+Streptcytosine+G" target="_blank" rel="noopener">Scholar</a><span class="pill">⭐ 70</span>
+          </div>
+          <div class="meter" role="img" aria-label="主题 31 分（满分 35），方法 16 分（满分 20），期刊 8 分（满分 15），网络 5 分（满分 10），应用 4 分（满分 10），存档 6 分（满分 10）"><i style="width:31%;background:#0f766e" title="主题 31 / 35"></i><i style="width:16%;background:#2f8f83" title="方法 16 / 20"></i><i style="width:8%;background:#a9762b" title="期刊 8 / 15"></i><i style="width:5%;background:#c9a227" title="网络 5 / 10"></i><i style="width:4%;background:#6b7a8f" title="应用 4 / 10"></i><i style="width:6%;background:#9aa0a6" title="存档 6 / 10"></i></div><div class="dims">主题 31 · 方法 16 · 期刊 8 · 网络 5 · 应用 4 · 存档 6</div>
+          <dl class="notes"><div><dt>一句话</dt><dd>用光氧化还原/钴催化的"自由基-极性交叉"策略，从易得的糖烯直接做 β-选择性 2-脱氧 N-糖苷与 C-糖苷，并用它完成 streptcytosine G 的全合成。</dd></div><div><dt>方法</dt><dd>光氧化还原/钴催化；自由基-极性交叉；可用于复杂糖类底物的后期糖苷化。</dd></div><div><dt>结果</dt><dd>高 β 选择性；天然产物 streptcytosine G 的全合成作为应用验证。</dd></div><div><dt>点评</dt><dd>与 12-19 那篇 α/β 分叉的糖苷化出自同一课题组方向，是"光/钴"体系在糖化学上的连续输出。局限：短通讯，选择性数据简略。</dd></div></dl>
+          <p class="src">来源：摘要（ACS 摘要被屏蔽，OpenAlex 还原）</p>
+        </div>
+      </article></div>
+    </section>
+
+    <section class="block" id="trends">
+      <h2 class="bt"><span class="bt-ic">📈</span>跨栏趋势<span class="bt-n">3 条</span></h2>
+      <ol class="trends"><li><span class="n">01</span><p><strong>用算法替代长周期实验</strong>：A1 用早期运行数据预测上千小时的电解寿命——这是数据驱动方法第一次真正进入"耐久性"这个最花钱的环节。</p></li><li><span class="n">02</span><p><strong>"孔隙里的传质/扩散"被认真建模</strong>：D2 算出 COF 光刻的 0.5–1 孔径判据；B 栏两篇铀提取也都在解决"离子怎么被输运到活性位"。</p></li><li><span class="n">03</span><p><strong>无序/亚稳结构的表征与合成双线并进</strong>：D1 用 STEM 解出无序分子筛 NU-88 的结构、D3 一步合成亚稳 1T′-MoS₂——过去"难表征/难做纯"的体系在被逐一攻克。</p></li></ol>
+    </section>
+
+    <section class="block" id="watch">
+      <h2 class="bt"><span class="bt-ic">👀</span>未入栏但值得看<span class="bt-n">5 篇</span></h2>
+      <ul class="watch"><li><a href="https://scholar.google.com/scholar?q=Photon-Energy-Programmable+Subnanometric+Electron+Birth-Site+Control" target="_blank" rel="noopener"><em>Photon-Energy-Programmable Subnanometric Electron Birth-Site Control</em></a><span class="wt">Nat. Commun.</span></li><li><a href="https://scholar.google.com/scholar?q=Iron-Catalyzed+Multiphase+Redox+of+NO%E2%82%82+and+SO%E2%82%82+Boosts+the+Synchronous+Growth+of+Sulfate+and+HONO" target="_blank" rel="noopener"><em>Iron-Catalyzed Multiphase Redox of NO₂ and SO₂ Boosts the Synchronous Growth of Sulfate and HONO</em></a><span class="wt">JACS</span></li><li><a href="https://scholar.google.com/scholar?q=Rovibrational+Dynamics+in+Strongly+Coupled+Gas-Phase+Methane" target="_blank" rel="noopener"><em>Rovibrational Dynamics in Strongly Coupled Gas-Phase Methane</em></a><span class="wt">JACS</span></li><li><a href="https://scholar.google.com/scholar?q=Conformational+Reconfiguration+of+Helical+Molecules+With+Tunable+Molecular+Conductance" target="_blank" rel="noopener"><em>Conformational Reconfiguration of Helical Molecules With Tunable Molecular Conductance</em></a><span class="wt">Adv. Funct. Mater.</span></li><li><a href="https://scholar.google.com/scholar?q=Halogen-Additive-Free+Cosolvent+Electrolyte+Design+for+Six-Electron+Aqueous+Zn%7C%7CI%E2%82%82+Batteries" target="_blank" rel="noopener"><em>Halogen-Additive-Free Cosolvent Electrolyte Design for Six-Electron Aqueous Zn||I₂ Batteries</em></a><span class="wt">Nat. Commun.</span></li></ul>
+    </section>
+
+    <section class="block" id="health">
+      <h2 class="bt"><span class="bt-ic">📌</span>数据健康度</h2>
+      <div class="table-wrap"><table><thead><tr><th>源</th><th>状态</th></tr></thead><tbody><tr><td>OpenAlex ISSN 直连</td><td><span class="dotstat "></span>正常；12-21～12-23 仅 178 篇（圣诞前夜，新文量下滑）</td></tr><tr><td>关键词检索端点</td><td><span class="dotstat "></span>未使用（避开 429）</td></tr><tr><td>本期结构</td><td><span class="dotstat "></span>30 天窗口 + 去重；五栏 1–3 篇</td></tr></tbody></table></div>
+      
+    </section>
+
+      <p class="empty" id="empty" hidden>没有匹配的条目 —— 按 <kbd>Esc</kbd> 清空筛选。</p>
+    </div>
+  </div>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div class="foot-l"><b>wenxian</b> · 文献日报归档 · <a href="./digests/2026-12-23.md">Markdown 原文</a></div>
+    <div class="foot-r">OpenAlex / arXiv · 摘要级速览，未做全文核实 · <a href="https://github.com/xia1137/daily-lit-digest">GitHub</a></div>
+  </div>
+</footer>
+
+<script>
+(function () {
+  var q = document.getElementById('q');
+  var papers = Array.prototype.slice.call(document.querySelectorAll('.paper'));
+  var cols = Array.prototype.slice.call(document.querySelectorAll('.col'));
+  var empty = document.getElementById('empty');
+  var bar = document.getElementById('bar');
+
+  function apply() {
+    var term = q.value.trim().toLowerCase();
+    var visible = 0;
+    papers.forEach(function (p) {
+      var hit = !term || (p.getAttribute('data-search') || '').indexOf(term) !== -1;
+      p.hidden = !hit;
+      if (hit) visible++;
+    });
+    cols.forEach(function (c) {
+      var all = c.querySelectorAll('.paper');
+      var n = c.querySelectorAll('.paper:not([hidden])');
+      var counter = c.querySelector('.count');
+      if (counter) {
+        counter.textContent = term ? (n.length + ' / ' + all.length + ' 篇') : (all.length + ' 篇');
+      }
+      c.classList.toggle('no-hit', !!term && n.length === 0);
+    });
+    if (empty) empty.hidden = visible > 0;
+  }
+
+  if (q) {
+    q.addEventListener('input', apply);
+    document.addEventListener('keydown', function (e) {
+      var typing = /^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement.tagName);
+      if (e.key === '/' && !typing) { e.preventDefault(); q.focus(); }
+      if (e.key === 'Escape' && document.activeElement === q) {
+        q.value = ''; apply(); q.blur();
+      }
+    });
+  }
+
+  var links = Array.prototype.slice.call(
+    document.querySelectorAll('.jump a[href^="#"], .rail a[href^="#"], .mnav-list a[href^="#"]')
+  ).filter(function (a) { return a.getAttribute('href') !== '#main'; });
+  var targets = links.map(function (a) { return document.querySelector(a.getAttribute('href')); });
+  function mark(id) {
+    links.forEach(function (a) { a.classList.toggle('active', a.getAttribute('href') === '#' + id); });
+  }
+  if ('IntersectionObserver' in window) {
+    var obs = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) { if (en.isIntersecting) mark(en.target.id); });
+    }, { rootMargin: '-15% 0px -70% 0px' });
+    targets.forEach(function (t) { if (t) obs.observe(t); });
+  }
+
+  // 手机版「目录」浮层：点条目后自动收起，点空白处也收起
+  var mnav = document.getElementById('mnav');
+  if (mnav) {
+    mnav.querySelectorAll('a').forEach(function (a) {
+      a.addEventListener('click', function () { mnav.removeAttribute('open'); });
+    });
+    document.addEventListener('click', function (e) {
+      if (mnav.open && !mnav.contains(e.target)) mnav.removeAttribute('open');
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && mnav.open) mnav.removeAttribute('open');
+    });
+  }
+
+  var ticking = false;
+  function progress() {
+    var h = document.documentElement;
+    var max = h.scrollHeight - h.clientHeight;
+    bar.style.transform = 'scaleX(' + (max > 0 ? Math.min(1, h.scrollTop / max) : 0) + ')';
+    ticking = false;
+  }
+  window.addEventListener('scroll', function () {
+    if (!ticking) { ticking = true; window.requestAnimationFrame(progress); }
+  }, { passive: true });
+  progress();
+})();
+</script>
+</body>
+</html>
