@@ -1,0 +1,361 @@
+{
+  "date": "2026-12-24",
+  "weekday": "星期四",
+  "title": "文献日报 · 2026-12-24",
+  "stats": {
+    "candidates": 165,
+    "selected": 40,
+    "average": "77.5",
+    "best": 89
+  },
+  "sections": [
+    {
+      "letter": "A",
+      "name": "电化学催化",
+      "desc": "",
+      "papers": [
+        {
+          "id": "A1",
+          "title": "Intrinsic Surface Stratification Enables Reconstruction-Mediated Sulfur Reduction on High-Entropy MXenes",
+          "journal": "JACS",
+          "date": "2026-12-22",
+          "score": 89,
+          "dims": [
+            34,
+            19,
+            15,
+            5,
+            7,
+            9
+          ],
+          "notes": {
+            "一句话": "Li–S 电池的 Li₂S₄→Li₂S 转化慢，到底卡在哪一步、为什么高熵 MXene 能催化？这篇用**反应网络枚举 + 机器学习筛选**把问题算清楚了。",
+            "方法": "TiVNbMo 基高熵 MXenes；枚举 158 条反应路径、9 个中间体；拓扑轨道分析；机器学习筛选 3840 种候选后独立 DFT 验证。",
+            "结果": "决速瓶颈不是通常强调的电化学嵌锂，而是 **Li₃S₂ 分解析出 LiS/Li₂S 的化学键断裂重组**；减轻该瓶颈的机理是**元素依赖的表面分层**——Ti/Nb 在近表面处被吸附质\"拉出\"，形成凸起的金属–硫基元稳定中间体；该规律在全部 **126 种等原子**组合中都成立；据吸附能可给出 R²=**0.94** 的描述符，筛出 8 个高优先级候选并通过验证。",
+            "点评": "从机理到描述符再到筛选，完整闭环，且直接给出\"什么元素该放在表面\"的设计原则。**本期最高分。**"
+          },
+          "source": "摘要（ACS 摘要被屏蔽，OpenAlex 还原）"
+        },
+        {
+          "id": "A2",
+          "title": "Capturing Copper at the Atomic Limit: Fast Laser-Induced Graphene Single-Atom Catalysts for CO2 Conversion to Value-Added Products",
+          "journal": "Adv. Funct. Mater.",
+          "date": "2026-12-22",
+          "score": 78,
+          "dims": [
+            32,
+            17,
+            9,
+            5,
+            8,
+            7
+          ],
+          "notes": {
+            "一句话": "用**超快激光诱导石墨烯（LIG）**一步同时完成\"石墨化 + Cu²⁺ 还原 + 单原子锚定\"，不需要复杂的后处理。",
+            "方法": "激光诱导石墨烯中嵌入 Cu 单原子；光谱 + 结构表征确认原子级分散与强金属–碳作用。",
+            "结果": "~1 wt% Cu 下 CO₂ 还原：Faradaic 效率 **84%**（CO + 乙酸/甲酸类产物），−1.14 V vs Ag/AgCl 时电流密度约 −10 mA cm⁻²；稳定性良好。",
+            "点评": "一步法快速制造单原子催化电极的工艺路线，可扩展性值得关注。可疑：产物选择性拆解（CO vs 乙酸 vs 甲酸）摘要里没有给全，\"84% FE\"对应哪个产物需查原文。"
+          },
+          "source": "摘要（Wiley，OpenAlex 还原）"
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "name": "光催化",
+      "desc": "",
+      "papers": [
+        {
+          "id": "B1",
+          "title": "A Single Dual-Functional Hydrophobic Polyimide/Gallium Oxide Composite Overlayer Enables Stable and Efficient Cu2O Photocathodes for Solar Hydrogen Production",
+          "journal": "ACS Appl. Mater. Interfaces",
+          "date": "2026-12-23",
+          "score": 76,
+          "dims": [
+            31,
+            17,
+            8,
+            5,
+            8,
+            7
+          ],
+          "notes": {
+            "一句话": "Cu₂O 光阴极好但易光腐蚀；传统保护要 ALD 多层膜（贵、难放大），这里用**溶液法单层 PI–Ga₂O₃ 复合覆盖层**一箭双雕。",
+            "方法": "无氟 BPADA–TrMPD 聚酰亚胺 + Ga₂O₃ 纳米颗粒：PI 作疏水保护基质（钝化表面态、阻水），n 型 Ga₂O₃ 提供电子传输通道。",
+            "结果": "光电流 **3.3 mA cm⁻² @ 0 V_RHE**（比裸 Cu₂O 提高约 5 倍）；0 V_RHE 连续光照 **24 h** 稳定、法拉第效率近 1；电荷转移比裸 Cu₂O 高 3 倍（IMPS 佐证）；配 BiVO₄ 光阳极实现无辅助全分解，**STH 1.0%**（斩光下）。",
+            "点评": "用\"一层复合膜\"代替 ALD 叠层，成本与工艺上都有吸引力。可疑：24 h 仍偏短；1.0% STH 距实用仍有距离。"
+          },
+          "source": "摘要（ACS 摘要被屏蔽，OpenAlex 还原）"
+        },
+        {
+          "id": "B2",
+          "title": "Bismuth-based photocatalysts for nitrogen fixation: advances and perspectives",
+          "journal": "Chem. Commun.",
+          "date": "2026-12-22",
+          "score": 71,
+          "dims": [
+            31,
+            15,
+            7,
+            5,
+            5,
+            8
+          ],
+          "notes": {
+            "一句话": "综述：铋基光催化剂固氮的进展——Aurivillius 相氧化物、卤氧化铋、BiVO₄、Bi₂Sn₂O₇ 等体系，以及掺杂/异质结/缺陷/形貌调控等策略。",
+            "方法": "系统性文献综述；重点讨论活性位点识别、反应路径调控与全反应协同利用这三大挑战。",
+            "点评": "铋基材料在固氮领域的方向校准型综述，适合作为入门与选题参考。"
+          },
+          "source": "摘要（RSC）"
+        },
+        {
+          "id": "B3",
+          "title": "Biomimetic pyrene-alkyne-porphyrin-based covalent organic frameworks for boosting H2O2 photosynthesis and oxidative upgrading of chemicals",
+          "journal": "Chem. Commun.",
+          "date": "2026-12-22",
+          "score": 68,
+          "dims": [
+            30,
+            15,
+            7,
+            5,
+            5,
+            6
+          ],
+          "notes": {
+            "一句话": "把**芘–炔光敏单元**与**卟啉催化中心**集成到同一个 COF 里，模拟自然光合作用：光产 H₂O₂ 的同时做化学品氧化升级。",
+            "方法": "仿生 COF；光敏与催化中心一体。",
+            "结果": "摘要极短——仅说明\"H₂O₂ 光合与氧化升级均提升\"，未给具体数值。引用前需查全文。"
+          },
+          "source": "摘要（RSC，摘要信息有限）"
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "name": "传统催化（热催化）",
+      "desc": "",
+      "papers": [
+        {
+          "id": "C1",
+          "title": "Revealing Phase-Controlled Surface Structure in PtNi Nanocatalysts via In Situ Gas-Cell Transmission Electron Microscopy",
+          "journal": "JACS",
+          "date": "2026-12-22",
+          "score": 89,
+          "dims": [
+            34,
+            19,
+            15,
+            5,
+            7,
+            9
+          ],
+          "notes": {
+            "一句话": "PtNi 纳米催化剂有两种晶相（无序 A1 vs 有序 L1₀），性能不同但不知道表面发生了什么。用**原位气氛池 TEM**在 550 °C 的\"超干重整\"（DRM+RWGS）反应气氛里直接看。",
+            "方法": "原子分辨原位 gas-cell TEM；faceted PtNi 纳米颗粒；DFT 计算辅助。",
+            "结果": "无序 A1-PtNi 在反应中发生显著的 Ni 偏析并在表面**积碳**；有序 L1₀-PtNi 的 {111} 晶面对 Ni 偏析有**显著抵抗**，结构\"刚硬\"——把 CH₄ 活化表观能垒比无序相**低约 27 kJ mol⁻¹**。",
+            "点评": "直接拍到\"晶相有序度→抗重构→抗积碳\"的因果链，是原位电镜在催化里最有说服力的一类工作。"
+          },
+          "source": "摘要（ACS 摘要被屏蔽，OpenAlex 还原）"
+        },
+        {
+          "id": "C2",
+          "title": "Mechanistic design principles for homogeneous methane-to-methanol oxidation",
+          "journal": "Chem. Commun.",
+          "date": "2026-12-22",
+          "score": 77,
+          "dims": [
+            33,
+            17,
+            7,
+            5,
+            6,
+            9
+          ],
+          "notes": {
+            "一句话": "综述：均相甲烷制甲醇——重点在热体系的 Pt/Pd/Rh/Fe 分子催化剂如何通过控制 C–H 活化、氧原子转移、**甲醇保护**来对抗高活性-低选择性。",
+            "方法": "综述，覆盖动力学分析、同位素标记、光谱与计算；讨论配体环境、活性位几何、氧化还原性质、第二配位层效应。",
+            "结果": "无新数据；总结催化剂设计原理与当前局限。",
+            "点评": "对均相甲烷活化入门者是一份好地图，尤其\"甲醇保护策略\"一节。"
+          },
+          "source": "摘要（RSC）"
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "name": "材料合成",
+      "desc": "",
+      "papers": [
+        {
+          "id": "D1",
+          "title": "Diboride-Derived Boron Templates for Borophene: Metal-Tunable Interfaces and Precursor Response to Metal Extraction",
+          "journal": "JACS",
+          "date": "2026-12-22",
+          "score": 86,
+          "dims": [
+            33,
+            19,
+            15,
+            5,
+            5,
+            9
+          ],
+          "notes": {
+            "一句话": "硼烯（borophene）的结构对衬底极敏感；这篇系统算 21 种 B 端基的 MB₂ 派生体系，并实验检验\"脱金属后能否得到有序硼烯\"。",
+            "方法": "21 种 MB₂ 派生硼层的 DFT 结构/电子分析；MgB₂ 派生样品做质子辅助离子交换处理，用 XPS、XRD 检验。",
+            "结果": "多数构型中 B 接触层电子富集、上层几乎无净偏电子；但 MgB₂ 经处理后 **Mg 1s XPS 信号消失、母相衍射峰消失**，得到的却主要是无序材料（仅局部有 β₁₂ 样周期）——说明要得到**有序**硼烯，脱金属时的结构控制至关重要；MgB₂ 因上层硼的抗偏析性最低被列为最值得继续研究的候选。",
+            "点评": "对\"硼烯如何从模板上长出来\"的界面物理化学给出了清晰的判据。当前多为计算+初探实验，离可控合成还有距离。"
+          },
+          "source": "摘要（ACS 摘要被屏蔽，OpenAlex 还原）"
+        },
+        {
+          "id": "D2",
+          "title": "Single crystallinity suppresses structural and compositional rearrangement in mesoporous high-entropy alloys",
+          "journal": "Chem. Commun.",
+          "date": "2026-12-22",
+          "score": 72,
+          "dims": [
+            31,
+            16,
+            7,
+            5,
+            6,
+            7
+          ],
+          "notes": {
+            "一句话": "中空/介孔高熵合金在 200 °C 湿空气中老化：多晶与单晶都保持整体形貌，但**多晶的微晶晶粒会发生结构与组成的重排**，单晶基本保住结晶骨架。",
+            "方法": "TEM 观察老化前后的多晶与单晶介孔高熵合金。",
+            "结果": "形貌都保持；多晶发生晶粒尺度的结构/成分重排，单晶则保持完整。",
+            "点评": "\"单晶性 = 稳定性\"在中空高熵合金上的直接证据；对高熵催化剂的耐久性设计有参考价值。局限：短通讯，元素迁移的定量数据未给。"
+          },
+          "source": "摘要（RSC）"
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "name": "有机合成",
+      "desc": "",
+      "papers": [
+        {
+          "id": "E1",
+          "title": "Divergent Formal Two-Carbon Insertion of Alcohols",
+          "journal": "ACS Catal.",
+          "date": "2026-12-22",
+          "score": 85,
+          "dims": [
+            34,
+            19,
+            12,
+            5,
+            7,
+            8
+          ],
+          "notes": {
+            "一句话": "醇的\"同系化 +2 碳\"一直缺通用方法；把光催化 C–O 键断裂（自由基）与乙烯基锍盐（极性试剂）接力，伯/仲/叔醇都能做。",
+            "方法": "光催化自由基 C–O 断裂 + 乙烯基锍盐亲核取代 → 形式两碳插入；也能做形式三碳插入；分子内版本从氨基醇合成取代吡咯烷/哌啶。",
+            "结果": "容忍烯、酯、氨基甲酸酯、缩醛等复杂官能团；3 步内完成 fluspirilene、pimozide、lidoflazine 的快速合成（以 2,2-双(4-氟苯基)乙醇为共同中间体）。",
+            "点评": "\"自由基–极性接力\"这个组合把醇的碳链延长变成模块化操作，对药物后期修饰很实用。是本期有机方向最扎实的一篇。"
+          },
+          "source": "摘要（ACS 摘要被屏蔽，OpenAlex 还原）"
+        },
+        {
+          "id": "E2",
+          "title": "Rhodium-catalyzed chemodivergent C4-methacrylation and C4–C5-annulation of indoles with α-methylene-β-lactones",
+          "journal": "Chem. Commun.",
+          "date": "2026-12-22",
+          "score": 70,
+          "dims": [
+            31,
+            16,
+            7,
+            5,
+            5,
+            6
+          ],
+          "notes": {
+            "一句话": "吲哚的 C4 位官能化一向难做；用 Rh(III) 催化 + α-亚甲基-β-内酯，通过调条件（Lewis 酸/TFE 还是氧化剂/叔戊醇/升温）得到 C4-甲基丙烯酰化或 C4–C5 环化两种产物。",
+            "方法": "Rh(III) 催化条件分叉；克级放大；产物可进一步衍生化；机理有支持。",
+            "点评": "条件依赖的发散性官能化设计巧妙。局限：短通讯，选择性与产率范围未展开。"
+          },
+          "source": "摘要（RSC）"
+        },
+        {
+          "id": "E3",
+          "title": "Copper-catalyzed alkynylboration of allenes: access to boryl-substituted Z-1,4-enynes",
+          "journal": "Chem. Commun.",
+          "date": "2026-12-22",
+          "score": 69,
+          "dims": [
+            30,
+            16,
+            7,
+            5,
+            5,
+            6
+          ],
+          "notes": {
+            "一句话": "铜催化炔卤 + B₂pin₂ 对丙二烯做**炔基硼化**，一步得到高立体选择性的硼基取代 Z-1,4-烯炔。",
+            "方法": "Cu 催化；机理研究显示丙二烯迁移插入先于对卤代炔的氧化加成，硼酸酯基对立体选择性起关键作用；可进一步衍生化。",
+            "点评": "这类含硼 Z-烯炔是有用的合成砌块，产物多样性也不错；同样是短通讯。"
+          },
+          "source": "摘要（RSC）"
+        }
+      ]
+    }
+  ],
+  "trends": [
+    "**原位/计算把\"表面到底发生了什么\"讲清楚**：A1 用反应网络枚举证明高熵 MXene 的决速步是化学键断裂而非嵌锂、C1 用原位 TEM 直接看到 PtNi 有序相对偏析的抵抗——都属\"机理型大文章\"。",
+    "**用工艺替代复杂后处理**：A2 的激光一步法做石墨烯单原子电极、B1 的溶液法单层保护膜——都在降低贵金属/多层膜工艺的门槛。",
+    "**碳链编辑的模块化工具**：E1 的醇 +2/+3 碳插入，与近期的\"形式单碳插入\"\"两碳延伸\"类工作构成一条渐成体系的合成工具箱。"
+  ],
+  "watch": [
+    {
+      "title": "SimMOF: AI agent for automated MOF simulations",
+      "journal": "Nat. Commun.",
+      "note": ""
+    },
+    {
+      "title": "A multiple-resonance-effect-inspired strategy to enhance the brightness of near-infrared fluorophores",
+      "journal": "Nat. Chem.",
+      "note": ""
+    },
+    {
+      "title": "Photochemical Carbamate Scission Expands the CO-Release Paradigm in Metal-Based PhotoCORMs",
+      "journal": "JACS",
+      "note": ""
+    },
+    {
+      "title": "Dynamic Janus Network Stabilizes Electrode/Electrolyte Interfaces for Durable Aqueous Zn-Ion Batteries",
+      "journal": "JACS",
+      "note": ""
+    },
+    {
+      "title": "Conjugated iron polyphthalocyanine with an AABB stacking structure for integrated photothermal water remediation",
+      "journal": "Chem. Eng. J.",
+      "note": ""
+    }
+  ],
+  "health": {
+    "rows": [
+      [
+        "源",
+        "状态"
+      ],
+      [
+        "OpenAlex ISSN 直连",
+        "正常；12-22～12-24 共 165 篇（平安夜，仍处假期低供给）"
+      ],
+      [
+        "关键词检索端点",
+        "未使用（避开 429）"
+      ],
+      [
+        "本期结构",
+        "30 天窗口 + 去重；五栏 1–3 篇；含 2 篇综述（B2、C2）已标注"
+      ]
+    ],
+    "note": ""
+  }
+}

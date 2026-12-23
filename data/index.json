@@ -1,5 +1,44 @@
 [
   {
+    "date": "2026-12-24",
+    "weekday": "星期四",
+    "count": 12,
+    "average": "77.5",
+    "sections": [
+      {
+        "letter": "A",
+        "name": "电化学催化",
+        "count": 2
+      },
+      {
+        "letter": "B",
+        "name": "光催化",
+        "count": 3
+      },
+      {
+        "letter": "C",
+        "name": "传统催化（热催化）",
+        "count": 2
+      },
+      {
+        "letter": "D",
+        "name": "材料合成",
+        "count": 2
+      },
+      {
+        "letter": "E",
+        "name": "有机合成",
+        "count": 3
+      }
+    ],
+    "top": {
+      "id": "A1",
+      "title": "Intrinsic Surface Stratification Enables Reconstruction-Mediated Sulfur Reduction on High-Entropy MXenes",
+      "journal": "JACS",
+      "score": 89
+    }
+  },
+  {
     "date": "2026-12-23",
     "weekday": "星期三",
     "count": 10,
