@@ -1,0 +1,364 @@
+{
+  "date": "2026-12-26",
+  "weekday": "星期六",
+  "title": "文献日报 · 2026-12-26",
+  "stats": {
+    "candidates": 105,
+    "selected": 40,
+    "average": "81.3",
+    "best": 88
+  },
+  "sections": [
+    {
+      "letter": "A",
+      "name": "电化学催化",
+      "desc": "",
+      "papers": [
+        {
+          "id": "A1",
+          "title": "Kinetics-Matched Direct Aldehyde-Amine Coupling and Dynamic H-Bond Networks Induced by Lindqvist-Type {Nb6} Polyoxometalate Enable Efficient Electrochemical N-Formylation of Dimethylamine",
+          "journal": "JACS",
+          "date": "2026-12-24",
+          "score": 86,
+          "dims": [
+            33,
+            18,
+            15,
+            5,
+            7,
+            8
+          ],
+          "notes": {
+            "一句话": "电化学制 DMF：把 Lindqvist 型 **{Nb6} 多酸簇**锚在 NiCo 氢氧化物上，让\"甲醇氧化出的甲醛\"和\"二甲胺\"在动力学匹配的界面直接偶联。",
+            "方法": "NiCo-Nb6 两步自组装拓扑转变；原位光谱 + 理论：超碱 {Nb6} 经端氧与载体作用，诱导刚性微环境、产生高价 Ni 活性位。",
+            "结果": "2.0 V vs RHE 下 N-甲酰化 FE **44.1%**（2.1 V 下对比催化剂 33.3%），作者称是当下 DMF 电合成的最佳催化剂之一。",
+            "点评": "把多酸簇做成\"超碱界面\"来匹配两个半反应的动力学，是分子电催化里少有的设计。可疑：44% FE 仍然不高，DMF 是常用溶剂——产物被溶剂淹没的成本问题未讨论。"
+          },
+          "source": "摘要（ACS 摘要被屏蔽，OpenAlex 还原）"
+        },
+        {
+          "id": "A2",
+          "title": "Integrating Theory-Experiment Active Learning and Mechanistic Insights for High-Entropy Alloy Design Toward Efficient Alkaline Hydrogen Evolution",
+          "journal": "Adv. Mater.",
+          "date": "2026-12-24",
+          "score": 83,
+          "dims": [
+            34,
+            19,
+            9,
+            5,
+            8,
+            8
+          ],
+          "notes": {
+            "一句话": "高熵合金的组分空间太大，靠试不行；用**理论-实验主动学习（TEA）**框架把先验和采样策略解耦，三轮迭代（120 个组分）就找到 Au₁₆Cu₅Pd₃₅Pt₃₅Ir₉。",
+            "方法": "TEA 闭环；AEMWE 单电池；机理部分用 operando 红外 + 机器学习势分子动力学 + 电荷密度分析。",
+            "结果": "候选合金过电位仅 **16 mV**（10 mA cm⁻²，1 M KOH）；AEMWE 在 60 °C 下 **1.647 V** 达到 1 A cm⁻²、稳定 **1000 h**；光照下质量活性提升 **146%**（17.27 A mg_Pt⁻¹）。",
+            "点评": "把\"高维组分优化的方法论\"作为主要贡献，且机理侧发现 Ir/Cu 位点削弱界面氢键网络、更接近 Volmer 型构型。可疑：含 Pt/Ir 的高熵合金成本不低，摘要没提贵金属用量。"
+          },
+          "source": "摘要（Wiley，OpenAlex 还原）"
+        },
+        {
+          "id": "A3",
+          "title": "Performance Analysis of Tantalum-Doped Ruthenium Oxide OER Catalysts through Operando ICP-MS",
+          "journal": "Adv. Funct. Mater.",
+          "date": "2026-12-24",
+          "score": 78,
+          "dims": [
+            32,
+            18,
+            9,
+            5,
+            7,
+            7
+          ],
+          "notes": {
+            "一句话": "酸性 OER 里\"活性\"和\"稳定性\"往往此消彼长；用磁控溅射做不同 Ta 掺杂量的 Ru 氧化物薄膜，并**用 operando 旋转盘电感耦合等离子体质谱（RDE/ICP-MS）直接测溶解速率**。",
+            "方法": "RuO₂ 薄膜（0–X mL Ta 掺杂）；AFM/XPS/XRD 表征；operando ICP-MS 测动态溶出。",
+            "结果": "**0.5 ML 的 Ta 掺杂量最优**：S-number（稳定性指标）比未掺杂提高 **3 倍**。",
+            "点评": "\"边测活性边测溶出\"是酸性 OER 研究该有的标准做法。可疑：3 倍 S-number 仍远低于投入实用的门槛，且未做器件级验证。"
+          },
+          "source": "摘要（Wiley，OpenAlex 还原）"
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "name": "光催化",
+      "desc": "",
+      "papers": [
+        {
+          "id": "B1",
+          "title": "Fully Conjugated 2D Triazine and Benzotrithiophene Covalent Organic Frameworks: A Programmable Platform for Photocatalysis",
+          "journal": "Adv. Funct. Mater.",
+          "date": "2026-12-24",
+          "score": 76,
+          "dims": [
+            32,
+            16,
+            9,
+            5,
+            6,
+            8
+          ],
+          "notes": {
+            "一句话": "综述：全共轭 2D COF 的可编程设计——三嗪（triazine）与苯并三噻吩（BTT）两类光活性基元，加上亚乙烯基/氰基亚乙烯基连接键。",
+            "方法": "系统梳理三类连接方式（vinylene / cyano-vinylene / imine 等）对 COF 电子结构的影响；讨论给体–π–受体构筑与混合三嗪–BTT 体系。",
+            "点评": "对全共轭 COF 光催化入门者是一张清晰的\"设计元素地图\"：连接键的选择如何决定电子结构。"
+          },
+          "source": "摘要（Wiley，OpenAlex 还原）"
+        },
+        {
+          "id": "B2",
+          "title": "Kinetic Mitigation of Parasitic Self-Reduction in CuBi2O4 Photocathodes via Minimalist Dual-Interface Management",
+          "journal": "Small",
+          "date": "2026-12-24",
+          "score": 74,
+          "dims": [
+            31,
+            17,
+            8,
+            5,
+            6,
+            7
+          ],
+          "notes": {
+            "一句话": "CuBi₂O₄ 光阴极光腐蚀常被归因于\"热力学不稳定\"；这篇把它当**动力学问题**：光生电子积累得比被消耗快，晶格自己就成了电子受体。",
+            "方法": "极简双界面策略：超薄 NiO 背接触层（增强空穴提取）＋ Pt 纳米颗粒（加速界面电荷转移、促进电子快速消耗）。",
+            "结果": "0.6 V vs RHE 下光电流 **−1.25 mA cm⁻²**（LSV），0.85 V 下稳态 −0.85 mA cm⁻²（455 nm）；40 h 间断运行只衰减 2.6%，但**连续光照 40 h 衰减约 15%**；ICP-MS 显示 Cu、Bi 溶解各减半。",
+            "点评": "\"把光腐蚀重新定义为自还原\"这个视角有价值；而且它诚实报告了间断 vs 连续光照的差距（2.6% vs 15%）。"
+          },
+          "source": "摘要（Wiley，OpenAlex 还原）"
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "name": "传统催化（热催化）",
+      "desc": "",
+      "papers": [
+        {
+          "id": "C1",
+          "title": "TiO2-Supported Copper Oxides Enhance Ethylene Formation during Propanoic Acid Radiolysis",
+          "journal": "ACS Catal.",
+          "date": "2026-12-24",
+          "score": 79,
+          "dims": [
+            32,
+            17,
+            12,
+            5,
+            6,
+            7
+          ],
+          "notes": {
+            "一句话": "用**电离辐射**在常温常压下分解丙酸制乙烯——一种完全不同的化学活化方式；这篇研究 CuOₓ/TiO₂ 如何与辐射诱导的自由基相互作用。",
+            "方法": "CuOₓ 纳米颗粒/TiO₂；脉冲电子辐照；DFT 计算化学计量氧空位的 CuOₓ 模型。",
+            "结果": "乙烯产率从纯丙酸的 0.50×10⁻⁷ 提升到 TiO₂ 的 0.66、CuOₓ/TiO₂ 的 **1.75×10⁻⁷ mol J⁻¹**（名义 4 wt% Cu）；效应特异于丙酸，对溶解 CO₂ 与丙酸盐被抑制。",
+            "点评": "辐射化学 + 多相催化是一个很小众的交叉；将\"废辐射能\"用于化学品合成的想法有长期潜力。可疑：辐射源的能耗与可放大性显然还很远，摘要也承认动力学可行性未定型。"
+          },
+          "source": "摘要（ACS 摘要被屏蔽，OpenAlex 还原）"
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "name": "材料合成",
+      "desc": "",
+      "papers": [
+        {
+          "id": "D1",
+          "title": "Emergent pH-Dependent Proton-Coupled Electron Transfer in Imine-Linked Covalent Organic Framework",
+          "journal": "JACS",
+          "date": "2026-12-24",
+          "score": 88,
+          "dims": [
+            34,
+            19,
+            15,
+            5,
+            6,
+            9
+          ],
+          "notes": {
+            "一句话": "COF 的连接键一向被视为\"惰性骨架\"；这篇发现**亚胺连接键本身参与了质子耦合电子转移**：在酸性下出现不寻常的三质子/两电子过程。",
+            "方法": "含芘-4,5,9,10-四酮（PTO）的亚胺连接 COF（DATOP-Tri）；对比孤立 PTO 小分子；电化学 + Pourbaix 图 + FTIR + 固体 NMR + XPS。",
+            "结果": "在考察的 pH 范围内出现**三个不同的质子化区间**；酸性条件为 3 质子/2 电子（PTO 小分子只有常规的 2 质子/2 电子醌行为）；额外质子来自**亚胺连接键**。",
+            "点评": "把\"COF 骨架不是被动支架、而是可参与氧化还原的活性组分\"这个结论立了起来——对电催化、储能、电荷转移型 COF 的设计都是提醒。"
+          },
+          "source": "摘要（ACS 摘要被屏蔽，OpenAlex 还原）"
+        },
+        {
+          "id": "D2",
+          "title": "High-Entropy Strategy Regulating Plasmonic Properties of Alloy Nanoparticles",
+          "journal": "JACS",
+          "date": "2026-12-24",
+          "score": 87,
+          "dims": [
+            33,
+            19,
+            15,
+            5,
+            7,
+            8
+          ],
+          "notes": {
+            "一句话": "贵金属等离激元材料合金化后有\"LSPR 阻尼强\"的毛病；把**高熵合金纳米颗粒**（AuCuPtCoFe）拿来做等离激元，克服了这个取舍。",
+            "方法": "碳热冲击法制备 PHEA 纳米颗粒；\"鸡尾酒效应\"降低 d 带空穴数、减少带间跃迁的终态、抑制非辐射阻尼；同时调制热电子弛豫。",
+            "结果": "LSPR 特性优异 + 催化活性提升：光照下质量活性提升 **146%**，达 **17.27 A mg_Pt⁻¹**。",
+            "点评": "把高熵策略从\"催化\"延伸到\"等离激元光学\"，打破了\"功能集成 vs 性能保持\"的取舍。可疑：含 Pt/Ir 类贵金属比例不低，等离激元应用的长期稳定性未测。"
+          },
+          "source": "摘要（ACS 摘要被屏蔽，OpenAlex 还原）"
+        },
+        {
+          "id": "D3",
+          "title": "Synthesis of Poly(2,5-Dimercapto-1,3,4-thiadiazole) Disulfide Polymer by Oxidative Molecular Layer Deposition",
+          "journal": "JACS",
+          "date": "2026-12-24",
+          "score": 77,
+          "dims": [
+            32,
+            18,
+            9,
+            5,
+            6,
+            7
+          ],
+          "notes": {
+            "一句话": "pDMCT 这种含二硫键的导电聚合物在 Li 离子电池保护涂层与水体金属吸附上有用，但传统合成做不出\"超薄、保形、高比表面基底上\"的膜；用**氧化分子层沉积（oMLD）**逐层长。",
+            "方法": "交替暴露 DMCT 与 MoCl₅ 的 oMLD 干法气相路线；原位石英晶体微天平 + 光谱椭偏确认饱和生长；FTIR/Raman/XPS 确认 S–S 键，PDF 分析给出局域 Mo–S 配位（无定形膜）。",
+            "结果": "每循环质量增量 **171±6 ng cm⁻²**、生长速率 **1.33 nm/cycle**；不寻常的是饱和剂量需 150 s，归因于**互变异构**拖慢二硫键聚合；CV 证实二硫键/硫醇盐氧化还原对可逆。",
+            "点评": "用 oMLD 把\"导电高分子\"做成原子级厚度薄膜，是把有机电子与 ALD 工艺嫁接的一步。"
+          },
+          "source": "摘要（ACS 摘要被屏蔽，OpenAlex 还原）"
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "name": "有机合成",
+      "desc": "",
+      "papers": [
+        {
+          "id": "E1",
+          "title": "Divergent Total Synthesis of 19 Multiply Acylated Dihydro-β-agarofurans Enabled by Zone-Selective Functionalization",
+          "journal": "JACS",
+          "date": "2026-12-24",
+          "score": 88,
+          "dims": [
+            34,
+            19,
+            15,
+            5,
+            6,
+            9
+          ],
+          "notes": {
+            "一句话": "二氢-β-沉香呋喃类天然产物有 9 个氧官能团、多个乙酰氧基与不同酰基——\"选择性酰化其中一个羟基\"几乎无从下手。这篇用**区域选择性（zone-selective）官能化**策略，把羟基分成三个正交保护\"区\"。",
+            "方法": "以 2021 年合成的中间体为基础，用三类正交保护基定义三个不同反应区；建立区域选择性苯甲酰化/3-呋喃甲酰化/烟酰化与区内 C–H 氧化。",
+            "结果": "首次全合成 **euonymine、evonine、hyponines A–F** 等 19 个多酰化产物（含 12 个其他）——其中一个酰基的修正还改写了此前的结构归属。",
+            "点评": "这是\"什么都能合成、但选择性地加哪个基团最难\"的经典问题，用保护区划策略解决。**本期并列最高分之一**，且顺带修正了结构归属。"
+          },
+          "source": "摘要（ACS 摘要被屏蔽，OpenAlex 还原）"
+        },
+        {
+          "id": "E2",
+          "title": "Strain-Driven Cyclization/Triatropic Rearrangement Cascade for Polycycle Construction and Total Synthesis of Dysiherbol A",
+          "journal": "JACS",
+          "date": "2026-12-24",
+          "score": 87,
+          "dims": [
+            33,
+            19,
+            15,
+            5,
+            6,
+            9
+          ],
+          "notes": {
+            "一句话": "全碳角三环（含一个中心六元环）在萜类里常见但难做；设计**非共轭 CH₂–CO 连接的双环烷叉（diCAD）前体**，用 Nb(NTf₂)₅ 催化一步完成协同骨架重排。",
+            "方法": "Nb(NTf₂)₅ 催化；羰基极化 + 催化剂配位引发两个 C=C 的**Baldwin 不利的 5-endo-trig 环化**生成三环碳正离子，再经连续的 triatropic 重排释放张力。",
+            "结果": "一步构建含 6 元环的全碳角三环；完成抗癌天然产物 **dysiherbol A** 的全合成及 dysiherbols B–E 的形式合成。",
+            "点评": "让热力学上不利的 5-endo-trig 路径被\"张力驱动 + 催化配位\"推着走，机理设计很精巧。"
+          },
+          "source": "摘要（ACS 摘要被屏蔽，OpenAlex 还原）"
+        },
+        {
+          "id": "E3",
+          "title": "Scalable Total Synthesis of (±)-Cytisine and (±)-Caulophylline",
+          "journal": "Org. Lett.",
+          "date": "2026-12-24",
+          "score": 73,
+          "dims": [
+            31,
+            16,
+            8,
+            5,
+            6,
+            7
+          ],
+          "notes": {
+            "一句话": "戒烟药金雀花碱（cytisine）至今主要靠天然提取；这条路线 5 步（caulophylline 4 步）全合成，**无需柱层析**、可多克级。",
+            "方法": "形式 aza-Diels–Alder 快速构建吡啶酮环。",
+            "结果": "(±)-cytisine 5 步、(±)-caulophylline 4 步；多克级、无柱层析，作者称是迄今最短、产率最高的路线。",
+            "点评": "简洁与可放大是其价值——但要用于药物仍需手性拆分/不对称版本（现行路线是外消旋体）。"
+          },
+          "source": "摘要（ACS 摘要被屏蔽，OpenAlex 还原）"
+        }
+      ]
+    }
+  ],
+  "trends": [
+    "**\"骨架/连接键也参与反应\"的认知刷新**：D1 证明亚胺连接键会贡献 PCET 质子、D3 发现互变异构拖慢二硫键聚合——COF 与聚合物的\"骨架\"从惰性背景变为活性参与者。",
+    "**合成化学的精度战：在同一分子上\"按区选择性\"改动**：E1 把 9 个氧官能团分成三个正交分区，E2 用结构设计强迫热力学不利路径发生——都是\"选哪个位置、按什么顺序\"的精妙控制。",
+    "**假期仍能看到方法论级工作**：A2 的主动学习闭环、A3 的 operando ICP-MS 测溶解，都是可迁移到别的体系的研究范式。"
+  ],
+  "watch": [
+    {
+      "title": "Atomic Confinement of Ni Species in Loosely Packed Ni₃Ta₂S₈ Enabling High-Rate and 28 000-Cycle Ultra-Stable Sodium Storage",
+      "journal": "Adv. Funct. Mater.",
+      "note": ""
+    },
+    {
+      "title": "Direct Experimental Evidence for Ion Desolvation Upon Charging Sub-Nanometer Pores",
+      "journal": "Adv. Energy Mater.",
+      "note": ""
+    },
+    {
+      "title": "Trace Oxygen-Assisted Growth of Multilayer Twisted WSe₂ Moiré Superlattices",
+      "journal": "Small",
+      "note": ""
+    },
+    {
+      "title": "Transition-Metal-Catalyzed Hydrodimerization of Alkenes with Alkynes",
+      "journal": "ACS Catal.",
+      "note": ""
+    },
+    {
+      "title": "Large Nernst Effects in Weyl Semimetal WP₂",
+      "journal": "Adv. Mater.",
+      "note": ""
+    }
+  ],
+  "health": {
+    "rows": [
+      [
+        "源",
+        "状态"
+      ],
+      [
+        "OpenAlex ISSN 直连",
+        "正常；12-24～12-26 共 105 篇（假期第 4 天，继续走低）"
+      ],
+      [
+        "关键词检索端点",
+        "未使用（避开 429）"
+      ],
+      [
+        "本期结构",
+        "30 天窗口 + 去重；五栏 1–3 篇；B1 为综述已标注"
+      ]
+    ],
+    "note": ""
+  }
+}
