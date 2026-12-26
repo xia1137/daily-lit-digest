@@ -1,5 +1,44 @@
 [
   {
+    "date": "2026-12-27",
+    "weekday": "星期日",
+    "count": 11,
+    "average": "82.3",
+    "sections": [
+      {
+        "letter": "A",
+        "name": "电化学催化",
+        "count": 2
+      },
+      {
+        "letter": "B",
+        "name": "光催化",
+        "count": 2
+      },
+      {
+        "letter": "C",
+        "name": "传统催化（热催化）",
+        "count": 1
+      },
+      {
+        "letter": "D",
+        "name": "材料合成",
+        "count": 2
+      },
+      {
+        "letter": "E",
+        "name": "有机合成",
+        "count": 4
+      }
+    ],
+    "top": {
+      "id": "C1",
+      "title": "Unveiling a Century of Fischer–Tropsch Synthesis through Large-Language-Model-Assisted Literature Triage and Data Extraction",
+      "journal": "JACS",
+      "score": 89
+    }
+  },
+  {
     "date": "2026-12-26",
     "weekday": "星期六",
     "count": 12,
