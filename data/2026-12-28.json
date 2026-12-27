@@ -1,0 +1,364 @@
+{
+  "date": "2026-12-28",
+  "weekday": "星期一",
+  "title": "文献日报 · 2026-12-28",
+  "stats": {
+    "candidates": 52,
+    "selected": 40,
+    "average": "84.9",
+    "best": 90
+  },
+  "sections": [
+    {
+      "letter": "A",
+      "name": "电化学催化",
+      "desc": "",
+      "papers": [
+        {
+          "id": "A1",
+          "title": "Electrode Potential Selects Catalytic Identity in Fluxional Cluster Electrocatalysts",
+          "journal": "JACS",
+          "date": "2026-12-26",
+          "score": 90,
+          "dims": [
+            35,
+            19,
+            15,
+            5,
+            7,
+            9
+          ],
+          "notes": {
+            "一句话": "通常认为电位只是\"改反应能垒\"；这篇用多尺度理论证明，对**流变型团簇催化剂**，阴极极化还会**选出一个不同的催化剂状态**——催化身份本身随电位变。",
+            "方法": "MoS₂ 负载 Co₈ 簇上做电化学氮还原；多尺度理论框架；同时比较 Fe₈/MoS₂ 与 Co₈/C₃N₄ 类比体系。",
+            "结果": "阴极极化稳定了 NHₓ-rich 构型并重分配团簇系综分布（不同构型有不同的吸附物组成/几何/金属-载体配位/电子结构）——这种\"身份变化\"对动力学控速步的影响可与\"直接电区分效应\"相当。电位越负 → 同时加速 PCET 与逐步**选出阻障碍 N₂ 活化的状态、偏向析氢**；两者此消彼长 → 活性随电位呈**非单调**响应，存在最优电位。",
+            "点评": "把\"电催化剂在工况下是动态混合物\"这一事实量化进理论，颠覆了\"固定结构 + 电势调能垒\"的范式。**本期最高分。**"
+          },
+          "source": "摘要（ACS 摘要被屏蔽，OpenAlex 还原）"
+        },
+        {
+          "id": "A2",
+          "title": "Reversibly Delocalized Single-Atom Catalysts",
+          "journal": "JACS",
+          "date": "2026-12-26",
+          "score": 88,
+          "dims": [
+            34,
+            19,
+            15,
+            5,
+            7,
+            8
+          ],
+          "notes": {
+            "一句话": "单原子的前线轨道调节很难；这篇在 1D COF 上把 Ag–N₄ 的键**故意做弱**，让底物配位驱动的亚埃级位移使 Ag 在 Ag–N₄ 与低配位 C–Ag–N₁ 之间可逆互变。",
+            "方法": "Ag₁@1DCOF-ETBP（o-菲咯啉官能化、层间永久扩张的一维 COF 主体）；CO₂/COS 与炔丙醇的环化反应；原位/谱学 + 理论。",
+            "结果": "反应中的动态配位重组调谐了前线轨道能级、促进反应物活化；活性与长期循环稳定性均优于均相/多相基准催化剂；该策略在 Zn、Co 类似物上也适用。",
+            "点评": "把单原子催化剂做出\"酶的柔性\"——通过支撑体的工程化让活性中心在亚埃尺度上动起来。对\"刚性单原子\"的常规想象是反证。"
+          },
+          "source": "摘要（ACS 摘要被屏蔽，OpenAlex 还原）"
+        },
+        {
+          "id": "A3",
+          "title": "Coordination-engineered Non-bonding States for Stable Lattice Oxygen Oxidation in Water Electrolysis",
+          "journal": "JACS",
+          "date": "2026-12-26",
+          "score": 87,
+          "dims": [
+            33,
+            18,
+            15,
+            5,
+            8,
+            8
+          ],
+          "notes": {
+            "一句话": "晶格氧介导（LOM）能突破 OER 活性天花板，但晶格氧参与本身会导致结构降解。把**方锥 Fe 位**嵌进八面体 Ni 羟基氧化物基体：对称性降低稳定 dz²、局域化桥氧孤对成非键态（ONB）。",
+            "方法": "原位光谱/质谱 + 理论计算：电子可被抽出而 M–O 键级保持，从而 LOM 稳住。",
+            "结果": "AEM 电解槽 1.8 V 达到 **1 A cm⁻²**；在 0.5 → 1.0 → 1 A cm⁻² 的阶梯电流下稳定 **>590 h**。",
+            "点评": "用轨道工程\"保住 M–O 键级\"来解 LOM 的稳定性难题，理论—器件两端都做通了。"
+          },
+          "source": "摘要（ACS 摘要被屏蔽，OpenAlex 还原）"
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "name": "光催化",
+      "desc": "",
+      "papers": [
+        {
+          "id": "B1",
+          "title": "Functional Decoupling of Kinetic and Selectivity Responses in Metal-Free Photocatalytic Nitroarene Reduction",
+          "journal": "JACS",
+          "date": "2026-12-26",
+          "score": 85,
+          "dims": [
+            33,
+            18,
+            15,
+            5,
+            6,
+            8
+          ],
+          "notes": {
+            "一句话": "光催化硝基芳烃还原是\"多电子+多质子\"的网络，动力学与化学选择性由谁决定一直分不清；这篇用**无金属的氮掺杂碳量子点**把它解耦。",
+            "方法": "g-NCDs；飞秒瞬态吸收、EPR、Hammett 分析、同位素效应、时间分辨 ¹H NMR；调乙酸浓度。",
+            "结果": "飞秒 TAS 显示亚皮秒级的光致电子转移；表观 KIE 接近 1 说明在该条件下质子转移对动力学影响有限；系统性调酸浓度则显著影响中间体到产物的**选择性**；优化条件下 1 h 内硝基苯转化约 95%、苯胺收率 92%。",
+            "点评": "\"动力学看电子转移、选择性看质子环境\"的清晰解耦，对光催化选择性调控有方法论价值。"
+          },
+          "source": "摘要（ACS 摘要被屏蔽，OpenAlex 还原）"
+        },
+        {
+          "id": "B2",
+          "title": "Selective Upcycling of PET Plastics to Formate via Cu2+-Mediated Photoelectrocatalysis",
+          "journal": "ChemSusChem",
+          "date": "2026-12-26",
+          "score": 77,
+          "dims": [
+            32,
+            17,
+            8,
+            5,
+            8,
+            7
+          ],
+          "notes": {
+            "一句话": "用 Au/α-Fe₂O₃ 光阳极 + Cu²⁺ 氧化还原介体，把 PET 光电催化升级回收为甲酸。",
+            "方法": "Au 纳米颗粒增强 α-Fe₂O₃ 光电流与表面温度，加速乙二醇氧化；Cu²⁺ 介体降低过电位、提高甲酸选择性。",
+            "结果": "甲酸 FE **89.26%**、对甲酸选择性 **96.25%**；产率 **124.62 mmol m⁻² h⁻¹**；对真实微塑料 FE **81.73%**，循环稳定性好。",
+            "点评": "光电催化塑料升级回收是近一年热点；用 Cu²⁺ 介体同时解决过电位与选择性问题。可疑：长期稳定性与介体损耗、以及真实塑料中添加剂的影响未展开。"
+          },
+          "source": "摘要（Wiley，OpenAlex 还原）"
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "name": "传统催化（热催化）",
+      "desc": "",
+      "papers": [
+        {
+          "id": "C1",
+          "title": "From Pulses to Pellets to Packed Beds: Understanding CrOx/Al2O3 Catalyst Deactivation during Propane Dehydrogenation through Multiscale Modeling",
+          "journal": "ACS Catal.",
+          "date": "2026-12-26",
+          "score": 87,
+          "dims": [
+            35,
+            19,
+            12,
+            5,
+            7,
+            9
+          ],
+          "notes": {
+            "一句话": "丙烷脱氢的工业催化剂 CrOₓ/Al₂O₃（Catofin 工艺）失活机理复杂——这篇把 **脉冲→颗粒→固定床** 三个尺度串起来：TAP 脉冲实验 → XCT 真实颗粒几何 → 工业规模反应器模型。",
+            "方法": "TAPsolver 拟合六步降阶 PDH 动力学；X 射线 CT 重构颗粒微结构；反应-传递模型加文献中的 Cr 位损失与孔结构降解趋势。",
+            "结果": "耦合模拟约 **两年** 的工业运行；发现\"活性 vs 选择性控制\"之间存在关键取舍，并辨出约一年的\"推断\"窗口与更长的预测。",
+            "点评": "从实验室脉冲到商业颗粒再到工业装置——这种\"全尺度贯通\"的催化失活研究很少见，对工业装置操作优化有直接价值。"
+          },
+          "source": "摘要（ACS 摘要被屏蔽，OpenAlex 还原）"
+        },
+        {
+          "id": "C2",
+          "title": "Bifunctional PdMn/ZSM-5 Catalyst for Hydrodeoxygenation of Polycarbonate Waste Into Jet-Fuel-Range C15 Dicycloalkanes",
+          "journal": "ChemSusChem",
+          "date": "2026-12-26",
+          "score": 77,
+          "dims": [
+            32,
+            17,
+            8,
+            5,
+            8,
+            7
+          ],
+          "notes": {
+            "一句话": "聚碳酸酯废塑料 → 喷气燃料范围的 C₁₅ 双环烷烃：设计**双功能 PdMn/ZSM-5**，用片状 ZSM-5 的配位不饱和骨架外 Al 物种（EFAL）断 C–O 键，Mn 调 Pd 电子态促进芳环加氢。",
+            "方法": "PdMn/ZSM-5；机理显示串联路径：EFAL 驱动 C–O 断裂产生芳烃 → Pd 催化金属-酸界面 HDO 得双环烷烃。",
+            "结果": "180 °C、3 MPa H₂ 下 PC 一锅转化 C₁₅ 双环烷烃收率 **89.5%**；对混合废塑料 >99%。",
+            "点评": "塑料升级回收为航煤组分的又一路线；\"载体形貌→酸性位→选择断键\"的因果链讲得清楚。"
+          },
+          "source": "摘要（Wiley，OpenAlex 还原）"
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "name": "材料合成",
+      "desc": "",
+      "papers": [
+        {
+          "id": "D1",
+          "title": "Controlled Growth of Two-Dimensional Covalent Organic Framework Single Crystals through Oligo(ethylene glycol) Side-Chain Engineering",
+          "journal": "JACS",
+          "date": "2026-12-26",
+          "score": 88,
+          "dims": [
+            34,
+            19,
+            15,
+            5,
+            6,
+            9
+          ],
+          "notes": {
+            "一句话": "2D COF 的单晶生长难，因为面内聚合与面外堆叠的速率难以平衡，过去靠大量\"试溶剂/催化剂/温度\"的经验筛选。这篇用**OEG 侧链长度**做分子手柄。",
+            "方法": "TAPB–DMPDA 衍生 COF 的同源系列（0–3 个 OEG 单元）；PXRD、形貌学。",
+            "结果": "COF-3OEG 形成横向延展的六方单晶片，横向约 **10 µm**、均方根表面粗糙度 5.0 nm、宽高比 32.3；COF-2OEG/3OEG 的层间距显著增大（仍为 eclipsed 堆积）；该策略用到 COF-172 得到约 10×15 µm 的 kgm 拓扑单晶片（少见）。",
+            "点评": "把 COF 单晶生长从\"经验筛选\"变成\"侧链可编程\"，且顺带拿到少见的 kagome 拓扑单晶。"
+          },
+          "source": "摘要（ACS 摘要被屏蔽，OpenAlex 还原）"
+        },
+        {
+          "id": "D2",
+          "title": "A Reactive Preceramic Precursor Route to High-Temperature Ceramics of B4C–ZrB2–SiC via an Ultra-Fast Heating",
+          "journal": "JACS",
+          "date": "2026-12-26",
+          "score": 85,
+          "dims": [
+            32,
+            18,
+            15,
+            5,
+            7,
+            8
+          ],
+          "notes": {
+            "一句话": "用**高分子前驱体 + 超快加热**做超高温陶瓷 B₄C–ZrB₂–SiC：高温原位电镜拍到瞬态\"类共晶\"态，在数秒内引导相分离、动力学\"冻结\"出纳米级 ZrB₂–SiC 片层。",
+            "方法": "定制的聚合物前驱体；超快加热；高温原位电镜；纳米压痕。",
+            "结果": "片层均匀\"润湿\" B₄C 晶界，形成层间自组装结构：硬度约 **46 GPa**、弹性模量约 **330 GPa**；>1700 °C 抗氧化，表面生成附着性玻璃态氧化层阻止氧渗入。",
+            "点评": "把\"分子级前驱体设计\"做到\"纳米层状超高温陶瓷\"，且用原位电镜抓住几秒内的瞬态过程。可疑：超快加热工艺的批量放大与样件尺寸未提。"
+          },
+          "source": "摘要（ACS 摘要被屏蔽，OpenAlex 还原）"
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "name": "有机合成",
+      "desc": "",
+      "papers": [
+        {
+          "id": "E1",
+          "title": "Enantioselective Anti-Michael-Type Coupling of Olefins with Aryl Halides via Paired Electrocatalysis",
+          "journal": "JACS",
+          "date": "2026-12-26",
+          "score": 89,
+          "dims": [
+            34,
+            19,
+            15,
+            5,
+            7,
+            9
+          ],
+          "notes": {
+            "一句话": "不对称**配对**电催化——两个电极各用不同催化剂——一直很难（核心是\"短路\"问题）。这篇用钴–镍双催化体系、阴离子调电位，解决了短路，也实现了烯烃的高对映选择性 anti-Michael 型加氢芳基化。",
+            "方法": "Co–Ni 电催化；动态阴离子调电位；自由基路径。",
+            "结果": "芳基卤与 aza-杂芳基卤（X = Cl, Br, I）底物兼容；烯烃可为酯、膦酸酯、炔、芳烯、硅烷等；高产率、高 ee；合成了多种药物与生物活性分子。",
+            "点评": "把\"两个电极各用一个手性催化剂\"的配对电催化做成了实用的不对称合成平台，是很硬的方法学进展。"
+          },
+          "source": "摘要（ACS 摘要被屏蔽，OpenAlex 还原）"
+        },
+        {
+          "id": "E2",
+          "title": "Asymmetric Synthesis of Stelliferin D, Globostelletins C and D",
+          "journal": "JACS",
+          "date": "2026-12-26",
+          "score": 84,
+          "dims": [
+            32,
+            18,
+            15,
+            5,
+            6,
+            8
+          ],
+          "notes": {
+            "一句话": "异马拉巴烷（isomalabaricane）三萜的结构复杂；这篇从香紫苏内酯出发 13 步完成 stelliferin D 的首个不对称全合成，同时分化合成 globostelletins C、D。",
+            "方法": "两个关键转化：**工程化 P450BM3 酶催化**的 C–H 氧化（区域与立体选择性引入 C3-β 羟基）+ 镍介导的烷基化环化（构建 trans–syn–trans 6/6/5 三环与四取代 C13=C14 双键）。",
+            "结果": "13 步；晚期多样化可从共同中间体得到 globostelletins C 与 D。",
+            "点评": "酶催化 C–H 氧化与金属环化组合，是\"生物催化 + 合成化学\"协同的典型。可查：C13=C14 的立体控制是亮点。"
+          },
+          "source": "摘要（ACS 摘要被屏蔽，OpenAlex 还原）"
+        },
+        {
+          "id": "E3",
+          "title": "Unexpected [4 + 2] Selectivity in Gold-Mediated Dearomative Pyrrole–Alkene Cycloaddition to Access 7-Azanorbornenes",
+          "journal": "JACS",
+          "date": "2026-12-26",
+          "score": 82,
+          "dims": [
+            32,
+            17,
+            15,
+            5,
+            6,
+            7
+          ],
+          "notes": {
+            "一句话": "吡咯与烯烃的分子间去芳构化环加成本应走 [2+2]，这篇**金介导的能量转移**（光化学）却给出未料想的 [4+2] 选择性，一步得到 7-氮杂降冰片烷。",
+            "方法": "金介导三重态能量转移；DFT 证实三重态能量转移解释该选择性、而 [2+2] 是竞争路径。",
+            "结果": "保护吡咯与未活化、官能化、环状、结构复杂的烯烃均可；温和光化学条件；毫摩尔级演示；产物可水解、加氢衍生。",
+            "点评": "光化学能改变环加成选择性的一个漂亮例子，7-氮杂降冰片烷是药物化学里的有用骨架。"
+          },
+          "source": "摘要（ACS 摘要被屏蔽，OpenAlex 还原）"
+        }
+      ]
+    }
+  ],
+  "trends": [
+    "**\"催化剂在工况下不是固定结构\"正在成为共识**：A1 直接指出电位会选出不同的活性构型、A2 让单原子在亚埃尺度可逆变形——两篇都从\"固定结构+调能垒\"的老框架中跳出来。",
+    "**跨尺度/跨学科方法持续产出**：C1 把脉冲实验—颗粒 CT—工业装置串起来；D2 用前驱体 + 超快加热做出超高温陶瓷；E2 用工程化酶做 C–H 氧化。"
+  ],
+  "watch": [
+    {
+      "title": "Heterocore-Modulated PtCo Intermetallics with Enhanced Interfacial Electron Transfer for Methanol Electrooxidation",
+      "journal": "JACS",
+      "note": ""
+    },
+    {
+      "title": "Chiral Organic Semiconductor Single Crystals as a Platform for Chirality-Induced Spin Selectivity Studies",
+      "journal": "JACS",
+      "note": ""
+    },
+    {
+      "title": "Bimolecular Cooperative Catalysis Enables Controlled Ring-Expansion Polymerization",
+      "journal": "JACS",
+      "note": ""
+    },
+    {
+      "title": "Continuous-Flow Regio- and Stereospecific Steroid Synthesis Enabled by a Computationally Redesigned Ketoreductase",
+      "journal": "ChemSusChem",
+      "note": ""
+    },
+    {
+      "title": "Ionic Liquids and Catalysts for Integrated CO₂ Capture and Hydrogenation to Sustainable Syngas",
+      "journal": "ChemSusChem",
+      "note": ""
+    }
+  ],
+  "health": {
+    "rows": [
+      [
+        "源",
+        "状态"
+      ],
+      [
+        "OpenAlex ISSN 直连",
+        "正常；12-26～12-28 共 52 篇（假期第 6 天，仍低）"
+      ],
+      [
+        "关键词检索端点",
+        "未使用（避开 429）"
+      ],
+      [
+        "本期结构",
+        "30 天窗口 + 去重；五栏 2–3 篇，结构恢复"
+      ]
+    ],
+    "note": ""
+  }
+}
