@@ -1,5 +1,44 @@
 [
   {
+    "date": "2026-12-29",
+    "weekday": "星期二",
+    "count": 13,
+    "average": "81.4",
+    "sections": [
+      {
+        "letter": "A",
+        "name": "电化学催化",
+        "count": 3
+      },
+      {
+        "letter": "B",
+        "name": "光催化",
+        "count": 3
+      },
+      {
+        "letter": "C",
+        "name": "传统催化（热催化）",
+        "count": 2
+      },
+      {
+        "letter": "D",
+        "name": "材料合成",
+        "count": 2
+      },
+      {
+        "letter": "E",
+        "name": "有机合成",
+        "count": 3
+      }
+    ],
+    "top": {
+      "id": "E1",
+      "title": "Overriding Intrinsic Regioselectivity in Propargylic Substitution via Cu/Pd Synergistic Catalysis for Enantioselective Dienylation",
+      "journal": "Angew. Chem.",
+      "score": 87
+    }
+  },
+  {
     "date": "2026-12-28",
     "weekday": "星期一",
     "count": 12,
