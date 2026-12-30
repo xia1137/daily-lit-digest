@@ -1,0 +1,364 @@
+{
+  "date": "2026-12-31",
+  "weekday": "星期四",
+  "title": "文献日报 · 2026-12-31",
+  "stats": {
+    "candidates": 147,
+    "selected": 40,
+    "average": "82.2",
+    "best": 90
+  },
+  "sections": [
+    {
+      "letter": "A",
+      "name": "电化学催化",
+      "desc": "",
+      "papers": [
+        {
+          "id": "A1",
+          "title": "Topological-Connectivity-Regulated Angular Strain for Superior Acidic Oxygen Evolution",
+          "journal": "Angew. Chem.",
+          "date": "2026-12-29",
+          "score": 88,
+          "dims": [
+            34,
+            19,
+            14,
+            5,
+            8,
+            8
+          ],
+          "notes": {
+            "一句话": "通过改变 RuO₆ 八面体的**拓扑连接方式**（边共享 vs 角共享）来调控 RuOₓ 的角应变，进而改写 Ru–O 的杂化成键与催化活性。",
+            "方法": "调控 RuOₓ 中边共享/角共享 RuO₆ 的比例；operando 光谱 + 理论计算。",
+            "结果": "过电位仅 **180 mV @ 10 mA cm⁻²**；1.6 V 下 TOF **0.13 s⁻¹/site**；PEMWE 单电池 **1.67 V @ 1 A cm⁻²**，稳定运行 **500 h**。机理上：拓扑连接把决速步从 O–O 成键移到 OOH\\* 去质子化，邻近富电子晶格氧进一步促进 O–H 断裂；同时 Ru–O 杂化态重分布抑制 Ru 过氧化与晶格氧参与。",
+            "点评": "\"拓扑连接度\"作为氧析出催化剂的结构杠杆，是本期机理上最有新意的一篇。"
+          },
+          "source": "摘要（Wiley，OpenAlex 还原）"
+        },
+        {
+          "id": "A2",
+          "title": "Active Hydrogen Tuning via Arginine Functionalization Enables Wide-Potential CO2-to-C2+ Reduction in Acidic Electrolyte",
+          "journal": "JACS",
+          "date": "2026-12-29",
+          "score": 86,
+          "dims": [
+            33,
+            18,
+            15,
+            5,
+            7,
+            8
+          ],
+          "notes": {
+            "一句话": "酸性 CO₂ 电解做多碳产物，难点是 PCET 同时限制低过电位下的活化、又推动析氢。给 Cu 表面装上**碱性氨基酸精氨酸**：胍基先质子化捕获 H⁺，再接受电子产生活性 H•（而非表面吸附 \\*H）。",
+            "方法": "Cu@Arg 金属–有机界面；作者认为这绕开了 PCET 的能垒、压低 HER，同时让 \\*CO 中间体富集、维持 C–C 偶联。",
+            "结果": "**100–1100 mA cm⁻²** 的宽电流范围内 C₂₊ FE >70%（−0.77 至 −2.3 V vs RHE），在 **500–900 mA cm⁻²** 区间 FE 超过 **80%**；在强酸电解液中。",
+            "点评": "用\"质子中继 + H• 生成\"的界面化学替代经典 PCET，概念上很有冲击力。可疑：对活性 H• 的直接证据依赖间接实验；长期稳定性与电解液膜的耐久性未展开。"
+          },
+          "source": "摘要（ACS 摘要被屏蔽，OpenAlex 还原）"
+        },
+        {
+          "id": "A3",
+          "title": "Electrocatalytic Hydrodeoxygenation of Benzylic Aldehydes Enabled by Pd@CNT-Stabilized Pickering Emulsions",
+          "journal": "JACS",
+          "date": "2026-12-29",
+          "score": 83,
+          "dims": [
+            32,
+            18,
+            15,
+            5,
+            6,
+            7
+          ],
+          "notes": {
+            "一句话": "电催化加氢脱氧（ECHDO）制甲基芳烃的难题是：苯甲醛在电解液里溶解度低、有机电解液电阻大、一般只能到醇。用 **Pd@CNT 稳定的 Pickering 乳液**建三相连界面。",
+            "方法": "Pd@CNT 位于乳液界面；甲苯类水相体系；机理确认走\"先电催化加氢成醇、再脱氧\"的 ECH–ECHDO 顺序路径，醇是瞬态中间体。",
+            "结果": "多种苯甲醛衍生物得到甲芳基产物，**收率 >99%**、FE 约 **62%**。",
+            "点评": "用乳液三相界面把\"电化学 + 有机相加氢脱氧\"缝在一起，是界面电催化的新颖设计。可疑：乳液的放大与分离、实际木质素衍生芳醛的杂质影响待考。"
+          },
+          "source": "摘要（ACS 摘要被屏蔽，OpenAlex 还原）"
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "name": "光催化",
+      "desc": "",
+      "papers": [
+        {
+          "id": "B1",
+          "title": "Bismuth-Doped Faceted Photocatalyst for Atomic Hydrogen-Assisted Photocatalytic Dehalogenation Toward Robust Water Purification",
+          "journal": "Angew. Chem.",
+          "date": "2026-12-29",
+          "score": 84,
+          "dims": [
+            33,
+            18,
+            14,
+            5,
+            7,
+            7
+          ],
+          "notes": {
+            "一句话": "卤代有机物（HOCs）的常规光催化还原脱卤靠光电子直接还原，很慢。在 **Bi 掺杂的晶面光催化剂**上把光电子**转向产生活性氢 H\\***，再让 H\\* 去脱卤。",
+            "方法": "Bi 掺杂加速界面电子传递、引导光电子走向 H\\* 介导的路径；Pd 位点上断 C–Cl 键，脱氯中间体在邻近 CoOₓ 位点快速矿化。",
+            "结果": "4-氯苯酚 **5 min 内 100% 去除**，降解速率是未掺 Bi 对照的 4 倍；对多种难降解有机物总有机碳去除 >80%；**120 h** 连续运行稳定；放大到 flow-through 装置处理真实废水仍保持活性。",
+            "点评": "把\"产活性氢\"用于水处理脱卤，兼顾速率与抗催化剂钝化，且做了 120 h 流动装置，很实在。"
+          },
+          "source": "摘要（Wiley，OpenAlex 还原）"
+        },
+        {
+          "id": "B2",
+          "title": "Bioinspired Photocatalytic Construction of Pyridine-Based N-Heterocycles",
+          "journal": "Angew. Chem.",
+          "date": "2026-12-29",
+          "score": 82,
+          "dims": [
+            33,
+            18,
+            14,
+            5,
+            5,
+            7
+          ],
+          "notes": {
+            "一句话": "把自然界里\"脱氢→环化→芳构化\"三步集成到一个光催化级联里：**吖啶鎓光催化 + 钴催化**，从简单氨基酸/苯乙胺/高烯丙基胺直接做吡啶类 N-杂环。",
+            "方法": "吖啶鎓/钴双催化；温和、氧化还原中性；不需要预官能化底物或稳定化的吸电子 N-取代基。",
+            "结果": "超过 **60 个底物**，可得异喹啉、吡啶、萘啶等骨架；可用于 C3-取代异喹啉的便捷合成；已做药物分子的后期修饰。",
+            "点评": "光/钴双催化在 N-杂环合成的又一例，底物普适性不错。可疑：产率与具体反应条件未在摘要给出。"
+          },
+          "source": "摘要（Wiley，OpenAlex 还原）"
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "name": "传统催化（热催化）",
+      "desc": "",
+      "papers": [
+        {
+          "id": "C1",
+          "title": "Proximal Ru Ensembles on Electron-Buffered Metal Oxides Enable Ammonia Decomposition beyond the B5-Site Paradigm",
+          "journal": "JACS",
+          "date": "2026-12-29",
+          "score": 90,
+          "dims": [
+            34,
+            19,
+            15,
+            5,
+            9,
+            8
+          ],
+          "notes": {
+            "一句话": "氨分解的经典图景是\"B5 位点\"（台阶面上的五位点集合）在干活；这篇在 CeO₂ 上造**近邻 Ru 原子/团簇系综**，用电子缓冲的载体走出另一条路。",
+            "方法": "超低 Ru 载量 **0.1 wt%** 的 Ruen/CeO₂；机理研究表明生成了\"系综–氧空位\"界面物种：亚纳米间距的 Ru 原子协同活化相邻 NH₃ 分子，形成 Ru–NH₂–NH₂–Ru 偶联构型；原位生成的氧空位 + Ce(IV)/Ce(III) 氧化还对充当**动态电子缓冲**，促进氨分解过程中 Ru–Ce 氧化还原的可逆循环。",
+            "结果": "氢生成速率 **5608 mmol g_Ru⁻¹ min⁻¹**，超越多数已报道 Ru 基催化剂；在 ZrO₂、Pr₂O₃、TiO₂、Y₂O₃ 等可还原氧化物上也观察到增强。",
+            "点评": "\"超越 B5 位点范式\"是一个相当强的宣称，但机理证据链（原位 + 理论 + 多种载体普适性）给得比较足。**本期最高分。**"
+          },
+          "source": "摘要（ACS 摘要被屏蔽，OpenAlex 还原）"
+        },
+        {
+          "id": "C2",
+          "title": "Phase-Dependent Selectivity Switching between C1−C2 Liquid Oxygenates in Methane Oxidation",
+          "journal": "ACS Catal.",
+          "date": "2026-12-29",
+          "score": 81,
+          "dims": [
+            33,
+            18,
+            12,
+            5,
+            6,
+            7
+          ],
+          "notes": {
+            "一句话": "甲烷直接转化制含氧化合物，产物选择性由 Ni 载量通过**相分离/配位环境/界面结构**的耦合演化决定。",
+            "方法": "新鲜 1.5 wt% Ni/CuO 含 CuNi 合金衍生的局域环境 → 80 °C、3 MPa CH₄、H₂O₂ 氧化下只测到甲醇；5 wt% Ni 时表面相分离产生 Ni–Cu 界面。",
+            "结果": "5 wt% 时甲醇收率提高，并打开直接 C–C 偶联生成乙醇（未检测到 CO₂）；机理：H₂O₂ 产生的 •OH 在合金位点断 C–H → \\*CH₃；在相分离界面 \\*CH₃ 氧化成 \\*CH₂OH 后与相邻 CH₃ 偶联得乙醇；对照实验确认乙醇来自甲烷氧化而非甲醇升级。",
+            "点评": "\"载量→相结构→产物选择性\"的链条讲得清楚；甲烷选择性氧化制乙醇一直很难。可疑：选择性/产率的具体数值摘要没给全（只说\"yield enhance\"）。"
+          },
+          "source": "摘要（ACS 摘要被屏蔽，OpenAlex 还原）"
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "name": "材料合成",
+      "desc": "",
+      "papers": [
+        {
+          "id": "D1",
+          "title": "Molten-Confined Topotactic Growth of Robust Van Der Waals Superconducting Nanowires",
+          "journal": "Adv. Funct. Mater.",
+          "date": "2026-12-29",
+          "score": 80,
+          "dims": [
+            33,
+            19,
+            9,
+            5,
+            6,
+            8
+          ],
+          "notes": {
+            "一句话": "NbSe₂ 等 vdW 超导纳米线的制备：自上而下刻蚀会氧化、自下而上硒化前驱体又引入氧杂质。用**熔融限域的拓扑转变**：先生成单晶 Nb₂Se₉ 纳米线中间体，再脱硒得到层状 2H-NbSe₂。",
+            "方法": "富 Se 的熔融限域环境避免可检测的氧化；形貌保留，可在多种芯片基底上做尺寸调节。",
+            "结果": "Nb 5⁺ 信号可忽略；NbSe₂ 纳米线残余电阻比 **3.5**、超导转变温度 **6.7 K**（转变宽度 0.5 K）、面内上临界场 **24.9 T**。",
+            "点评": "中间相工程 + 熔融限域的合成思路有可推广性。可疑：本征\"robust\"的评价是否仅限于所测的电子输运指标——氧化稳定性和环境稳定性数据没给。"
+          },
+          "source": "摘要（Wiley，OpenAlex 还原）"
+        },
+        {
+          "id": "D2",
+          "title": "Atomically Precise Synthesis of Phosphorus Ladder Chains via Buffer-Layer Epitaxy",
+          "journal": "Small",
+          "date": "2026-12-29",
+          "score": 74,
+          "dims": [
+            31,
+            18,
+            8,
+            5,
+            5,
+            7
+          ],
+          "notes": {
+            "一句话": "磷的同素异形体很多，但精确可控地长出一种很难。在 Cu(111) 上分解 SnI₂ 生成 Cu₂Sn 表面合金作\"缓冲层模板\"，在低温下外延生长一维**磷梯形链**。",
+            "方法": "原子分辨 STM + DFT：较高基底温度倾向 SnP 相；较低温度时 P 原子聚成由一维链构成的岛。",
+            "结果": "单条链为矩形单胞 **0.74 × 0.64 nm**、厚约 5 Å、锯齿梯形结构；实验测得带隙约 **1.2 eV**，与自由悬空链的 DFT 预测 1.26 eV 一致。",
+            "点评": "\"缓冲层外延\"给低维磷以外的二维材料制造也提供了可推广的平台。属基础表面合成，离应用较远。"
+          },
+          "source": "摘要（Wiley，OpenAlex 还原）"
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "name": "有机合成",
+      "desc": "",
+      "papers": [
+        {
+          "id": "E1",
+          "title": "Divergent Electrochemical Contiguous C–H Multifunctionalization of Pyrrolidines",
+          "journal": "JACS",
+          "date": "2026-12-29",
+          "score": 87,
+          "dims": [
+            34,
+            19,
+            15,
+            5,
+            6,
+            8
+          ],
+          "notes": {
+            "一句话": "饱和氮杂环的 C–H 官能化通常只击中单个位点；这篇用电化学一步操作**把吡咯烷四个环碳全部改掉**，形式八电子氧化得到 α-酰氧基不饱和 γ-内酰胺。",
+            "方法": "机理：氧化→芳构化→再氧化；酸促的吡咯形成后再阳极官能化。无化学计量氧化剂。",
+            "结果": "兼容多种取代基（包括天然产物/药物基元）；克级合成；同一吡咯烷前体可发散得到不同取代模式的产物；部分产物显示抑制 IL-6/IL-8 的初步生物活性。",
+            "点评": "连续 C–H 多位点\"一步改写\"在算法与选择性上都极具挑战。E1 把\"氧化—芳构化—再氧化\"串成序列，概念上很干净。"
+          },
+          "source": "摘要（ACS 摘要被屏蔽，OpenAlex 还原）"
+        },
+        {
+          "id": "E2",
+          "title": "Nickel-Catalyzed Asymmetric Allenylic Alkylation of Indoles",
+          "journal": "ACS Catal.",
+          "date": "2026-12-29",
+          "score": 79,
+          "dims": [
+            32,
+            18,
+            12,
+            5,
+            5,
+            7
+          ],
+          "notes": {
+            "一句话": "把吲哚 C3 位的不对称烷基化与**轴手性丙二烯**的构建合在一步：Ni/硼烷协同催化，用易得的 1,3-烯炔作丙二烯前体。",
+            "方法": "Ni/硼烷协同催化；同时活化两个反应伙伴；无需预装离去基。",
+            "结果": "产率最高 **99%**、ee 最高 **95%**；底物范围宽、官能团兼容好，可做药物后期修饰与多样化衍生。",
+            "点评": "烯炔的\"原地丙二烯化\"给出带轴手性的 C3-烷基吲哚——较新的结构空间。属方法学常规强稿。"
+          },
+          "source": "摘要（ACS 摘要被屏蔽，OpenAlex 还原）"
+        },
+        {
+          "id": "E3",
+          "title": "Gold(I)-Catalyzed Cascade Cyclization On-Route to the Total Synthesis of (±)-Presilphiperfolan-1-ol",
+          "journal": "Org. Lett.",
+          "date": "2026-12-29",
+          "score": 73,
+          "dims": [
+            31,
+            17,
+            8,
+            5,
+            5,
+            7
+          ],
+          "notes": {
+            "一句话": "12 步完成 (±)-presilphiperfolan-1-ol 的全合成：Au(I) 催化含烯炔的硅基烯醇醚级联环化，一步搭建三环[5.3.1.0⁴’⁸]十一烷骨架并建立三个手性中心。",
+            "方法": "Au(I) 催化级联环化；配体筛选显示 NHC 大位阻膦配体下底物控制的 5-exo-dig 偏好；对映富集材料经手性 NHC–Ag 配合物催化的立体选择性甲基铜加成获得。",
+            "结果": "12 步；关键级联可克级放大；(−)-presilphiperfolan-1-ol 的**形式**不对称合成。",
+            "点评": "级联一步建立三环 + 三个手性中心，效率很高；注意产物是外消旋体，不对称是\"形式\"通过手性中间体实现的。"
+          },
+          "source": "摘要（ACS 摘要被屏蔽，OpenAlex 还原）"
+        }
+      ]
+    }
+  ],
+  "trends": [
+    "**\"近邻系综\"取代\"孤立单原子\"**：C1 的 Ru 近邻系综能协同活化相邻 NH₃ 并超越 B5 位点范式；A1 的拓扑连接度、C2 的 Ni–Cu 界面相分离——都是\"排布方式\"决定性能。",
+    "**把\"质子/氢\"的传递方式当作设计变量**：A2 的胍基质子中继生成 H•、B1 的 H\\*-介导脱卤、A3 的乳液界面加氢脱氧——都围绕\"活性氢从哪来、去哪里\"。"
+  ],
+  "watch": [
+    {
+      "title": "Promoting High-Current-Density Bicarbonate Electroreduction to Ethanol via Zn-Modified Cu₂O",
+      "journal": "ACS Energy Lett.",
+      "note": ""
+    },
+    {
+      "title": "ZnO-Cu/SiO₂ for Hydrogenation of γ-Butyrolactone to 1,4-Butanediol",
+      "journal": "ACS Catal.",
+      "note": ""
+    },
+    {
+      "title": "ZSM-5-Mediated Quasi-Homogeneous Pd–PPh₃ Nanowires for Alkyne Semihydrogenation",
+      "journal": "Angew",
+      "note": ""
+    },
+    {
+      "title": "Multi-thioxanthone POSS photoinitiators for mechanically robust fluorescent hydrogels",
+      "journal": "Chem. Eng. J.",
+      "note": ""
+    },
+    {
+      "title": "Beyond Kekulene: A Highly Twisted Nonalternant 5/6/7/8/7/6/5 Isomer with Inherent Chirality",
+      "journal": "Org. Lett.",
+      "note": ""
+    }
+  ],
+  "health": {
+    "rows": [
+      [
+        "源",
+        "状态"
+      ],
+      [
+        "OpenAlex ISSN 直连",
+        "正常；12-29 一批 147 篇（跨年前夕供给回升）"
+      ],
+      [
+        "去重方式",
+        "pwsh 调 API + dedup-index DOI 差集 → 未推 145 条"
+      ],
+      [
+        "本期结构",
+        "全部为 12-29 未推新文；五栏 2–3 篇"
+      ]
+    ],
+    "note": ""
+  }
+}
