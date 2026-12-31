@@ -1,5 +1,44 @@
 [
   {
+    "date": "2027-01-01",
+    "weekday": "星期五",
+    "count": 12,
+    "average": "79.8",
+    "sections": [
+      {
+        "letter": "A",
+        "name": "电化学催化",
+        "count": 3
+      },
+      {
+        "letter": "B",
+        "name": "光催化",
+        "count": 2
+      },
+      {
+        "letter": "C",
+        "name": "传统催化（热催化）",
+        "count": 2
+      },
+      {
+        "letter": "D",
+        "name": "材料合成",
+        "count": 2
+      },
+      {
+        "letter": "E",
+        "name": "有机合成",
+        "count": 3
+      }
+    ],
+    "top": {
+      "id": "E1",
+      "title": "Harnessing carbyne reactivity from stabilized phosphorus ylides: the skeletal editing of indenes via single-carbon insertion",
+      "journal": "Chem. Sci.",
+      "score": 87
+    }
+  },
+  {
     "date": "2026-12-31",
     "weekday": "星期四",
     "count": 12,
