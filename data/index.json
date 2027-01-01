@@ -1,5 +1,44 @@
 [
   {
+    "date": "2027-01-02",
+    "weekday": "星期六",
+    "count": 12,
+    "average": "79.9",
+    "sections": [
+      {
+        "letter": "A",
+        "name": "电化学催化",
+        "count": 3
+      },
+      {
+        "letter": "B",
+        "name": "光催化",
+        "count": 2
+      },
+      {
+        "letter": "C",
+        "name": "传统催化（热催化）",
+        "count": 2
+      },
+      {
+        "letter": "D",
+        "name": "材料合成",
+        "count": 2
+      },
+      {
+        "letter": "E",
+        "name": "有机合成",
+        "count": 3
+      }
+    ],
+    "top": {
+      "id": "B1",
+      "title": "Molecular solar thermal energy storage in nitrone–oxaziridine pairs with widely tunable thermal half-lives",
+      "journal": "Chem. Sci.",
+      "score": 85
+    }
+  },
+  {
     "date": "2027-01-01",
     "weekday": "星期五",
     "count": 12,

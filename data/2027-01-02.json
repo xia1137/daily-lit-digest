@@ -1,0 +1,364 @@
+{
+  "date": "2027-01-02",
+  "weekday": "星期六",
+  "title": "文献日报 · 2027-01-02",
+  "stats": {
+    "candidates": 942,
+    "selected": 2027,
+    "average": "79.9",
+    "best": 85
+  },
+  "sections": [
+    {
+      "letter": "A",
+      "name": "电化学催化",
+      "desc": "",
+      "papers": [
+        {
+          "id": "A1",
+          "title": "A superhydrophilic/aerophobic Pt/NiFeP nanoarray with accelerated reverse hydrogen spillover for high-current-density alkaline water splitting",
+          "journal": "Green Chem.",
+          "date": "2027-01-01",
+          "score": 74,
+          "dims": [
+            31,
+            17,
+            8,
+            5,
+            7,
+            6
+          ],
+          "notes": {
+            "一句话": "把 Pt 纳米簇集成到 NiFeP 纳米阵列上（Pt/NFP）：超亲水/排气的表面让水更容易接触，Pt 促进水解离，**反向氢溢流**把 H 从 Pt 转移走，从而降低碱性全解水的能耗。",
+            "方法": "Pt 纳米簇修饰 NiFeP 纳米阵列（Pt/NFP）；强调超亲水/疏气（aerophobic）表面 + 氢溢流 + 传质。",
+            "结果": "摘要很短（RSC 截断），只能确认该催化剂在碱性全解水中降低能耗，无具体过电位/稳定性数字。",
+            "点评": "\"反向氢溢流\"用于高电流密度碱性水电解是 2026 年的热点（对照 12-20 的 A3）。可疑：摘要过短，具体数值须查原文。"
+          },
+          "source": "摘要（OpenAlex 中 RSC 摘要截断）"
+        },
+        {
+          "id": "A2",
+          "title": "Orbital Engineering of FeNi Dual Sites on Fe3C/rGO Heterostructures for Superior Bifunctional Oxygen Electrocatalysis in Zinc–Air Batteries",
+          "journal": "J. Mater. Chem. A",
+          "date": "2027-01-01",
+          "score": 73,
+          "dims": [
+            31,
+            17,
+            9,
+            5,
+            6,
+            5
+          ],
+          "notes": {
+            "一句话": "面向可充式锌–空气电池：在 Fe₃C/rGO 异质结构上对 FeNi 双位点做轨道工程，做 ORR/OER 双功能催化剂。",
+            "方法": "Fe₃C/rGO 负载 FeNi 双位点；摘要此处即被截断（\"a structural engineering...\"）。",
+            "结果": "无可用数值（摘要截断）。",
+            "点评": "主题（FeNi 双位点 ORR/OER）是常规强稿方向；本条无法评价具体数据。"
+          },
+          "source": "摘要（OpenAlex 中 RSC 摘要截断）"
+        },
+        {
+          "id": "A3",
+          "title": "Molybdenum–cobalt zinc nitride for durable and efficient water splitting",
+          "journal": "J. Mater. Chem. A",
+          "date": "2027-01-01",
+          "score": 72,
+          "dims": [
+            31,
+            16,
+            9,
+            5,
+            6,
+            5
+          ],
+          "notes": {
+            "一句话": "把 Mo 掺进反钙钛矿 CoZnN：通过 d 带中心调节优化中间体吸附能，用于碱性双功能全解水（含 AEM 电解槽）。",
+            "方法": "Mo 掺杂反钙钛矿 CoZnN；液态与 AEM 电解槽。",
+            "结果": "摘要仅一句话（截断），无具体过电位/稳定性数据。",
+            "点评": "\"反钙钛矿氮化物\"作为水分解催化剂是较新的材料族；同样受摘要限制。"
+          },
+          "source": "摘要（OpenAlex 中 RSC 摘要截断）"
+        }
+      ]
+    },
+    {
+      "letter": "B",
+      "name": "光催化",
+      "desc": "",
+      "papers": [
+        {
+          "id": "B1",
+          "title": "Molecular solar thermal energy storage in nitrone–oxaziridine pairs with widely tunable thermal half-lives",
+          "journal": "Chem. Sci.",
+          "date": "2027-01-01",
+          "score": 85,
+          "dims": [
+            34,
+            19,
+            13,
+            5,
+            6,
+            8
+          ],
+          "notes": {
+            "一句话": "氧氮杂环丙烷通常\"太不稳定、无法分离\"；这篇反其道而行：把硝酮→氧氮杂环丙烷的价键异构化做成**分子太阳能热存储（MOST）**平台。",
+            "方法": "一系列对位取代硝酮在 340–430 nm 光照下光异构化成**可分离**的氧氮杂环丙烷，量子产率最高 49%；取代基电子效应把半衰期从 **17 小时**调到 **10 年**（近四个数量级），而储存能量密度**保持不变**（约 0.3 MJ kg⁻¹）。",
+            "结果": "这种\"稳定性和能量密度解耦\"在 MOST 体系里并不常见（通常延长半衰期要牺牲储存能量）；无溶剂条件下能被模拟太阳光高效异构化，能耐受反复充放循环而几乎无损失。",
+            "点评": "把\"不稳定\"变成可用的放热开关——分子太阳能存储里的新结构家族，且半衰期可调范围极宽。是今天最好的一篇。"
+          },
+          "source": "摘要"
+        },
+        {
+          "id": "B2",
+          "title": "On again, off again: thiol-Michael photoactivated dynamic covalent chemistry",
+          "journal": "Chem. Sci.",
+          "date": "2027-01-01",
+          "score": 83,
+          "dims": [
+            33,
+            18,
+            13,
+            5,
+            6,
+            8
+          ],
+          "notes": {
+            "一句话": "光控动态共价键已有不少，但想在**键交换位点**上做光开关的很少；这篇把光可移除保护基（香豆素类）和硫醇-Michael 动态共价体系接到同一个位点上。",
+            "方法": "香豆素型光保护基修饰的 Michael 受体在基态发生硫醇-Michael 加成；光照把加合物里的**硫醇释放出来、同时再生 Michael 受体**，可逆循环多次。",
+            "结果": "UV-vis 与 NMR 证明可逆循环；可扩展至水凝胶、药物释放等平台。",
+            "点评": "把\"光控去保护\"与\"动态共价键交换\"耦合在同一个原子上，可逆性做得很干净，对智能材料/水凝胶有用。"
+          },
+          "source": "摘要"
+        }
+      ]
+    },
+    {
+      "letter": "C",
+      "name": "传统催化（热催化）",
+      "desc": "",
+      "papers": [
+        {
+          "id": "C1",
+          "title": "Catalytic borylation of the high-global-warming-potential refrigerant HFC-143a",
+          "journal": "Chem. Sci.",
+          "date": "2027-01-01",
+          "score": 84,
+          "dims": [
+            33,
+            18,
+            13,
+            5,
+            8,
+            7
+          ],
+          "notes": {
+            "一句话": "把高 GWP 制冷剂 HFC-143a（CF₃CH₃）通过过渡金属催化的 C–H 硼化转成**不易挥发的官能化产物**——既是合成，也是\"销毁\"温室气体的一种思路。",
+            "方法": "气相 HFC-143a 与二硼酸酯在催化剂下反应，得到 [CF₃CH₂(B(OR)₂)] 与 [CF₃CH(B(OR)₂)₂]；相比常用 C2 制冷剂，HFC-143a 对硼化条件**格外耐受**；商业混合制冷剂 R-507A（含 HFC-125）中可选择性硼化 HFC-143a。",
+            "结果": "单硼化 vs 双硼化程度取决于催化剂结构与硼酸酯种类；DFT 给出热力学解释。",
+            "点评": "用\"把制冷剂变成不挥发的硼酸酯\"来处理高 GWP 物质——环境意义直接的催化新用途。"
+          },
+          "source": "摘要"
+        },
+        {
+          "id": "C2",
+          "title": "A generic solvothermal defluorination method for carboxylate and sulfonate PFAS",
+          "journal": "Chem. Sci.",
+          "date": "2027-01-01",
+          "score": 83,
+          "dims": [
+            32,
+            18,
+            13,
+            5,
+            9,
+            6
+          ],
+          "notes": {
+            "一句话": "PFAS 去除通常要高温水热；这篇的溶剂热法在**明显更温和的条件**下实现全氟化合物的完全矿化。",
+            "方法": "220 °C、8 M KOH、加 50 vol% 甲醇作共溶剂；密封高压反应釜保证氟元素封闭、不逸出有害含氟气体、可回收无机氟；机制上醇类通过\"保留挥发性氟化中间体 + 反应性液相中氢负离子辅助降解\"的双重作用促进脱氟。",
+            "结果": "覆盖全氟羧酸（PFCAs）、全氟磺酸（PFSAs）及 GenX；>99% 的 PFAS 转化为无机氟；方法在 PFAS 负载的颗粒活性炭（GAC）上也高收率；核磁/FTIR/色谱给出反应网络细节。",
+            "点评": "醇作为\"共溶剂 + 反应介质\"的双重角色是亮点；\"通用\"且条件温和，对实际水处理有意义。可疑：8 M KOH 的高碱性/腐蚀性；放大与能耗未报。"
+          },
+          "source": "摘要"
+        }
+      ]
+    },
+    {
+      "letter": "D",
+      "name": "材料合成",
+      "desc": "",
+      "papers": [
+        {
+          "id": "D1",
+          "title": "Synthesis of azopyridine-based photoswitches via Zincke imine intermediates",
+          "journal": "Chem. Sci.",
+          "date": "2027-01-01",
+          "score": 81,
+          "dims": [
+            32,
+            18,
+            13,
+            5,
+            5,
+            8
+          ],
+          "notes": {
+            "一句话": "偶氮吡啶是一类被忽视的光开关（吡啶氮让它对 pH、金属响应）；但一直缺通用的区域选择性合成法。",
+            "方法": "芳基重氮盐与 Zincke 亚胺中间体直接亲电偶联（在去芳构化核心上反应，电子富集取代基保持不受影响）；两步温和路线；DoE/响应面法优化条件。",
+            "结果": "兼容卤素、甲氧基、硝基、氰基、拓展芳环与杂芳环；首次给出取代基在 C2/C3/C4/C5 全系列的位置异构体（含 3-偶氮吡啶环的 ¹⁵N 标记）；吸收相对偶氮苯红移、可调；光异构化耐疲劳、双向转化 >80%，热 Z 异构体半衰期从小时到周。",
+            "点评": "用 Zincke 亚胺做偶氮吡啶合成确实填补了空白；结构-性质评估（UV-vis + TD-DFT）做得也全。"
+          },
+          "source": "摘要"
+        },
+        {
+          "id": "D2",
+          "title": "A dinucleating β-thio-δ-diiminate ligand enables metal-dependent CO2 reactivity in homo- and heterobimetallic Zn and Cu complexes",
+          "journal": "Chem. Sci.",
+          "date": "2027-01-01",
+          "score": 80,
+          "dims": [
+            32,
+            18,
+            13,
+            5,
+            4,
+            8
+          ],
+          "notes": {
+            "一句话": "把经典 β-oxo-δ-diiminate 配体的中心氧换成一个**更大的硫**（β-thio-δ-diiminate，BTDDI），让双金属间距变大；同一配体下 Zn/Cu 对 CO₂ 的反应性随金属种类与核数分化。",
+            "方法": "BTDDI 新配体；顺序金属化得到同/异双金属配合物（含首例结构表征的 Cu/Zn 衍生物）；同位素标记、光谱、结构、DFT。",
+            "结果": "单核 Cu(I)、Zn(II) 与同双核 Cu(I) 均不与 CO₂ 反应；**双 Zn 与 Cu/Zn 配合物**则活化 CO₂——双 Zn 可逆形成含羧酸根的产物，呈少见的 [N,S,O] 三足配位基元；DFT 显示双 Zn 的 γ-C 插入能垒低得多，Zn–O 相互作用稳定羧酸根并促成二聚。",
+            "点评": "混合金属 Cu/Zn 的 CO₂ 活化路径（含 C–C 键形成）很有催化启示；配体\"换一个原子\"改变双金属间距这个设计值得借鉴。"
+          },
+          "source": "摘要"
+        }
+      ]
+    },
+    {
+      "letter": "E",
+      "name": "有机合成",
+      "desc": "",
+      "papers": [
+        {
+          "id": "E1",
+          "title": "Reductive sulfinyl Smiles–Truce rearrangement of α-bromoamides to α-aryl quaternary centers",
+          "journal": "Chem. Sci.",
+          "date": "2027-01-01",
+          "score": 85,
+          "dims": [
+            34,
+            19,
+            13,
+            5,
+            6,
+            8
+          ],
+          "notes": {
+            "一句话": "自由基型磺酰基 Smiles–Truce 重排（芳基迁移）过去主要接在\"烯烃加成\"或\"HAT 引发\"之后；这里用可见光还原 α-溴代 N-酰基亚磺酰胺，直接从**α-羰基自由基**出发做分子内芳基迁移。",
+            "方法": "有机光催化剂；α-溴代 N-酰基亚磺酰胺 → α-羰基自由基 → 分子内芳基迁移，得到带**季碳**的 α-芳基酰胺。",
+            "结果": "环状/无环的 α-取代均可，电子性质多样的（杂）芳烃与不同酰胺 N-取代基兼容；克级；产物可转为吲哚酮、噁唑啉、咪唑啉骨架。",
+            "点评": "用\"卤代物还原引发\"替代经典的烯烃/HAT 引发，把 Smiles–Truce 重排的底物空间拓宽了一大截——这是对经典反应的新入口。"
+          },
+          "source": "摘要"
+        },
+        {
+          "id": "E2",
+          "title": "Atroposelective synthesis of lactone-bridged N-arylindoles via Pd-catalyzed formal (6 + 4) cyclization",
+          "journal": "Chem. Sci.",
+          "date": "2027-01-01",
+          "score": 81,
+          "dims": [
+            32,
+            18,
+            13,
+            5,
+            5,
+            8
+          ],
+          "notes": {
+            "一句话": "桥连的中环阻转异构杂联芳基有药用价值，但催化构建其 C–N 轴手性版本很少；这篇用**氢键辅助的 Pd 催化形式 (6+4) 环化**，把 N-芳基吲哚内酰胺与烯丙基碳酸叔丁酯组装成 10 元内酯桥。",
+            "方法": "Pd 催化开环/形式 (6+4) 环化；氢键辅助。",
+            "结果": "10 元内酯桥连的 N-芳基吲哚，带轴手性，最高 **83% 收率、95% ee**。",
+            "点评": "把\"高阶偶极环化\"用在桥连阻转异构体上，底物骨架挺新。属方法学。可疑：底物范围与放大数据摘要未展开。"
+          },
+          "source": "摘要"
+        },
+        {
+          "id": "E3",
+          "title": "Sulfilimine benziodoxolones: stable electrophilic bifunctional reagents for nitrogen incorporation",
+          "journal": "Chem. Sci.",
+          "date": "2027-01-01",
+          "score": 78,
+          "dims": [
+            31,
+            17,
+            13,
+            5,
+            5,
+            7
+          ],
+          "notes": {
+            "一句话": "设计并合成了一类新的**亚砜亚胺（sulfilimine）基高价碘试剂**（\"INSert\"，I–N–S 骨架）：室温稳定、不爆炸，能作双官能亲电氮供体。",
+            "方法": "基于 benziodoxolone 的部分提供亲电性，亚砜亚胺基团是可进一步衍生的手把（latent handle）。",
+            "结果": "首先用\"形式反马氏氢亚砜亚胺化\"烯烃（经烷基二甲基硼烷中间体）检验试剂，再进一步把 N-烷基亚砜亚胺转化为多种含氮骨架；还做了吲哚/咪唑的 N-插入初步实验。",
+            "点评": "高价碘试剂里兼顾稳定性与双官能性不多见；\"先引入可再修饰的氮\"这条路线对含氮分子编辑有用。"
+          },
+          "source": "摘要"
+        }
+      ]
+    }
+  ],
+  "trends": [
+    "**\"用催化做环境治理\"**：C1 把高 GWP 制冷剂变成不挥发的硼酸酯、C2 的溶剂热 PFAS 矿化——两者都是把环境问题当成化学反应设计的对象。",
+    "**动态共价/光开关不断出新结构家族**：B1 的硝酮–氧氮杂环丙烷（半衰期可调 4 个量级）、B2 的光可逆硫醇-Michael、D1 的偶氮吡啶——可逆键的\"工具箱\"在快速扩张。"
+  ],
+  "watch": [
+    {
+      "title": "The development and mechanistic study of an Fe-catalysed deoxygenation reaction of 1,2-oxazines",
+      "journal": "Chem. Sci.",
+      "note": "铁催化去氧把噁嗪变吡咯，\"scaffold hop\""
+    },
+    {
+      "title": "Hybrid QM/ML approaches for the prediction of regioselectivity in Minisci C–H functionalisation reactions",
+      "journal": "Chem. Sci.",
+      "note": ""
+    },
+    {
+      "title": "Deoxygenative Dialkylation of Vinylic Epoxides to Chiral Alkanes by Double SN2'",
+      "journal": "Chem. Sci.",
+      "note": ""
+    },
+    {
+      "title": "Are metal-organic frameworks (MOFs) environmentally biodegradable?",
+      "journal": "Chem. Sci.",
+      "note": ""
+    },
+    {
+      "title": "The curious case of COF-300",
+      "journal": "已推送",
+      "note": "01-01 D2"
+    }
+  ],
+  "health": {
+    "rows": [
+      [
+        "源",
+        "状态"
+      ],
+      [
+        "OpenAlex ISSN 直连",
+        "正常；2027-01-02 无新文，2027-01-01 的 942 条中未推 384 条"
+      ],
+      [
+        "摘要质量",
+        "本期 **A 栏三篇**的 RSC 摘要在 OpenAlex 中被截断，**没有据此填数值**；B/C/D/E 九篇为完整摘要"
+      ],
+      [
+        "尝试过的补充源",
+        "Semantic Scholar 对这批 2027 年 RSC 新 DOI 均返回 404（尚未收录），故未能补全"
+      ]
+    ],
+    "note": ""
+  }
+}
